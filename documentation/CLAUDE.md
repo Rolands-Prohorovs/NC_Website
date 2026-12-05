@@ -23,7 +23,7 @@ All text lives in `src/content/<city>/`, loaded as Astro content collections (`s
 ```
 src/content/lahti/city.json           name, languages (first = default), stats, to-do tasks, daily tiers
 src/content/lahti/daily.json          pool of daily tasks: id, tier, set
-src/content/lahti/<lang>/site.json    strings used on every page (club, nav, menu labels)
+src/content/lahti/<lang>/site.json    strings used on every page (club, nav, menu labels), page descriptions, 404 text
 src/content/lahti/<lang>/home.json
 src/content/lahti/<lang>/progress.json
 src/content/lahti/<lang>/daily.json   text of every daily task, keyed by id
@@ -41,6 +41,8 @@ src/content/lahti/<lang>/{students,living,meet}.json
 ## Routing
 
 A single route, `src/pages/[city]/[...path].astro`, generates all pages from `getStaticPaths()` over cities × languages × `PAGES` (`src/lib/pages.ts`). The default language has no prefix (`/lahti/living`); others do (`/lahti/fi/living`). Always build links with `pageUrl(loc, page)` from `src/lib/pages.ts`. `src/pages/index.astro` redirects to `/lahti`. Language switching is plain links, not client state.
+
+`src/pages/404.astro` is the one 404 page for the whole site (first city, default language, plus a line in each other language). SEO: `Base.astro` writes the description (site.json `meta.description`, one per indexed page), Open Graph tags, hreflang alternates with `x-default`, and `noindex` on login, register and 404. Absolute URLs need the site's address: `SITE_URL=https://... npm run build` sets `site` in `astro.config.mjs`, which adds canonical links and og:url, the Sitemap line in `robots.txt` (`src/pages/robots.txt.ts`) and `sitemap.xml` (`src/pages/[file].xml.ts`); without it those are left out.
 
 ## Rendering
 

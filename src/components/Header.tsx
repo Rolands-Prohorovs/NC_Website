@@ -16,7 +16,9 @@ const NAV: { id: NavPageId; icon: string }[] = [
 type Props = {
   city: City;
   cities: CityLink[];
-  current: PageId;
+  /** null on a page that isn't one of PAGES (the 404 page): nothing is marked as current, and
+   *  the language links and "Log in" lead back to the home page. */
+  current: PageId | null;
   loc: Locale;
   t: SiteCopy;
 };
@@ -34,12 +36,14 @@ export default function Header({ city, cities, current, loc, t }: Props) {
   const auth = useAuth();
   const loginRef = useRef<HTMLAnchorElement>(null);
   const focusLoginAfterLogout = useRef(false);
+  // Where the language links and "Log in" lead back to: this page, or home on the 404 page.
+  const here = current ?? 'home';
   // Come back to this page after logging in (not when already on an account page).
-  const loginUrl = isAuthPage(current)
+  const loginUrl = isAuthPage(here)
     ? pageUrl(loc, 'login')
-    : `${pageUrl(loc, 'login')}?next=${encodeURIComponent(pageUrl(loc, current))}`;
+    : `${pageUrl(loc, 'login')}?next=${encodeURIComponent(pageUrl(loc, here))}`;
   const url = (page: PageId) => pageUrl(loc, page);
-  const urlIn = (lang: string) => pageUrl({ ...loc, lang }, current);
+  const urlIn = (lang: string) => pageUrl({ ...loc, lang }, here);
   const [open, setOpen] = useState(false);
   const drawerRef = useRef<HTMLElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);

@@ -94,6 +94,20 @@ export const siteSchema = z.strictObject({
       loggedInAs: z.string(),
     }),
   }),
+  // Search engines and link previews: <meta name="description"> of each page that is indexed
+  // (login and register are not). About 150 characters at most, or search results cut it.
+  meta: z.strictObject({
+    description: z.strictObject({
+      home: z.string(),
+      progress: z.string(),
+      students: z.string(),
+      living: z.string(),
+      meet: z.string(),
+    }),
+  }),
+  // The 404 page (src/pages/404.astro). It is one page for the whole site, so it shows the
+  // default language and a line in each other language.
+  notFound: z.strictObject({ title: z.string(), text: z.string(), cta: z.string() }),
 });
 
 const start = z.strictObject({

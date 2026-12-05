@@ -1,0 +1,46 @@
+---
+/**
+ * /404.html: shown for any address that doesn't exist. The dev server uses it on its own; the
+ * web host has to be told to serve it (e.g. Apache `ErrorDocument 404 /404.html`; most static
+ * hosts pick it up by name).
+ *
+ * There is one 404 page for the whole site, so it can't know the visitor's city or language:
+ * it uses the first city and its default language, with a line in each other language below.
+ */
+import Site from '../layouts/Site.astro';
+import { getCities, getCityLinks, load } from '../lib/content';
+import { pageUrl, type Locale } from '../lib/pages';
+
+const [city] = await getCities();
+const cities = await getCityLinks();
+const [lang, ...others] = city.languages;
+const loc: Locale = { city: city.id, lang, languages: city.languages };
+const t = await load('site', `${city.id}/${lang}`);
+const other = await Promise.all(
+  others.map(async (l) => ({
+    lang: l,
+    copy: (await load('site', `${city.id}/${l}`)).notFound,
+    home: pageUrl({ ...loc, lang: l }, 'home'),
+  }))
+);
+---
+
+<Site title={`${t.notFound.title} · ${city.name}`} city={city} cities={cities} current={null} loc={loc} t={t} noindex>
+  <section class="hero hero-compact">
+    <div class="inner">
+      <h1>{t.notFound.title}</h1>
+      <p>{t.notFound.text}</p>
+    </div>
+  </section>
+
+  <main class="inner page not-found">
+    <a class="btn btn-primary" href={pageUrl(loc, 'home')}>{t.notFound.cta}</a>
+    {
+      other.map((o) => (
+        <p lang={o.lang}>
+          <strong>{o.copy.title}.</strong> {o.copy.text} <a href={o.home}>{o.copy.cta}</a>
+        </p>
+      ))
+    }
+  </main>
+</Site>

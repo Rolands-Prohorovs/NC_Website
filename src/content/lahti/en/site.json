@@ -29,5 +29,19 @@
       "menu": "Account menu",
       "loggedInAs": "Logged in as {nickname}"
     }
+  },
+  "meta": {
+    "description": {
+      "home": "A free guide for international students and newcomers in Lahti, Finland: first steps, a settling-in checklist and links to official sources.",
+      "progress": "Your settling-in checklist for Lahti: the things every newcomer has to do, plus daily tasks, XP and a league.",
+      "students": "Studying at LUT or LAB in Lahti: your first weeks, the campus, lunch, the library, sports, health care and who to ask.",
+      "living": "Moving to Lahti: residence permit, DVV registration, Kela, bank account, housing, transport, health care, sauna and your first winter.",
+      "meet": "Meeting people in Lahti: Rotary Club Lahti International, student organisations, events and how Finns communicate."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page doesn’t exist, or it has moved.",
+    "cta": "Go to the home page"
   }
 }

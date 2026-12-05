@@ -9,19 +9,34 @@ interface Props {
   title: string;
   city: City;
   cities: CityLink[];
-  current: PageId;
+  /** null on a page that isn't one of PAGES (the 404 page). */
+  current: PageId | null;
   loc: Locale;
   t: SiteCopy;
+  description?: string;
+  noindex?: boolean;
 }
-const { title, city, cities, current, loc, t } = Astro.props;
+const { title, city, cities, current, loc, t, description, noindex } = Astro.props;
 
-const alternates = city.languages.map((lang) => ({
-  lang,
-  href: pageUrl({ ...loc, lang }, current),
-}));
+// The same page in each language, and the default language as x-default.
+const alternates =
+  current === null
+    ? []
+    : [
+        ...city.languages.map((lang) => ({ lang, href: pageUrl({ ...loc, lang }, current) })),
+        { lang: 'x-default', href: pageUrl({ ...loc, lang: city.languages[0] }, current) },
+      ];
 ---
 
-<Base title={title} lang={loc.lang} alternates={alternates}>
+<Base
+  title={title}
+  lang={loc.lang}
+  description={description}
+  path={current === null ? undefined : pageUrl(loc, current)}
+  alternates={alternates}
+  noindex={noindex}
+  siteName={`${city.name} · ${t.club}`}
+>
   <Header client:load city={city} cities={cities} current={current} loc={loc} t={t} />
   <slot />
   <footer class="foot">

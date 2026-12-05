@@ -51,9 +51,20 @@ const title =
   page === 'home'
     ? `${city.name} · ${t.club}`
     : `${isAuthPage(page) ? auth!.page.title : t.ui.nav[page]} · ${city.name}`;
+// Login and register stay out of search results; every other page has its own description.
+const description = isAuthPage(page) ? auth!.page.subtitle : t.meta.description[page];
 ---
 
-<Site title={title} city={city} cities={cities} current={page} loc={loc} t={t}>
+<Site
+  title={title}
+  city={city}
+  cities={cities}
+  current={page}
+  loc={loc}
+  t={t}
+  description={description}
+  noindex={isAuthPage(page)}
+>
   {home && progress && <Home client:load city={city} loc={loc} h={home} p={progress} t={t} />}
   {page === 'progress' && progress && <Progress client:load city={city} loc={loc} p={progress} t={t} />}
   {info && isInfoPage(page) && <InfoPage page={page} copy={info} ui={t.ui} loc={loc} />}

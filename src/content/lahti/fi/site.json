@@ -29,5 +29,19 @@
       "menu": "Tilivalikko",
       "loggedInAs": "Kirjautunut: {nickname}"
     }
+  },
+  "meta": {
+    "description": {
+      "home": "Maksuton opas kansainvälisille opiskelijoille ja muille Lahteen muuttaville: ensimmäiset askeleet, tehtävälista ja linkit virallisiin lähteisiin.",
+      "progress": "Lahteen muuttavan tehtävälista: asiat, jotka jokaisen uuden asukkaan täytyy hoitaa, sekä päivittäiset tehtävät, XP ja liiga.",
+      "students": "Opiskelu LUTissa tai LABissa Lahdessa: ensimmäiset viikot, kampus, lounas, kirjasto, liikunta, terveydenhuolto ja keneltä kysyä.",
+      "living": "Muutto Lahteen: oleskelulupa, rekisteröinti DVV:hen, Kela, pankkitili, asunto, liikenne, terveydenhuolto, sauna ja ensimmäinen talvi.",
+      "meet": "Uusia ihmisiä Lahdessa: Rotary Club Lahti International, opiskelijajärjestöt, tapahtumat ja miten suomalaiset viestivät."
+    }
+  },
+  "notFound": {
+    "title": "Sivua ei löytynyt",
+    "text": "Tätä sivua ei ole olemassa, tai se on siirretty.",
+    "cta": "Siirry etusivulle"
   }
 }

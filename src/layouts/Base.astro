@@ -4,10 +4,25 @@ import '../style/site.css';
 interface Props {
   title: string;
   lang: string;
-  /** The same page in every language, for search engines. */
+  /** For search results and link previews. Pages without one (404) are not indexed anyway. */
+  description?: string;
+  /** This page's path, e.g. /lahti/living. With `site` set (astro.config.mjs) it becomes the
+   *  canonical URL and og:url. */
+  path?: string;
+  /** The same page in every language, for search engines; `x-default` for the default one. */
   alternates?: { lang: string; href: string }[];
+  /** Keep the page out of search results (login, register, 404). */
+  noindex?: boolean;
+  /** Shown as the site's name in link previews. */
+  siteName?: string;
 }
-const { title, lang, alternates = [] } = Astro.props;
+const { title, lang, description, path, alternates = [], noindex = false, siteName } = Astro.props;
+
+// Absolute URLs need the site's address; without it, canonical and og:url are left out and
+// hreflang links stay relative.
+const site = Astro.site;
+const absolute = (href: string) => (site ? new URL(href, site).href : href);
+const canonical = site && path && !noindex ? absolute(path) : undefined;
 ---
 
 <!doctype html>
@@ -17,7 +32,22 @@ const { title, lang, alternates = [] } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f6f3ec" />
     <title>{title}</title>
-    {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href} />)}
+    {description && <meta name="description" content={description} />}
+    {noindex && <meta name="robots" content="noindex" />}
+    {canonical && <link rel="canonical" href={canonical} />}
+    {!noindex && alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={absolute(a.href)} />)}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+
+    {/* Link previews (WhatsApp, Telegram, Facebook, LinkedIn...). TODO (styling step): a
+        1200x630 og:image once the visual design and the site's name are decided. */}
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    {siteName && <meta property="og:site_name" content={siteName} />}
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta name="twitter:card" content="summary" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

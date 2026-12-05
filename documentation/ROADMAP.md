@@ -55,13 +55,13 @@ Goal: the whole site looks like the finished product, on a phone.
 - [ ] Connect frontend to Timofei's API (mock -> real), migrate localStorage progress into the account on first login
 - [ ] Live data: bus journey planner / stops via backend proxy (see Automation)
 - [ ] Automated source-link checker in the build (flags dead official links)
-- [ ] Basic accessibility (contrast, keyboard, alt text) and SEO (titles, descriptions)
+- [ ] Basic accessibility (contrast, keyboard, alt text) and SEO (titles, descriptions). SEO and a 404 page done 2026-12-05: a description per page (EN + FI, Finnish to be read by a native speaker), Open Graph tags, hreflang + x-default, noindex on login/register/404, robots.txt, sitemap.xml and canonical links once `SITE_URL` is set. Still to do: page titles and og:site_name once the name is chosen (Dec 10), a 1200x630 og:image in the styling step
 - [ ] Privacy page (what is stored, why, how to delete the account)
 
 ## Phase D: January: testing and launch prep
 - [ ] Test with real newcomers (5 people is enough), fix what confuses them
 - [ ] Security review together with Timofei (passwords hashed, rate limiting, HTTPS, input validation)
-- [ ] Deploy to the Rotary hosting, buy the domain (.fi, ~EUR 12.90/yr)
+- [ ] Deploy to the Rotary hosting, buy the domain (.fi, ~EUR 12.90/yr). Build with `SITE_URL=https://<domain> npm run build` (canonical links and sitemap need it); make the host serve `/404.html` for unknown addresses (Apache: `ErrorDocument 404 /404.html`); check whether it redirects `/lahti/living` to `/lahti/living/`, because canonical links have no trailing slash
 - [ ] Customer verifies all content
 - [ ] Short handover doc: how to add a city / edit content
 
