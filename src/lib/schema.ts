@@ -24,8 +24,6 @@ const tierNumbers = {
 // src/content/<city>/city.json
 export const citySchema = z.strictObject({
   name: z.string(),
-  // The Rotary club's own website; the header logo links to it.
-  clubUrl: z.url(),
   languages: z.array(z.string()).min(1),
   // `xp` is the XP every user starts with (0).
   stats: z.strictObject({ xp: z.number() }),
@@ -54,8 +52,8 @@ export const dailyPoolSchema = z
 // src/content/<city>/<lang>/site.json — strings used on every page
 export const siteSchema = z.strictObject({
   club: z.string(),
-  // Accessible name of the header logo link: says where it goes and that it opens a new tab.
-  clubLink: z.string(),
+  // Accessible name of the header logo link, which goes to the site's home page.
+  homeLink: z.string(),
   xp: z.string(),
   ui: z.strictObject({
     nav: z.strictObject({

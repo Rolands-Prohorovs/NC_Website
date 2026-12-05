@@ -91,15 +91,8 @@ export default function Header({ city, cities, current, loc, t }: Props) {
     <>
       <header className="top">
         <div className="inner top-inner">
-          {/* The logo goes to the club's own site; Home is the first link in the nav. */}
-          <a
-            className="brand"
-            href={city.clubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={t.clubLink}
-            title={t.clubLink}
-          >
+          {/* The logo goes to this site's home page (in the current language). */}
+          <a className="brand" href={url('home')} aria-label={t.homeLink} title={t.homeLink}>
             <img src="/rotary-logo.png" alt="" width="335" height="82" />
           </a>
 

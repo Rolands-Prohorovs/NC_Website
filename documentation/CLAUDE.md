@@ -21,7 +21,7 @@ There is no test suite or linter. `npm run build` is the main correctness check:
 All text lives in `src/content/<city>/`, loaded as Astro content collections (`src/content.config.ts`):
 
 ```
-src/content/lahti/city.json           name, clubUrl, languages (first = default), stats, to-do tasks, daily tiers
+src/content/lahti/city.json           name, languages (first = default), stats, to-do tasks, daily tiers
 src/content/lahti/daily.json          pool of daily tasks: id + tier only
 src/content/lahti/<lang>/site.json    strings used on every page (club, nav, menu labels)
 src/content/lahti/<lang>/home.json
