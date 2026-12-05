@@ -13,6 +13,7 @@
     "done": "{done}/{total} today",
     "loading": "Loading today’s tasks…",
     "error": "Today’s tasks could not be loaded. Check your connection and reload the page.",
+    "finished": "You’ve done a task from every set, so there are no daily tasks left. Well done!",
     "loginPrompt": "Log in to tick off daily tasks and earn XP.",
     "loginCta": "Log in"
   },

@@ -1,17 +1,20 @@
 #!/usr/bin/env node
 // Imports daily tasks from a CSV file into the content files of one city:
 //
-//   src/content/<city>/daily.json          { "tasks": [{ "id", "tier" }] }
+//   src/content/<city>/daily.json          { "tasks": [{ "id", "tier", "set" }] }
 //   src/content/<city>/<lang>/daily.json   { "<id>": { "label", "hint" } }
 //
 // Usage:
 //   node scripts/import-daily.mjs <file.csv> [--city lahti] [--replace]
 //
-// CSV: first row is the header. Columns `id`, `tier` (easy | medium | hard), then
+// CSV: first row is the header. Columns `id`, `set` (a whole number from 1: the set of three
+// the task belongs to, DECISIONS.md D22), `tier` (easy | medium | hard), then
 // `<lang>_label` and `<lang>_hint` for every language in the city's city.json
 // (for Lahti: en_label, en_hint, fi_label, fi_hint). Comma or semicolon separated
 // (Excel in a Finnish locale saves semicolons), UTF-8, quotes around a field that
-// contains the separator. Hints may be empty; everything else is required.
+// contains the separator. Hints may be empty; everything else is required. Each set should
+// have exactly one easy, one medium and one hard task; two of a tier in a set is an error.
+// Sets are offered in number order, so set 1 is what a new user sees on their first day.
 //
 // Without --replace the rows are merged into the existing pool: a row whose id already
 // exists updates that task, new ids are added at the end. With --replace the pool becomes
@@ -98,7 +101,7 @@ const [header, ...rows] = parseCsv(text, separator);
 if (!header) fail('the CSV is empty');
 
 const columns = header.map((name) => name.trim().toLowerCase());
-const needed = ['id', 'tier', ...languages.flatMap((l) => [`${l}_label`, `${l}_hint`])];
+const needed = ['id', 'set', 'tier', ...languages.flatMap((l) => [`${l}_label`, `${l}_hint`])];
 const missing = needed.filter((name) => !columns.includes(name));
 if (missing.length) fail(`missing column(s): ${missing.join(', ')}. Found: ${columns.join(', ')}`);
 const cell = (row, name) => (row[columns.indexOf(name)] ?? '').trim();
@@ -110,6 +113,8 @@ const imported = rows.map((row, index) => {
   const line = `row ${index + 2}`;
   const id = cell(row, 'id');
   const tier = cell(row, 'tier').toLowerCase();
+  const setText = cell(row, 'set');
+  const set = Number(setText);
   // Usually a text with a comma in it that is missing its quotes.
   if (row.length !== header.length)
     errors.push(`${line} (${id}): ${row.length} fields, but the header has ${header.length}`);
@@ -117,13 +122,14 @@ const imported = rows.map((row, index) => {
   if (seen.has(id)) errors.push(`${line}: id "${id}" appears twice`);
   seen.add(id);
   if (!TIERS.includes(tier)) errors.push(`${line} (${id}): tier "${tier}" must be ${TIERS.join(', ')}`);
+  if (!/^[1-9][0-9]*$/.test(setText)) errors.push(`${line} (${id}): set "${setText}" must be a whole number from 1`);
   const copy = {};
   for (const lang of languages) {
     const label = cell(row, `${lang}_label`);
     if (!label) errors.push(`${line} (${id}): ${lang}_label is empty`);
     copy[lang] = { label, hint: cell(row, `${lang}_hint`) };
   }
-  return { id, tier, copy };
+  return { id, tier, set, copy };
 });
 if (errors.length) fail(`nothing was written.\n  ${errors.join('\n  ')}`);
 if (!imported.length) fail('the CSV has a header but no tasks');
@@ -135,10 +141,27 @@ const writeJson = (file, data) => writeFileSync(file, `${JSON.stringify(data, nu
 
 const poolFile = join(cityDir, 'daily.json');
 const before = replace ? [] : readJson(poolFile, { tasks: [] }).tasks;
-const tierOf = new Map(before.map((task) => [task.id, task.tier]));
-const known = new Set(tierOf.keys());
-for (const task of imported) tierOf.set(task.id, task.tier);
-const tasks = [...tierOf].map(([id, tier]) => ({ id, tier }));
+const defOf = new Map(before.map((task) => [task.id, { id: task.id, tier: task.tier, set: task.set }]));
+const known = new Set(defOf.keys());
+for (const task of imported) defOf.set(task.id, { id: task.id, tier: task.tier, set: task.set });
+// Set by set, easy first: the order the sets are offered in.
+const tasks = [...defOf.values()].sort(
+  (a, b) => (a.set ?? 0) - (b.set ?? 0) || TIERS.indexOf(a.tier) - TIERS.indexOf(b.tier)
+);
+
+// Every task needs a set, and a set can't have two tasks of the same tier.
+const setErrors = [];
+const slots = new Map();
+for (const task of tasks) {
+  if (!Number.isInteger(task.set)) {
+    setErrors.push(`"${task.id}" (already in the pool) has no set: add it to the CSV with one`);
+    continue;
+  }
+  const slot = `${task.set}:${task.tier}`;
+  if (slots.has(slot)) setErrors.push(`set ${task.set} has two ${task.tier} tasks: "${slots.get(slot)}" and "${task.id}"`);
+  slots.set(slot, task.id);
+}
+if (setErrors.length) fail(`nothing was written.\n  ${setErrors.join('\n  ')}`);
 writeJson(poolFile, { tasks });
 
 for (const lang of languages) {
@@ -160,10 +183,13 @@ console.log(
 );
 for (const tier of TIERS) {
   const count = tasks.filter((task) => task.tier === tier).length;
-  const perDay = city.daily?.perDay?.[tier] ?? 0;
-  const short = count < perDay ? `  <-- fewer than the ${perDay} offered per day` : '';
-  console.log(`  ${tier.padEnd(6)} ${String(count).padStart(4)}  (${city.daily?.xp?.[tier] ?? '?'} XP each)${short}`);
+  console.log(`  ${tier.padEnd(6)} ${String(count).padStart(4)}  (${city.daily?.xp?.[tier] ?? '?'} XP each)`);
 }
+const sets = [...new Set(tasks.map((task) => task.set))];
+const incomplete = sets.filter((set) => tasks.filter((task) => task.set === set).length < TIERS.length);
+console.log(`  ${sets.length} set(s)`);
+if (incomplete.length)
+  console.log(`  ${incomplete.length} set(s) lack a tier (each needs one easy, one medium, one hard): ${incomplete.join(', ')}`);
 const placeholders = tasks.filter((task) => task.id.startsWith('placeholder-')).length;
 if (placeholders) console.log(`  ${placeholders} placeholder task(s) are still in the pool (use --replace to drop them).`);
 console.log('Now run: npm run build');

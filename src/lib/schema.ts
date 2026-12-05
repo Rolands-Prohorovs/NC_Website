@@ -29,27 +29,33 @@ export const citySchema = z.strictObject({
   stats: z.strictObject({ xp: z.number() }),
   // To-do list: only things nearly every newcomer has to do (DECISIONS.md D15). Done once.
   tasks: z.array(z.strictObject({ id: z.string(), group: z.string(), xp: z.number() })),
-  // Daily tasks (DECISIONS.md D16): the XP of each tier, and how many tasks of each tier are
-  // offered per day. The pool itself is in daily.json; a quota of 0 switches a tier off.
+  // Daily tasks (DECISIONS.md D22): the XP of each tier. The pool of sets is in daily.json.
   daily: z.strictObject({
     xp: z.strictObject(tierNumbers),
+    // DEPRECATED (D22): the frontend ignores it. Only backend/src/content.ts still reads it,
+    // until the backend shows sets; remove it then.
     perDay: z.strictObject(tierNumbers),
-    // The badge needs all to-do tasks done plus at least one daily task done on this many
-    // different days (DECISIONS.md D20): how long the pool lasts before tasks come back.
-    badgeDays: z.number().int().min(1),
   }),
 });
 
-// src/content/<city>/daily.json — the pool of daily tasks: id + tier only. Texts are per
-// language in <lang>/daily.json. Written by scripts/import-daily.mjs, or by hand.
+// src/content/<city>/daily.json — the pool of daily tasks: id, tier and set (DECISIONS.md D22).
+// A set is three tasks, one of each tier; a day offers one set. Texts are per language in
+// <lang>/daily.json. Written by scripts/import-daily.mjs, or by hand.
 export const dailyPoolSchema = z
   .strictObject({
     tasks: z.array(
-      z.strictObject({ id: z.string().regex(/^[a-z0-9-]+$/), tier: z.enum(TIERS) })
+      z.strictObject({
+        id: z.string().regex(/^[a-z0-9-]+$/),
+        tier: z.enum(TIERS),
+        set: z.number().int().min(1),
+      })
     ),
   })
   .refine((p) => new Set(p.tasks.map((t) => t.id)).size === p.tasks.length, {
     message: 'daily task ids must be unique',
+  })
+  .refine((p) => new Set(p.tasks.map((t) => `${t.set}:${t.tier}`)).size === p.tasks.length, {
+    message: 'a daily task set has two tasks of the same tier (each set: one easy, one medium, one hard)',
   });
 
 // src/content/<city>/<lang>/site.json — strings used on every page
@@ -156,12 +162,14 @@ export const progressSchema = z.strictObject({
   // Daily tasks section; `done` is the counter, e.g. "{done}/{total} today". `loading` and
   // `error` show while today's tasks are fetched after the page has loaded. `loginPrompt` +
   // `loginCta` (a link) show when logged out: ticking needs an account (DECISIONS.md D17).
+  // `finished` replaces the list once the user has done a task from every set (D22).
   daily: z.strictObject({
     title: z.string(),
     desc: z.string(),
     done: z.string(),
     loading: z.string(),
     error: z.string(),
+    finished: z.string(),
     loginPrompt: z.string(),
     loginCta: z.string(),
   }),

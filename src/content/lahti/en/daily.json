@@ -1,174 +1,174 @@
 {
-  "swap-a-word": {
-    "label": "Swap a word with someone",
-    "hint": "Teach a Finn or another newcomer one word from your language and learn one in return"
-  },
-  "compliment": {
-    "label": "Give someone a sincere compliment",
-    "hint": "Today, and in Finnish if you can"
-  },
-  "finnish-in-the-wild": {
-    "label": "Learn three Finnish words from signs",
-    "hint": "Shop windows and street signs count. Use one in a real conversation today."
-  },
-  "library-card": {
-    "label": "Get a library card and borrow something unexpected",
-    "hint": "A board game, a book in easy Finnish or a local history title"
-  },
-  "nature-reset": {
-    "label": "Spend 30 minutes outdoors",
-    "hint": "Mukkula, Pesäkallio or the Messilä woods, with your phone in your pocket"
-  },
-  "talk-to-a-cashier": {
-    "label": "Chat with a cashier in a local shop",
-    "hint": "Even just “Moi” and “Kiitos” counts"
-  },
-  "ask-at-the-bus-stop": {
-    "label": "Ask someone something at the bus stop",
-    "hint": "Which bus goes where, or when the next one comes"
-  },
-  "greet-neighbours": {
-    "label": "Greet your neighbours",
-    "hint": "A nod or a “Hei” in the stairwell is enough"
-  },
-  "check-rcli": {
-    "label": "Have a look at rcli.fi",
-    "hint": "Rotary Club Lahti International: meetings, events and how to join"
-  },
-  "sort-waste": {
-    "label": "Sort your waste by the recycling rules",
-    "hint": "Find out which bin takes bio, cardboard, glass, metal and plastic"
-  },
-  "practise-finnish": {
-    "label": "Practise Finnish for a few minutes",
-    "hint": "A tiny step takes you far"
-  },
-  "campus-contact": {
-    "label": "Find out who on campus can help you",
-    "hint": "It is easier to turn to someone you know when everything feels like too much"
-  },
-  "be-on-time": {
-    "label": "Learn a Finnish custom: be on time",
-    "hint": "Being on time is expected, especially at work: two minutes late is late"
-  },
-  "berries-and-mushrooms": {
-    "label": "Learn about picking berries and mushrooms",
-    "hint": "Everyone's rights let you pick them in the forest, but not in people's gardens"
-  },
-  "tap-water": {
-    "label": "Drink tap water",
-    "hint": "It is clean and safe in Finland, no need to buy bottled water"
-  },
-  "taste-finnish-food": {
-    "label": "Taste a Finnish food you haven't tried",
-    "hint": "For example rye bread, salmiakki or leipäjuusto"
-  },
-  "home-groceries": {
-    "label": "Find groceries from your home country",
-    "hint": "An international food shop or a supermarket's world food shelf helps with homesickness"
-  },
   "waltti-app": {
     "label": "Download the Waltti Mobiili app",
     "hint": "Buy Lahti bus tickets on your phone"
-  },
-  "commu-app": {
-    "label": "Download the Commu app",
-    "hint": "Ask for or offer help in your community. You get more when you go looking."
-  },
-  "coffee-roulette": {
-    "label": "Invite someone for a kahvitauko",
-    "hint": "Someone from another country or study programme: ask what surprised them most about Lahti"
-  },
-  "local-secret": {
-    "label": "Ask a local for their favourite hidden spot",
-    "hint": "Then go and visit it"
-  },
-  "lake-to-ski-jumps": {
-    "label": "Walk from Vesijärvi to the ski jumps",
-    "hint": "From the lakeside up to Salpausselkä. Take a photo at the top or at the viewing spot."
-  },
-  "museum-hop": {
-    "label": "Visit a Lahti museum",
-    "hint": "History, art, radio and TV or skiing: pick a favourite object and write one sentence on why"
-  },
-  "market-hall": {
-    "label": "Try a new food at the market hall",
-    "hint": "Or at a local market: karjalanpiirakka, kalakukko…"
   },
   "new-bus-route": {
     "label": "Take a bus route you've never taken",
     "hint": "Get off at a stop you don't know and find one interesting thing within five minutes' walk"
   },
-  "four-seasons": {
-    "label": "Pick a spot to photograph every season",
-    "hint": "Take the first photo today, then come back each season"
+  "club-taster": {
+    "label": "Try a club you've never been to",
+    "hint": "Sports, choir, board games, nature, Rotary or a student organisation: one session is enough"
   },
-  "sibelius-hall": {
-    "label": "Visit Sibelius Hall",
-    "hint": "Inside or outside: learn one fact about it and share it with someone"
+  "tap-water": {
+    "label": "Drink tap water",
+    "hint": "It is clean and safe in Finland, no need to buy bottled water"
   },
-  "decode-a-tradition": {
-    "label": "Ask a Finn about a tradition",
-    "hint": "What are vappu, juhannus or pikkujoulu? Write down their answer."
-  },
-  "order-in-finnish": {
-    "label": "Order your coffee or lunch in Finnish",
-    "hint": "Even if it's only “Yksi kahvi, kiitos.”"
-  },
-  "small-kindness": {
-    "label": "Do one small helpful thing",
-    "hint": "Hold a door, help carry a pram or help a newcomer with a form"
-  },
-  "pipolatka": {
-    "label": "Go play pipolätkä",
-    "hint": ""
-  },
-  "moveo-pass": {
-    "label": "Get a Moveo sports pass",
-    "hint": "The LAB and LUT campus gym, ball games and group classes in one pass"
-  },
-  "kortteliliiga": {
-    "label": "Find your club in Kortteliliiga",
-    "hint": ""
-  },
-  "finnish-plan": {
-    "label": "Make a plan for learning Finnish",
-    "hint": "A course, an app or a language café: what, when and how often"
-  },
-  "student-activities": {
-    "label": "Join a student activity at your university",
-    "hint": "An event, a club or a student union evening"
-  },
-  "reflector": {
-    "label": "Get a reflector for your jacket",
-    "hint": "Heijastin: in the dark months drivers can't see you without one"
-  },
-  "hobby-options": {
-    "label": "Find out what hobbies you could try",
-    "hint": "A hobby balances study and work life"
+  "market-hall": {
+    "label": "Try a new food at the market hall",
+    "hint": "Or at a local market: karjalanpiirakka, kalakukko…"
   },
   "sauna-stranger": {
     "label": "Talk to a stranger in a public sauna",
     "hint": "A student or community sauna: ask them their favourite Finnish word"
   },
-  "club-taster": {
-    "label": "Try a club you've never been to",
-    "hint": "Sports, choir, board games, nature, Rotary or a student organisation: one session is enough"
+  "finnish-in-the-wild": {
+    "label": "Learn three Finnish words from signs",
+    "hint": "Shop windows and street signs count. Use one in a real conversation today."
   },
-  "volunteer": {
-    "label": "Volunteer for an hour",
-    "hint": "A clean-up, a charity shop shift or a Rotary activity"
-  },
-  "newcomer-buddy": {
-    "label": "Show a newer newcomer one practical thing",
-    "hint": "The bus card, the supermarket or how to register an address"
+  "local-secret": {
+    "label": "Ask a local for their favourite hidden spot",
+    "hint": "Then go and visit it"
   },
   "rcli-meeting": {
     "label": "Go to an RCLI meeting",
     "hint": "Get support from others who are settling in. The time and place are on rcli.fi."
   },
+  "commu-app": {
+    "label": "Download the Commu app",
+    "hint": "Ask for or offer help in your community. You get more when you go looking."
+  },
+  "museum-hop": {
+    "label": "Visit a Lahti museum",
+    "hint": "History, art, radio and TV or skiing: pick a favourite object and write one sentence on why"
+  },
+  "volunteer": {
+    "label": "Volunteer for an hour",
+    "hint": "A clean-up, a charity shop shift or a Rotary activity"
+  },
+  "check-rcli": {
+    "label": "Have a look at rcli.fi",
+    "hint": "Rotary Club Lahti International: meetings, events and how to join"
+  },
+  "decode-a-tradition": {
+    "label": "Ask a Finn about a tradition",
+    "hint": "What are vappu, juhannus or pikkujoulu? Write down their answer."
+  },
   "finnish-buddy": {
     "label": "Find yourself a Finnish buddy",
     "hint": "Someone to help you with new things in Finland"
+  },
+  "campus-contact": {
+    "label": "Find out who on campus can help you",
+    "hint": "It is easier to turn to someone you know when everything feels like too much"
+  },
+  "coffee-roulette": {
+    "label": "Invite someone for a kahvitauko",
+    "hint": "Someone from another country or study programme: ask what surprised them most about Lahti"
+  },
+  "newcomer-buddy": {
+    "label": "Show a newer newcomer one practical thing",
+    "hint": "The bus card, the supermarket or how to register an address"
+  },
+  "swap-a-word": {
+    "label": "Swap a word with someone",
+    "hint": "Teach a Finn or another newcomer one word from your language and learn one in return"
+  },
+  "lake-to-ski-jumps": {
+    "label": "Walk from Vesijärvi to the ski jumps",
+    "hint": "From the lakeside up to Salpausselkä. Take a photo at the top or at the viewing spot."
+  },
+  "compliment": {
+    "label": "Give someone a sincere compliment",
+    "hint": "Today, and in Finnish if you can"
+  },
+  "sibelius-hall": {
+    "label": "Visit Sibelius Hall",
+    "hint": "Inside or outside: learn one fact about it and share it with someone"
+  },
+  "library-card": {
+    "label": "Get a library card and borrow something unexpected",
+    "hint": "A board game, a book in easy Finnish or a local history title"
+  },
+  "order-in-finnish": {
+    "label": "Order your coffee or lunch in Finnish",
+    "hint": "Even if it's only “Yksi kahvi, kiitos.”"
+  },
+  "nature-reset": {
+    "label": "Spend 30 minutes outdoors",
+    "hint": "Mukkula, Pesäkallio or the Messilä woods, with your phone in your pocket"
+  },
+  "small-kindness": {
+    "label": "Do one small helpful thing",
+    "hint": "Hold a door, help carry a pram or help a newcomer with a form"
+  },
+  "talk-to-a-cashier": {
+    "label": "Chat with a cashier in a local shop",
+    "hint": "Even just “Moi” and “Kiitos” counts"
+  },
+  "moveo-pass": {
+    "label": "Get a Moveo sports pass",
+    "hint": "The LAB and LUT campus gym, ball games and group classes in one pass"
+  },
+  "ask-at-the-bus-stop": {
+    "label": "Ask someone something at the bus stop",
+    "hint": "Which bus goes where, or when the next one comes"
+  },
+  "student-activities": {
+    "label": "Join a student activity at your university",
+    "hint": "An event, a club or a student union evening"
+  },
+  "greet-neighbours": {
+    "label": "Greet your neighbours",
+    "hint": "A nod or a “Hei” in the stairwell is enough"
+  },
+  "finnish-plan": {
+    "label": "Make a plan for learning Finnish",
+    "hint": "A course, an app or a language café: what, when and how often"
+  },
+  "sort-waste": {
+    "label": "Sort your waste by the recycling rules",
+    "hint": "Find out which bin takes bio, cardboard, glass, metal and plastic"
+  },
+  "reflector": {
+    "label": "Get a reflector for your jacket",
+    "hint": "Heijastin: in the dark months drivers can't see you without one"
+  },
+  "practise-finnish": {
+    "label": "Practise Finnish for a few minutes",
+    "hint": "A tiny step takes you far"
+  },
+  "hobby-options": {
+    "label": "Find out what hobbies you could try",
+    "hint": "A hobby balances study and work life"
+  },
+  "be-on-time": {
+    "label": "Learn a Finnish custom: be on time",
+    "hint": "Being on time is expected, especially at work: two minutes late is late"
+  },
+  "four-seasons": {
+    "label": "Pick a spot to photograph every season",
+    "hint": "Take the first photo today, then come back each season"
+  },
+  "berries-and-mushrooms": {
+    "label": "Learn about picking berries and mushrooms",
+    "hint": "Everyone's rights let you pick them in the forest, but not in people's gardens"
+  },
+  "pipolatka": {
+    "label": "Go play pipolätkä",
+    "hint": ""
+  },
+  "taste-finnish-food": {
+    "label": "Taste a Finnish food you haven't tried",
+    "hint": "For example rye bread, salmiakki or leipäjuusto"
+  },
+  "kortteliliiga": {
+    "label": "Find your club in Kortteliliiga",
+    "hint": ""
+  },
+  "home-groceries": {
+    "label": "Find groceries from your home country",
+    "hint": "An international food shop or a supermarket's world food shelf helps with homesickness"
   }
 }

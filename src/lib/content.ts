@@ -4,7 +4,7 @@ import {
   type CollectionEntry,
   type CollectionKey,
 } from 'astro:content';
-import type { DailyPoolFile } from './daily';
+import { TIERS, type DailyPoolFile } from './daily';
 import { INFO_PAGES, isInfoPage, type AuthPageId, type InfoPageId, type Locale } from './pages';
 import type { AuthPageCopy, City, CityLink } from './schema';
 
@@ -80,6 +80,18 @@ export async function loadDailyPool(city: City, lang: string): Promise<DailyPool
       if (!ids.has(id))
         throw new Error(`${file}: text for "${id}", which is not in src/content/${city.id}/daily.json`);
     }
+  }
+  // A set should have one task of each tier (D22); the schema already rejects two of a tier.
+  // A set with a tier missing still works, so it only warns (once per city, not per language).
+  if (lang === city.languages[0]) {
+    const incomplete = [...new Set(pool.map((task) => task.set))]
+      .sort((a, b) => a - b)
+      .filter((set) => pool.filter((task) => task.set === set).length < TIERS.length);
+    if (incomplete.length)
+      console.warn(
+        `src/content/${city.id}/daily.json: ${incomplete.length} set(s) have fewer than ` +
+          `${TIERS.length} tasks (one easy, one medium, one hard): ${incomplete.join(', ')}`
+      );
   }
   const texts = await load('dailyCopy', `${city.id}/${lang}`);
   return { tasks: pool.map((task) => ({ ...task, ...texts[task.id] })) };

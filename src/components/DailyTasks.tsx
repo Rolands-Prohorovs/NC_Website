@@ -1,3 +1,4 @@
+import { TIERS } from '../lib/daily';
 import { fmt, pageUrl, type PageId } from '../lib/pages';
 import { useDaily } from '../lib/progress';
 import type { City, ProgressCopy } from '../lib/schema';
@@ -24,15 +25,16 @@ type Props = {
  * placeholder rows of the same height and the real tasks replace them without moving the page.
  *
  * Logged out, the tasks are shown without checkboxes and a line asks to log in: ticking a
- * daily task needs an account (DECISIONS.md D17).
+ * daily task needs an account (DECISIONS.md D17). A day offers one set of three (D22); once the
+ * user has done a task from every set, a "you've done them all" line replaces the list.
  */
 export default function DailyTasks({ city, lang, copy, title, desc, xpLabel, headingId, page }: Props) {
   const daily = useDaily(city, lang);
   const loc = { city: city.id, lang, languages: city.languages };
   const loginUrl = `${pageUrl(loc, 'login')}?next=${encodeURIComponent(pageUrl(loc, page))}`;
 
-  // Daily tasks switched off for this city (quota 0), or nothing in the pool.
-  if (daily.quota === 0 || (daily.status === 'ready' && daily.total === 0)) return null;
+  // Nothing in the pool (a city without daily tasks).
+  if (daily.status === 'ready' && daily.total === 0 && !daily.finished) return null;
 
   return (
     <section
@@ -42,7 +44,7 @@ export default function DailyTasks({ city, lang, copy, title, desc, xpLabel, hea
     >
       <div className="group-head">
         <h2 id={headingId}>{title ?? copy.title}</h2>
-        {daily.status === 'ready' && (
+        {daily.status === 'ready' && !daily.finished && (
           <span className="group-count">
             {fmt(copy.done, { done: daily.doneCount, total: daily.total })}
           </span>
@@ -61,13 +63,19 @@ export default function DailyTasks({ city, lang, copy, title, desc, xpLabel, hea
           <p className="sr-only" role="status">
             {copy.loading}
           </p>
-          {Array.from({ length: daily.quota }, (_, i) => (
+          {TIERS.map((_, i) => (
             <div key={i} className="task task-skeleton" aria-hidden="true" />
           ))}
         </div>
       )}
 
-      {daily.status === 'ready' && (
+      {daily.status === 'ready' && daily.finished && (
+        <p className="daily-status" role="status">
+          {copy.finished}
+        </p>
+      )}
+
+      {daily.status === 'ready' && !daily.finished && (
         <div className="tasks">
           {daily.tasks.map((task) => {
             const content = (

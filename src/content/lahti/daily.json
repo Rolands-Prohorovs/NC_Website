@@ -1,176 +1,219 @@
 {
   "tasks": [
     {
-      "id": "swap-a-word",
-      "tier": "easy"
-    },
-    {
-      "id": "compliment",
-      "tier": "easy"
-    },
-    {
-      "id": "finnish-in-the-wild",
-      "tier": "easy"
-    },
-    {
-      "id": "library-card",
-      "tier": "easy"
-    },
-    {
-      "id": "nature-reset",
-      "tier": "easy"
-    },
-    {
-      "id": "talk-to-a-cashier",
-      "tier": "easy"
-    },
-    {
-      "id": "ask-at-the-bus-stop",
-      "tier": "easy"
-    },
-    {
-      "id": "greet-neighbours",
-      "tier": "easy"
-    },
-    {
-      "id": "check-rcli",
-      "tier": "easy"
-    },
-    {
-      "id": "sort-waste",
-      "tier": "easy"
-    },
-    {
-      "id": "practise-finnish",
-      "tier": "easy"
-    },
-    {
-      "id": "campus-contact",
-      "tier": "easy"
-    },
-    {
-      "id": "be-on-time",
-      "tier": "easy"
-    },
-    {
-      "id": "berries-and-mushrooms",
-      "tier": "easy"
-    },
-    {
-      "id": "tap-water",
-      "tier": "easy"
-    },
-    {
-      "id": "taste-finnish-food",
-      "tier": "easy"
-    },
-    {
-      "id": "home-groceries",
-      "tier": "easy"
-    },
-    {
       "id": "waltti-app",
-      "tier": "easy"
-    },
-    {
-      "id": "commu-app",
-      "tier": "easy"
-    },
-    {
-      "id": "coffee-roulette",
-      "tier": "medium"
-    },
-    {
-      "id": "local-secret",
-      "tier": "medium"
-    },
-    {
-      "id": "lake-to-ski-jumps",
-      "tier": "medium"
-    },
-    {
-      "id": "museum-hop",
-      "tier": "medium"
-    },
-    {
-      "id": "market-hall",
-      "tier": "medium"
+      "tier": "easy",
+      "set": 1
     },
     {
       "id": "new-bus-route",
-      "tier": "medium"
-    },
-    {
-      "id": "four-seasons",
-      "tier": "medium"
-    },
-    {
-      "id": "sibelius-hall",
-      "tier": "medium"
-    },
-    {
-      "id": "decode-a-tradition",
-      "tier": "medium"
-    },
-    {
-      "id": "order-in-finnish",
-      "tier": "medium"
-    },
-    {
-      "id": "small-kindness",
-      "tier": "medium"
-    },
-    {
-      "id": "pipolatka",
-      "tier": "medium"
-    },
-    {
-      "id": "moveo-pass",
-      "tier": "medium"
-    },
-    {
-      "id": "kortteliliiga",
-      "tier": "medium"
-    },
-    {
-      "id": "finnish-plan",
-      "tier": "medium"
-    },
-    {
-      "id": "student-activities",
-      "tier": "medium"
-    },
-    {
-      "id": "reflector",
-      "tier": "medium"
-    },
-    {
-      "id": "hobby-options",
-      "tier": "medium"
-    },
-    {
-      "id": "sauna-stranger",
-      "tier": "hard"
+      "tier": "medium",
+      "set": 1
     },
     {
       "id": "club-taster",
-      "tier": "hard"
+      "tier": "hard",
+      "set": 1
     },
     {
-      "id": "volunteer",
-      "tier": "hard"
+      "id": "tap-water",
+      "tier": "easy",
+      "set": 2
     },
     {
-      "id": "newcomer-buddy",
-      "tier": "hard"
+      "id": "market-hall",
+      "tier": "medium",
+      "set": 2
+    },
+    {
+      "id": "sauna-stranger",
+      "tier": "hard",
+      "set": 2
+    },
+    {
+      "id": "finnish-in-the-wild",
+      "tier": "easy",
+      "set": 3
+    },
+    {
+      "id": "local-secret",
+      "tier": "medium",
+      "set": 3
     },
     {
       "id": "rcli-meeting",
-      "tier": "hard"
+      "tier": "hard",
+      "set": 3
+    },
+    {
+      "id": "commu-app",
+      "tier": "easy",
+      "set": 4
+    },
+    {
+      "id": "museum-hop",
+      "tier": "medium",
+      "set": 4
+    },
+    {
+      "id": "volunteer",
+      "tier": "hard",
+      "set": 4
+    },
+    {
+      "id": "check-rcli",
+      "tier": "easy",
+      "set": 5
+    },
+    {
+      "id": "decode-a-tradition",
+      "tier": "medium",
+      "set": 5
     },
     {
       "id": "finnish-buddy",
-      "tier": "hard"
+      "tier": "hard",
+      "set": 5
+    },
+    {
+      "id": "campus-contact",
+      "tier": "easy",
+      "set": 6
+    },
+    {
+      "id": "coffee-roulette",
+      "tier": "medium",
+      "set": 6
+    },
+    {
+      "id": "newcomer-buddy",
+      "tier": "hard",
+      "set": 6
+    },
+    {
+      "id": "swap-a-word",
+      "tier": "easy",
+      "set": 7
+    },
+    {
+      "id": "lake-to-ski-jumps",
+      "tier": "medium",
+      "set": 7
+    },
+    {
+      "id": "compliment",
+      "tier": "easy",
+      "set": 8
+    },
+    {
+      "id": "sibelius-hall",
+      "tier": "medium",
+      "set": 8
+    },
+    {
+      "id": "library-card",
+      "tier": "easy",
+      "set": 9
+    },
+    {
+      "id": "order-in-finnish",
+      "tier": "medium",
+      "set": 9
+    },
+    {
+      "id": "nature-reset",
+      "tier": "easy",
+      "set": 10
+    },
+    {
+      "id": "small-kindness",
+      "tier": "medium",
+      "set": 10
+    },
+    {
+      "id": "talk-to-a-cashier",
+      "tier": "easy",
+      "set": 11
+    },
+    {
+      "id": "moveo-pass",
+      "tier": "medium",
+      "set": 11
+    },
+    {
+      "id": "ask-at-the-bus-stop",
+      "tier": "easy",
+      "set": 12
+    },
+    {
+      "id": "student-activities",
+      "tier": "medium",
+      "set": 12
+    },
+    {
+      "id": "greet-neighbours",
+      "tier": "easy",
+      "set": 13
+    },
+    {
+      "id": "finnish-plan",
+      "tier": "medium",
+      "set": 13
+    },
+    {
+      "id": "sort-waste",
+      "tier": "easy",
+      "set": 14
+    },
+    {
+      "id": "reflector",
+      "tier": "medium",
+      "set": 14
+    },
+    {
+      "id": "practise-finnish",
+      "tier": "easy",
+      "set": 15
+    },
+    {
+      "id": "hobby-options",
+      "tier": "medium",
+      "set": 15
+    },
+    {
+      "id": "be-on-time",
+      "tier": "easy",
+      "set": 16
+    },
+    {
+      "id": "four-seasons",
+      "tier": "medium",
+      "set": 16
+    },
+    {
+      "id": "berries-and-mushrooms",
+      "tier": "easy",
+      "set": 17
+    },
+    {
+      "id": "pipolatka",
+      "tier": "medium",
+      "set": 17
+    },
+    {
+      "id": "taste-finnish-food",
+      "tier": "easy",
+      "set": 18
+    },
+    {
+      "id": "kortteliliiga",
+      "tier": "medium",
+      "set": 18
+    },
+    {
+      "id": "home-groceries",
+      "tier": "easy",
+      "set": 19
     }
   ]
 }

@@ -13,6 +13,7 @@
     "done": "{done}/{total} tänään",
     "loading": "Ladataan päivän tehtäviä…",
     "error": "Päivän tehtäviä ei voitu ladata. Tarkista yhteys ja lataa sivu uudelleen.",
+    "finished": "Olet tehnyt tehtävän jokaisesta sarjasta, joten päivittäisiä tehtäviä ei ole enää jäljellä. Hienoa!",
     "loginPrompt": "Kirjaudu sisään, niin voit merkitä päivittäisiä tehtäviä tehdyiksi ja saada XP:tä.",
     "loginCta": "Kirjaudu sisään"
   },

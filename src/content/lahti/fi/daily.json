@@ -1,174 +1,174 @@
 {
-  "swap-a-word": {
-    "label": "Vaihda sana jonkun kanssa",
-    "hint": "Opeta suomalaiselle tai toiselle tulijalle yksi sana omalla kielelläsi ja opi yksi takaisin"
-  },
-  "compliment": {
-    "label": "Kehu jotakuta vilpittömästi",
-    "hint": "Tänään, ja suomeksi jos osaat"
-  },
-  "finnish-in-the-wild": {
-    "label": "Opi kolme suomen sanaa kylteistä",
-    "hint": "Näyteikkunat ja katukyltit käyvät. Käytä yhtä oikeassa keskustelussa tänään."
-  },
-  "library-card": {
-    "label": "Hanki kirjastokortti ja lainaa jotain yllättävää",
-    "hint": "Lautapeli, selkokirja tai kirja Lahden historiasta"
-  },
-  "nature-reset": {
-    "label": "Vietä 30 minuuttia ulkona",
-    "hint": "Mukkulassa, Pesäkalliolla tai Messilän metsissä, puhelin taskussa"
-  },
-  "talk-to-a-cashier": {
-    "label": "Juttele kassamyyjän kanssa paikallisessa kaupassa",
-    "hint": "Pelkkä ”moi” ja ”kiitos” riittää"
-  },
-  "ask-at-the-bus-stop": {
-    "label": "Kysy jotain bussipysäkillä",
-    "hint": "Mikä bussi menee minne tai milloin seuraava tulee"
-  },
-  "greet-neighbours": {
-    "label": "Tervehdi naapureitasi",
-    "hint": "Nyökkäys tai ”hei” rappukäytävässä riittää"
-  },
-  "check-rcli": {
-    "label": "Tutustu sivustoon rcli.fi",
-    "hint": "Rotary Club Lahti International: kokoukset, tapahtumat ja jäseneksi liittyminen (englanniksi)"
-  },
-  "sort-waste": {
-    "label": "Lajittele jätteesi kierrätysohjeiden mukaan",
-    "hint": "Selvitä, mihin astiaan bio-, kartonki-, lasi-, metalli- ja muovijäte menevät"
-  },
-  "practise-finnish": {
-    "label": "Harjoittele suomea muutama minuutti",
-    "hint": "Pienikin askel vie pitkälle"
-  },
-  "campus-contact": {
-    "label": "Selvitä, kuka kampuksella voi auttaa sinua",
-    "hint": "Tuttuun ihmiseen on helpompi ottaa yhteyttä, kun kaikki tuntuu liialta"
-  },
-  "be-on-time": {
-    "label": "Opi suomalainen tapa: ole ajoissa",
-    "hint": "Täsmällisyyttä odotetaan varsinkin töissä: kaksi minuuttia myöhässä on myöhässä"
-  },
-  "berries-and-mushrooms": {
-    "label": "Tutustu marjojen ja sienten poimintaan",
-    "hint": "Jokamiehenoikeuksien ansiosta saat poimia niitä metsästä, mutta et pihoilta"
-  },
-  "tap-water": {
-    "label": "Juo hanavettä",
-    "hint": "Se on Suomessa puhdasta ja turvallista, pullovettä ei tarvitse ostaa"
-  },
-  "taste-finnish-food": {
-    "label": "Maista suomalaista ruokaa, jota et ole ennen syönyt",
-    "hint": "Esimerkiksi ruisleipää, salmiakkia tai leipäjuustoa"
-  },
-  "home-groceries": {
-    "label": "Etsi ruokaa kotimaastasi",
-    "hint": "Etninen ruokakauppa tai marketin ulkomaisten ruokien hylly auttaa koti-ikävään"
-  },
   "waltti-app": {
     "label": "Lataa Waltti Mobiili -sovellus",
     "hint": "Osta Lahden bussiliput puhelimella"
-  },
-  "commu-app": {
-    "label": "Lataa Commu-sovellus",
-    "hint": "Pyydä tai tarjoa apua omassa yhteisössäsi. Kun etsit itse, löydät enemmän."
-  },
-  "coffee-roulette": {
-    "label": "Kutsu joku kahvitauolle",
-    "hint": "Joku toisesta maasta tai koulutusohjelmasta: kysy, mikä Lahdessa yllätti hänet eniten"
-  },
-  "local-secret": {
-    "label": "Kysy lahtelaiselta vinkkiä hänen lempipaikastaan",
-    "hint": "Paikka, jota kaikki eivät tunne. Käy sitten siellä."
-  },
-  "lake-to-ski-jumps": {
-    "label": "Kävele Vesijärveltä hyppyrimäille",
-    "hint": "Rannasta Salpausselälle. Ota kuva ylhäältä tai näköalapaikalta."
-  },
-  "museum-hop": {
-    "label": "Käy lahtelaisessa museossa",
-    "hint": "Historia, taide, radio ja tv tai hiihto: valitse lempiesineesi ja kirjoita lause siitä, miksi"
-  },
-  "market-hall": {
-    "label": "Maista uutta ruokaa kauppahallissa",
-    "hint": "Tai torilla: karjalanpiirakkaa, kalakukkoa…"
   },
   "new-bus-route": {
     "label": "Matkusta bussilla uutta reittiä",
     "hint": "Jää pois tuntemattomalla pysäkillä ja löydä jotain kiinnostavaa viiden minuutin kävelymatkan päästä"
   },
-  "four-seasons": {
-    "label": "Valitse paikka, jonka kuvaat joka vuodenaikana",
-    "hint": "Ota ensimmäinen kuva tänään ja palaa paikalle joka vuodenaikana"
+  "club-taster": {
+    "label": "Kokeile kerhoa, jossa et ole ennen käynyt",
+    "hint": "Urheilu, kuoro, lautapelit, luonto, Rotary tai opiskelijajärjestö: yksi kerta riittää"
   },
-  "sibelius-hall": {
-    "label": "Käy Sibeliustalolla",
-    "hint": "Sisällä tai ulkona: opi siitä yksi asia ja kerro se jollekulle"
+  "tap-water": {
+    "label": "Juo hanavettä",
+    "hint": "Se on Suomessa puhdasta ja turvallista, pullovettä ei tarvitse ostaa"
   },
-  "decode-a-tradition": {
-    "label": "Kysy suomalaiselta perinteestä",
-    "hint": "Mitä ovat vappu, juhannus tai pikkujoulu? Kirjoita vastaus muistiin."
-  },
-  "order-in-finnish": {
-    "label": "Tilaa kahvi tai lounas suomeksi",
-    "hint": "Vaikka vain ”Yksi kahvi, kiitos.”"
-  },
-  "small-kindness": {
-    "label": "Tee yksi pieni hyvä teko",
-    "hint": "Pidä ovea auki, auta kantamaan lastenvaunuja tai auta toista tulijaa lomakkeen kanssa"
-  },
-  "pipolatka": {
-    "label": "Lähde pelaamaan pipolätkää",
-    "hint": ""
-  },
-  "moveo-pass": {
-    "label": "Hanki Moveo-liikuntapassi",
-    "hint": "LABin ja LUTin kampuksen kuntosali, palloiluvuorot ja ryhmäliikunta yhdellä passilla"
-  },
-  "kortteliliiga": {
-    "label": "Löydä oma seurasi Kortteliliigasta",
-    "hint": ""
-  },
-  "finnish-plan": {
-    "label": "Tee suunnitelma suomen opiskeluun",
-    "hint": "Kurssi, sovellus tai kielikahvila: mitä, milloin ja kuinka usein"
-  },
-  "student-activities": {
-    "label": "Osallistu korkeakoulusi opiskelijatoimintaan",
-    "hint": "Tapahtuma, kerho tai ylioppilaskunnan ilta"
-  },
-  "reflector": {
-    "label": "Hanki heijastin takkiisi",
-    "hint": "Pimeänä vuodenaikana autoilijat eivät näe sinua ilman sitä"
-  },
-  "hobby-options": {
-    "label": "Selvitä, mitä harrastuksia voisit kokeilla",
-    "hint": "Harrastus tuo tasapainoa opiskeluun ja työhön"
+  "market-hall": {
+    "label": "Maista uutta ruokaa kauppahallissa",
+    "hint": "Tai torilla: karjalanpiirakkaa, kalakukkoa…"
   },
   "sauna-stranger": {
     "label": "Juttele tuntemattoman kanssa yleisessä saunassa",
     "hint": "Opiskelija- tai yleinen sauna: kysy, mikä on hänen lempisanansa suomeksi"
   },
-  "club-taster": {
-    "label": "Kokeile kerhoa, jossa et ole ennen käynyt",
-    "hint": "Urheilu, kuoro, lautapelit, luonto, Rotary tai opiskelijajärjestö: yksi kerta riittää"
+  "finnish-in-the-wild": {
+    "label": "Opi kolme suomen sanaa kylteistä",
+    "hint": "Näyteikkunat ja katukyltit käyvät. Käytä yhtä oikeassa keskustelussa tänään."
   },
-  "volunteer": {
-    "label": "Tee vapaaehtoistyötä tunnin ajan",
-    "hint": "Siivoustalkoot, vuoro hyväntekeväisyyskirpputorilla tai Rotary-tapahtuma"
-  },
-  "newcomer-buddy": {
-    "label": "Näytä uudemmalle tulijalle yksi käytännön asia",
-    "hint": "Bussikortti, ruokakauppa tai osoitteen rekisteröinti"
+  "local-secret": {
+    "label": "Kysy lahtelaiselta vinkkiä hänen lempipaikastaan",
+    "hint": "Paikka, jota kaikki eivät tunne. Käy sitten siellä."
   },
   "rcli-meeting": {
     "label": "Mene RCLI:n kokoukseen",
     "hint": "Saat muilta tukea asettumiseen. Aika ja paikka löytyvät osoitteesta rcli.fi."
   },
+  "commu-app": {
+    "label": "Lataa Commu-sovellus",
+    "hint": "Pyydä tai tarjoa apua omassa yhteisössäsi. Kun etsit itse, löydät enemmän."
+  },
+  "museum-hop": {
+    "label": "Käy lahtelaisessa museossa",
+    "hint": "Historia, taide, radio ja tv tai hiihto: valitse lempiesineesi ja kirjoita lause siitä, miksi"
+  },
+  "volunteer": {
+    "label": "Tee vapaaehtoistyötä tunnin ajan",
+    "hint": "Siivoustalkoot, vuoro hyväntekeväisyyskirpputorilla tai Rotary-tapahtuma"
+  },
+  "check-rcli": {
+    "label": "Tutustu sivustoon rcli.fi",
+    "hint": "Rotary Club Lahti International: kokoukset, tapahtumat ja jäseneksi liittyminen (englanniksi)"
+  },
+  "decode-a-tradition": {
+    "label": "Kysy suomalaiselta perinteestä",
+    "hint": "Mitä ovat vappu, juhannus tai pikkujoulu? Kirjoita vastaus muistiin."
+  },
   "finnish-buddy": {
     "label": "Hanki itsellesi suomalainen kaveri",
     "hint": "Joku, joka auttaa sinua uusissa asioissa Suomessa"
+  },
+  "campus-contact": {
+    "label": "Selvitä, kuka kampuksella voi auttaa sinua",
+    "hint": "Tuttuun ihmiseen on helpompi ottaa yhteyttä, kun kaikki tuntuu liialta"
+  },
+  "coffee-roulette": {
+    "label": "Kutsu joku kahvitauolle",
+    "hint": "Joku toisesta maasta tai koulutusohjelmasta: kysy, mikä Lahdessa yllätti hänet eniten"
+  },
+  "newcomer-buddy": {
+    "label": "Näytä uudemmalle tulijalle yksi käytännön asia",
+    "hint": "Bussikortti, ruokakauppa tai osoitteen rekisteröinti"
+  },
+  "swap-a-word": {
+    "label": "Vaihda sana jonkun kanssa",
+    "hint": "Opeta suomalaiselle tai toiselle tulijalle yksi sana omalla kielelläsi ja opi yksi takaisin"
+  },
+  "lake-to-ski-jumps": {
+    "label": "Kävele Vesijärveltä hyppyrimäille",
+    "hint": "Rannasta Salpausselälle. Ota kuva ylhäältä tai näköalapaikalta."
+  },
+  "compliment": {
+    "label": "Kehu jotakuta vilpittömästi",
+    "hint": "Tänään, ja suomeksi jos osaat"
+  },
+  "sibelius-hall": {
+    "label": "Käy Sibeliustalolla",
+    "hint": "Sisällä tai ulkona: opi siitä yksi asia ja kerro se jollekulle"
+  },
+  "library-card": {
+    "label": "Hanki kirjastokortti ja lainaa jotain yllättävää",
+    "hint": "Lautapeli, selkokirja tai kirja Lahden historiasta"
+  },
+  "order-in-finnish": {
+    "label": "Tilaa kahvi tai lounas suomeksi",
+    "hint": "Vaikka vain ”Yksi kahvi, kiitos.”"
+  },
+  "nature-reset": {
+    "label": "Vietä 30 minuuttia ulkona",
+    "hint": "Mukkulassa, Pesäkalliolla tai Messilän metsissä, puhelin taskussa"
+  },
+  "small-kindness": {
+    "label": "Tee yksi pieni hyvä teko",
+    "hint": "Pidä ovea auki, auta kantamaan lastenvaunuja tai auta toista tulijaa lomakkeen kanssa"
+  },
+  "talk-to-a-cashier": {
+    "label": "Juttele kassamyyjän kanssa paikallisessa kaupassa",
+    "hint": "Pelkkä ”moi” ja ”kiitos” riittää"
+  },
+  "moveo-pass": {
+    "label": "Hanki Moveo-liikuntapassi",
+    "hint": "LABin ja LUTin kampuksen kuntosali, palloiluvuorot ja ryhmäliikunta yhdellä passilla"
+  },
+  "ask-at-the-bus-stop": {
+    "label": "Kysy jotain bussipysäkillä",
+    "hint": "Mikä bussi menee minne tai milloin seuraava tulee"
+  },
+  "student-activities": {
+    "label": "Osallistu korkeakoulusi opiskelijatoimintaan",
+    "hint": "Tapahtuma, kerho tai ylioppilaskunnan ilta"
+  },
+  "greet-neighbours": {
+    "label": "Tervehdi naapureitasi",
+    "hint": "Nyökkäys tai ”hei” rappukäytävässä riittää"
+  },
+  "finnish-plan": {
+    "label": "Tee suunnitelma suomen opiskeluun",
+    "hint": "Kurssi, sovellus tai kielikahvila: mitä, milloin ja kuinka usein"
+  },
+  "sort-waste": {
+    "label": "Lajittele jätteesi kierrätysohjeiden mukaan",
+    "hint": "Selvitä, mihin astiaan bio-, kartonki-, lasi-, metalli- ja muovijäte menevät"
+  },
+  "reflector": {
+    "label": "Hanki heijastin takkiisi",
+    "hint": "Pimeänä vuodenaikana autoilijat eivät näe sinua ilman sitä"
+  },
+  "practise-finnish": {
+    "label": "Harjoittele suomea muutama minuutti",
+    "hint": "Pienikin askel vie pitkälle"
+  },
+  "hobby-options": {
+    "label": "Selvitä, mitä harrastuksia voisit kokeilla",
+    "hint": "Harrastus tuo tasapainoa opiskeluun ja työhön"
+  },
+  "be-on-time": {
+    "label": "Opi suomalainen tapa: ole ajoissa",
+    "hint": "Täsmällisyyttä odotetaan varsinkin töissä: kaksi minuuttia myöhässä on myöhässä"
+  },
+  "four-seasons": {
+    "label": "Valitse paikka, jonka kuvaat joka vuodenaikana",
+    "hint": "Ota ensimmäinen kuva tänään ja palaa paikalle joka vuodenaikana"
+  },
+  "berries-and-mushrooms": {
+    "label": "Tutustu marjojen ja sienten poimintaan",
+    "hint": "Jokamiehenoikeuksien ansiosta saat poimia niitä metsästä, mutta et pihoilta"
+  },
+  "pipolatka": {
+    "label": "Lähde pelaamaan pipolätkää",
+    "hint": ""
+  },
+  "taste-finnish-food": {
+    "label": "Maista suomalaista ruokaa, jota et ole ennen syönyt",
+    "hint": "Esimerkiksi ruisleipää, salmiakkia tai leipäjuustoa"
+  },
+  "kortteliliiga": {
+    "label": "Löydä oma seurasi Kortteliliigasta",
+    "hint": ""
+  },
+  "home-groceries": {
+    "label": "Etsi ruokaa kotimaastasi",
+    "hint": "Etninen ruokakauppa tai marketin ulkomaisten ruokien hylly auttaa koti-ikävään"
   }
 }
