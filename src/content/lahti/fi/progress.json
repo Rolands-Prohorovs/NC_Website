@@ -13,7 +13,9 @@
     "desc": "Joka päivä muutama uusi tehtävä helposta vaikeaan. Merkitse ne tehdyiksi ja saat XP:tä. Uudet tehtävät tulevat keskiyöllä.",
     "done": "{done}/{total} tänään",
     "loading": "Ladataan päivän tehtäviä…",
-    "error": "Päivän tehtäviä ei voitu ladata. Tarkista yhteys ja lataa sivu uudelleen."
+    "error": "Päivän tehtäviä ei voitu ladata. Tarkista yhteys ja lataa sivu uudelleen.",
+    "loginPrompt": "Kirjaudu sisään, niin voit merkitä päivittäisiä tehtäviä tehdyiksi ja saada XP:tä.",
+    "loginCta": "Kirjaudu sisään"
   },
   "todo": {
     "title": "Tehtävälista",

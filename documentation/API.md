@@ -47,7 +47,8 @@ Two kinds of tasks (D11, D15):
   (ids, XP) + `<lang>/progress.json` (text). Done once, can be un-ticked any time. Works without
   an account (stored on the device). All done = badge. **Each gives XP (D15).**
 - **Daily tasks**: 3 per day from a pool, one easy (5 XP), one medium (10 XP), one hard
-  (15 XP), the same for everyone in the city (D16). On the server they need an account.
+  (15 XP), the same for everyone in the city (D16). Ticking them needs an account (D17):
+  logged out, the frontend only shows today's tasks.
 
 XP from both kinds adds up to one total per user and city, which ranks the **league** (below).
 
@@ -85,7 +86,7 @@ It never needs the text.
 - When every to-do task is done, `todo.badge` becomes `{ "earnedAt": "..." }`. The badge
   is kept even if a task is un-ticked later.
 
-### Daily tasks (D16; later on the server, shape agreed now so `Progress` doesn't change)
+### Daily tasks (D16, D17)
 | Method | Path | Body | Response |
 |---|---|---|---|
 | GET | `/api/cities/:city/daily` | none | `200` + `Daily` |
@@ -115,19 +116,26 @@ It never needs the text.
   a pure function of city + date + pool, see "Daily offer algorithm" below. Nothing has to be
   stored per user to make a reload or another device show the same tasks. The user may complete
   all of them.
+- All three endpoints need a session: `401 not_logged_in` without one (D17). There is no import
+  for daily tasks: logged out they can't be ticked, so a device has nothing to send.
 - PUT/DELETE on a task that isn't in today's offer: `409 not_offered_today`. This covers
   "can't un-tick after the day has passed": yesterday's tasks are no longer offered.
 - XP is stored with each completion (the tier's XP at that moment), not recalculated from the
   pool, so changing the XP of a tier later doesn't change anyone's past XP.
-- **Until this API exists (frontend only):** the browser downloads the pool with the texts of
-  its language from a static file (`/data/<city>/<lang>/daily.json`) and runs the algorithm
-  itself (`pickDaily` in `src/lib/daily.ts`) with the **device's local date**. The state is kept
-  on the device in localStorage `daily:<city>` as
-  `{ "date": "2026-11-20", "done": ["say-moi", "library-card"], "xp": 35 }`. `date` is the
-  device's local day; if it isn't today, nothing counts as done. Ids in `done` that are not in
-  today's offer are ignored. `xp` is all XP earned from daily tasks so far (ticking adds the
-  task's XP, un-ticking the same day removes it). **Open:** this XP is not imported on login yet
-  (the import endpoint only takes to-do ticks).
+- **What the frontend does** (`useDaily` in `src/lib/progress.ts`). The texts always come from
+  a static file per city and language (`/data/<city>/<lang>/daily.json`); `offered` is matched
+  to it by id, and an offered id with no text is left out.
+  - Logged out: the browser runs the algorithm itself (`pickDaily` in `src/lib/daily.ts`) with
+    the **device's local date** and shows the tasks without checkboxes, plus a "Log in" line.
+    No ticks, no XP, nothing stored.
+  - Logged in, real API: `GET /daily` and `GET /progress` on load, and `GET /daily` again
+    once the Helsinki day has changed. A tick shows at once and is then sent with PUT/DELETE; if
+    that fails (e.g. `409` after midnight) the frontend reloads `GET /daily`. The daily part of
+    the XP is worked out as `Progress.xp` minus the XP of `Progress.todo.done`, so `xp` must
+    stay to-do XP + daily XP.
+  - Logged in, mock (`USE_MOCK_API`): the device stands in for the server, localStorage
+    `daily:<city>` = `{ "date": "2026-11-20", "done": ["say-moi"], "xp": 35 }` (`date` is the
+    device's local day; on any other day nothing counts as done). Deleted with the mock.
 
 #### Daily offer algorithm (D16)
 The frontend runs this today; the backend should implement exactly the same steps so the offer
@@ -175,9 +183,9 @@ hard `h1 h2 h3`; city `lahti`:
 | 2026-11-21 | `e5 m3 h3` | `e2 e3 m3` |
 | 2027-01-01 | `e4 m4 h2` | `e2 e3 m4` |
 
-- **Q11 (new):** the frontend uses the device's local date, the backend Helsinki time. For a
-  user abroad the offer can differ for a few hours around midnight until the API takes over.
-  Fine for v1?
+- **Q11 (answered by D17):** logged in, the server's `day` (Helsinki) is used. Only logged-out
+  visitors see the offer for the device's local date; for someone abroad it can differ for a few
+  hours around midnight, which is harmless because they can't tick it.
 - `daily_offer` in the suggested storage below is no longer needed for showing the same tasks;
   keep it only if you want a record of what was offered.
 

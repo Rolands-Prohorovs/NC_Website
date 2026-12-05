@@ -13,7 +13,9 @@
     "desc": "A few new tasks every day, from easy to hard. Tick them off for XP. New ones arrive at midnight.",
     "done": "{done}/{total} today",
     "loading": "Loading today’s tasks…",
-    "error": "Today’s tasks could not be loaded. Check your connection and reload the page."
+    "error": "Today’s tasks could not be loaded. Check your connection and reload the page.",
+    "loginPrompt": "Log in to tick off daily tasks and earn XP.",
+    "loginCta": "Log in"
   },
   "todo": {
     "title": "To do",

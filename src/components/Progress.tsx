@@ -43,6 +43,7 @@ export default function Progress({ city, loc, p, t }: Props) {
             copy={p.daily}
             xpLabel={t.xp}
             headingId="daily-title"
+            page="progress"
           />
 
           {/* One card: heading, rows, and the login line or empty state all inside it.

@@ -315,6 +315,11 @@ button.menu-link { width: 100%; border: 0; background: none; font: inherit; text
 .task-skeleton { background: rgb(255 255 255 / 55%); border-style: dashed; cursor: default; }
 .task-skeleton:hover { background: rgb(255 255 255 / 55%); }
 .daily-status { margin: 0; color: var(--muted); }
+/* Logged out: today's tasks are shown but can't be ticked (DECISIONS.md D17). */
+.task-locked { cursor: default; }
+.task-locked .box { border-style: dashed; }
+.daily-login { margin: 12px 0 0; color: var(--muted); }
+.daily-login a { color: var(--c); font-weight: 700; }
 
 /* Heading of the to-do list; its groups use h3 */
 .list-head { margin-top: 40px; }
@@ -330,7 +335,7 @@ button.menu-link { width: 100%; border: 0; background: none; font: inherit; text
   background: #fff; border: 1px solid var(--line); border-radius: 14px; cursor: pointer;
   transition: background 0.15s;
 }
-.task:hover { background: #fcfaf5; }
+.task:not(.task-locked):hover { background: #fcfaf5; }
 .task input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .box {
   width: 28px; height: 28px; flex: none; display: grid; place-items: center; border-radius: 9px;

@@ -84,6 +84,7 @@ export default function Home({ city, loc, h, p, t }: Props) {
               desc={d.dailyDesc}
               xpLabel={t.xp}
               headingId="daily-title"
+              page="home"
             />
 
             <section className="task-group panel" aria-labelledby="todo-title">

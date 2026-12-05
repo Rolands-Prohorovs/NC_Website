@@ -151,13 +151,16 @@ export const progressSchema = z.strictObject({
   tasksLabel: z.string(),
   tasksDone: z.string(),
   // Daily tasks section; `done` is the counter, e.g. "{done}/{total} today". `loading` and
-  // `error` show while today's tasks are fetched after the page has loaded.
+  // `error` show while today's tasks are fetched after the page has loaded. `loginPrompt` +
+  // `loginCta` (a link) show when logged out: ticking needs an account (DECISIONS.md D17).
   daily: z.strictObject({
     title: z.string(),
     desc: z.string(),
     done: z.string(),
     loading: z.string(),
     error: z.string(),
+    loginPrompt: z.string(),
+    loginCta: z.string(),
   }),
   // Heading of the to-do list, above the groups.
   todo: z.strictObject({ title: z.string(), desc: z.string() }),

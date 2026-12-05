@@ -1,4 +1,4 @@
-import { fmt } from '../lib/pages';
+import { fmt, pageUrl, type PageId } from '../lib/pages';
 import { useDaily } from '../lib/progress';
 import type { City, ProgressCopy } from '../lib/schema';
 
@@ -12,6 +12,8 @@ type Props = {
   xpLabel: string;
   /** Must be unique on the page: it labels the section. */
   headingId: string;
+  /** The page this is on: logging in from the login line comes back here. */
+  page: PageId;
 };
 
 /**
@@ -20,9 +22,14 @@ type Props = {
  *
  * Today's tasks are only known in the browser (see `useDaily`), so the server renders
  * placeholder rows of the same height and the real tasks replace them without moving the page.
+ *
+ * Logged out, the tasks are shown without checkboxes and a line asks to log in: ticking a
+ * daily task needs an account (DECISIONS.md D17).
  */
-export default function DailyTasks({ city, lang, copy, title, desc, xpLabel, headingId }: Props) {
+export default function DailyTasks({ city, lang, copy, title, desc, xpLabel, headingId, page }: Props) {
   const daily = useDaily(city, lang);
+  const loc = { city: city.id, lang, languages: city.languages };
+  const loginUrl = `${pageUrl(loc, 'login')}?next=${encodeURIComponent(pageUrl(loc, page))}`;
 
   // Daily tasks switched off for this city (quota 0), or nothing in the pool.
   if (daily.quota === 0 || (daily.status === 'ready' && daily.total === 0)) return null;
@@ -62,24 +69,42 @@ export default function DailyTasks({ city, lang, copy, title, desc, xpLabel, hea
 
       {daily.status === 'ready' && (
         <div className="tasks">
-          {daily.tasks.map((task) => (
-            <label key={task.id} className="task">
-              <input
-                type="checkbox"
-                checked={daily.done.has(task.id)}
-                onChange={() => daily.toggle(task.id)}
-              />
-              <span className="box" aria-hidden="true" />
-              <span className="task-text">
-                <strong>{task.label}</strong>
-                {task.hint && <small>{task.hint}</small>}
-              </span>
-              <span className="task-xp">
-                +{task.xp} {xpLabel}
-              </span>
-            </label>
-          ))}
+          {daily.tasks.map((task) => {
+            const content = (
+              <>
+                <span className="task-text">
+                  <strong>{task.label}</strong>
+                  {task.hint && <small>{task.hint}</small>}
+                </span>
+                <span className="task-xp">
+                  +{task.xp} {xpLabel}
+                </span>
+              </>
+            );
+            return daily.locked ? (
+              <div key={task.id} className="task task-locked">
+                <span className="box" aria-hidden="true" />
+                {content}
+              </div>
+            ) : (
+              <label key={task.id} className="task">
+                <input
+                  type="checkbox"
+                  checked={daily.done.has(task.id)}
+                  onChange={() => daily.toggle(task.id)}
+                />
+                <span className="box" aria-hidden="true" />
+                {content}
+              </label>
+            );
+          })}
         </div>
+      )}
+
+      {daily.status === 'ready' && daily.locked && (
+        <p className="daily-login">
+          {copy.loginPrompt} <a href={loginUrl}>{copy.loginCta}</a>
+        </p>
       )}
     </section>
   );
