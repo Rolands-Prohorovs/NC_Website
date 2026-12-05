@@ -1,39 +1,175 @@
 {
   "tasks": [
     {
-      "id": "placeholder-mail",
+      "id": "swap-a-word",
       "tier": "easy"
     },
     {
-      "id": "placeholder-finnish",
+      "id": "compliment",
       "tier": "easy"
     },
     {
-      "id": "placeholder-say-hi",
+      "id": "finnish-in-the-wild",
       "tier": "easy"
     },
     {
-      "id": "placeholder-walk",
+      "id": "library-card",
+      "tier": "easy"
+    },
+    {
+      "id": "nature-reset",
+      "tier": "easy"
+    },
+    {
+      "id": "talk-to-a-cashier",
+      "tier": "easy"
+    },
+    {
+      "id": "ask-at-the-bus-stop",
+      "tier": "easy"
+    },
+    {
+      "id": "greet-neighbours",
+      "tier": "easy"
+    },
+    {
+      "id": "check-rcli",
+      "tier": "easy"
+    },
+    {
+      "id": "sort-waste",
+      "tier": "easy"
+    },
+    {
+      "id": "practise-finnish",
+      "tier": "easy"
+    },
+    {
+      "id": "campus-contact",
+      "tier": "easy"
+    },
+    {
+      "id": "be-on-time",
+      "tier": "easy"
+    },
+    {
+      "id": "berries-and-mushrooms",
+      "tier": "easy"
+    },
+    {
+      "id": "tap-water",
+      "tier": "easy"
+    },
+    {
+      "id": "taste-finnish-food",
+      "tier": "easy"
+    },
+    {
+      "id": "home-groceries",
+      "tier": "easy"
+    },
+    {
+      "id": "waltti-app",
+      "tier": "easy"
+    },
+    {
+      "id": "commu-app",
+      "tier": "easy"
+    },
+    {
+      "id": "coffee-roulette",
       "tier": "medium"
     },
     {
-      "id": "placeholder-cook",
+      "id": "local-secret",
       "tier": "medium"
     },
     {
-      "id": "placeholder-new-place",
+      "id": "lake-to-ski-jumps",
       "tier": "medium"
     },
     {
-      "id": "placeholder-event",
+      "id": "museum-hop",
+      "tier": "medium"
+    },
+    {
+      "id": "market-hall",
+      "tier": "medium"
+    },
+    {
+      "id": "new-bus-route",
+      "tier": "medium"
+    },
+    {
+      "id": "four-seasons",
+      "tier": "medium"
+    },
+    {
+      "id": "sibelius-hall",
+      "tier": "medium"
+    },
+    {
+      "id": "decode-a-tradition",
+      "tier": "medium"
+    },
+    {
+      "id": "order-in-finnish",
+      "tier": "medium"
+    },
+    {
+      "id": "small-kindness",
+      "tier": "medium"
+    },
+    {
+      "id": "pipolatka",
+      "tier": "medium"
+    },
+    {
+      "id": "moveo-pass",
+      "tier": "medium"
+    },
+    {
+      "id": "kortteliliiga",
+      "tier": "medium"
+    },
+    {
+      "id": "finnish-plan",
+      "tier": "medium"
+    },
+    {
+      "id": "student-activities",
+      "tier": "medium"
+    },
+    {
+      "id": "reflector",
+      "tier": "medium"
+    },
+    {
+      "id": "hobby-options",
+      "tier": "medium"
+    },
+    {
+      "id": "sauna-stranger",
       "tier": "hard"
     },
     {
-      "id": "placeholder-finnish-only",
+      "id": "club-taster",
       "tier": "hard"
     },
     {
-      "id": "placeholder-invite",
+      "id": "volunteer",
+      "tier": "hard"
+    },
+    {
+      "id": "newcomer-buddy",
+      "tier": "hard"
+    },
+    {
+      "id": "rcli-meeting",
+      "tier": "hard"
+    },
+    {
+      "id": "finnish-buddy",
       "tier": "hard"
     }
   ]
