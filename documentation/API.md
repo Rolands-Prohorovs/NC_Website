@@ -36,16 +36,15 @@ D11, D12, D15, D16, D-open-1 and D-open-5.
 - Rate limit on login/register (10 tries / 15 min per IP + nickname): `429 too_many_attempts`.
 - Error codes: `nickname_taken`, `invalid_nickname`, `weak_password`, `wrong_credentials`
   (same code for an unknown nickname and a wrong password), `not_logged_in`.
-- **Q4 (D-open-5): forgotten password.** Option A: "make a new account". Option B: register returns
-  a one-time `recoveryCode` once, and `POST /api/auth/recover { nickname, recoveryCode, newPassword }`
-  sets a new password.
+- **Forgotten password (agreed, Q4, D18):** no reset and no recovery code. The user makes a new
+  account; the login page says so. No endpoint needed.
 
 ## Progress (D9, D11, D15, D-open-1)
 Two kinds of tasks (D11, D15):
 - **To-do list**: the few things nearly every newcomer has to do (8 for Lahti: documents,
   housing, insurance, keys, phone number, university email, DVV, bank), defined in `city.json`
   (ids, XP) + `<lang>/progress.json` (text). Done once, can be un-ticked any time. Works without
-  an account (stored on the device). All done = badge. **Each gives XP (D15).**
+  an account (stored on the device). **Each gives XP (D15).**
 - **Daily tasks**: 3 per day from a pool, one easy (5 XP), one medium (10 XP), one hard
   (15 XP), the same for everyone in the city (D16). Ticking them needs an account (D17):
   logged out, the frontend only shows today's tasks.
@@ -83,8 +82,7 @@ It never needs the text.
 - There is no `mandatory` flag any more (D15 replaced D13): every to-do task is a must-do.
 - To-do XP: ticking adds the task's XP (from `city.json`), un-ticking removes it again, so
   ticking and un-ticking can't farm XP. Imported ticks give XP too.
-- When every to-do task is done, `todo.badge` becomes `{ "earnedAt": "..." }`. The badge
-  is kept even if a task is un-ticked later.
+- The badge needs daily tasks as well as the to-do list, see "Badge" under Progress below.
 
 ### Daily tasks (D16, D17)
 | Method | Path | Body | Response |
@@ -194,12 +192,20 @@ hard `h1 h2 h3`; city `lahti`:
 // Progress
 {
   "city": "lahti",
-  "todo": { "done": ["sim", "keys", "dvv"], "total": 8, "badge": null },
+  "todo": { "done": ["sim", "keys", "dvv"], "total": 8 },
   "xp": 60,          // to-do XP + daily XP
-  "level": 1,
-  "streak": { "current": 3, "best": 3, "lastDay": "2026-11-20" }
+  "streak": { "current": 3, "best": 3, "lastDay": "2026-11-20" },
+  "badge": { "earnedAt": null, "dailyDays": 37 }
 }
 ```
+
+- **Badge (agreed, D20):** `badge.dailyDays` = the number of different days (Helsinki time) on
+  which the user completed at least one daily task; they don't have to be in a row. The badge is
+  earned at the first moment that all to-do tasks are done **and** `dailyDays` reaches
+  `city.json` `daily.badgeDays` (100 for Lahti). Then `earnedAt` is set and never cleared, even
+  if a to-do task is un-ticked later. Un-ticking a daily task on the same day lowers `dailyDays`
+  again if it was that day's only one. The frontend reads `badgeDays` from the content to show
+  "37 / 100 days".
 
 - **Streak (agreed, Q6):** a streak day is a day (Helsinki time) on which the user completed at
   least one daily task **or** ticked a to-do task for the first time. Only the first tick of a
@@ -208,9 +214,7 @@ hard `h1 h2 h3`; city `lahti`:
   Until daily tasks exist, the streak can only come from to-do ticks.
 - `streak.current` is still shown on the day after `lastDay` (the user can still keep it); it
   drops to 0 once a whole day has passed without activity. `best` is never lowered.
-- **Q7: level.** Not decided yet. Proposal stays: fixed XP thresholds per level in the backend;
-  the frontend only shows `level` (+ `xpForNextLevel` if we want a progress bar). Until then the
-  frontend uses 100 XP per level (`src/lib/level.ts`).
+- **No levels (agreed, Q7, D19):** only the XP total is shown, so `Progress` has no `level`.
 - **Frontend today:** the streak is always 0. Every place that shows it reads one hook,
   `useStreak()` in `src/lib/streak.ts`, which is where `streak.current` gets plugged in.
 - **Un-ticking (Q8, updated by D15):** to-do tasks can be un-ticked any time, which removes
@@ -225,15 +229,25 @@ XP = sum of `daily_done.xp` + XP of the tasks in `todo_done`; streak days = dist
 ## League (D15)
 | Method | Path | Body | Response |
 |---|---|---|---|
-| GET | `/api/cities/:city/league?limit=20` | none | `200` + `[{ nickname, xp, rank }]` |
+| GET | `/api/cities/:city/league?limit=50` | none | `200` + `League` |
 
-- **All users** with an account are in it (no opt-in, changed by D15), highest XP first. Equal
-  XP shares a rank (1, 2, 2, 4). Public: readable without logging in.
-- **Q10:** if the logged-in user is outside the top `limit`, also return their own row?
-  Include users with 0 XP? Must be mentioned on the privacy page (nickname + XP are public).
-- **Until this endpoint exists (frontend only):** `src/lib/league.ts` returns a few invented
-  players (`MOCK_PLAYERS`, same `USE_MOCK_API` switch as auth) and adds the logged-in user with
-  the XP stored on their device. Logged-out visitors see the table and a "Log in" line.
+```json
+// League
+{
+  "top": [{ "nickname": "moomin42", "xp": 145, "rank": 1 }, ...],
+  "me": { "nickname": "roltik", "xp": 20, "rank": 155 }
+}
+```
+
+- **All users** with an account are in it, also with 0 XP (no opt-in, D15), highest XP first.
+  Equal XP shares a rank (1, 2, 2, 4). Public: readable without logging in. Must be mentioned on
+  the privacy page (nickname + XP are public).
+- `top` = the first `limit` rows (frontend sends 50, D21). `me` = the logged-in user's own row,
+  also when it is in `top`; `null` when logged out. The frontend shows `me` after `top` with a
+  dotted line when it isn't among them (agreed, Q10, D21).
+- **Until this endpoint exists (frontend only):** `src/lib/league.ts` ranks a few invented
+  players (`MOCK_PLAYERS`, same `USE_MOCK_API` switch as auth) together with the logged-in user
+  and the XP stored on their device. Logged-out visitors see the table and a "Log in" line.
 
 ## Later (not in v1 unless there is time)
 - Live bus data proxy (ROADMAP "Automation"): e.g. `GET /api/cities/:city/transit/plan?from=..&to=..`

@@ -1,5 +1,7 @@
-// Levels: every XP_PER_LEVEL points is one level. Shared by the Progress and Home pages.
-// TODO (API.md Q7): the backend will send `level`; until then the frontend derives it from XP.
+// Levels: every XP_PER_LEVEL points is one level.
+// DEPRECATED (DECISIONS.md D19, 2026-12-05): there are no levels any more and the frontend no
+// longer uses this file. Kept only because backend/src/progress.ts still imports it for the old
+// `level` field; delete it once the backend drops that field.
 
 export const XP_PER_LEVEL = 100;
 

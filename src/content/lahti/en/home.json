@@ -4,7 +4,7 @@
   "subtitle": "A friendly guide for international students, made by Rotary Club Lahti International.",
   "dashboard": {
     "statsLabel": "Your progress so far",
-    "xpEmpty": "tick your first task to earn XP",
+    "xpEmpty": "Tick your first task to earn XP",
     "dailyTitle": "Today’s daily tasks",
     "dailyDesc": "Small things for today, from easy to hard. New ones arrive at midnight.",
     "todoTitle": "Your to-do list",

@@ -60,7 +60,9 @@ export default function Progress({ city, loc, p, t }: Props) {
                 {league.map((row) => (
                   <li
                     key={row.nickname.toLowerCase()}
-                    className={row.me ? 'league-row league-me' : 'league-row'}
+                    className={['league-row', row.me && 'league-me', row.gap && 'league-gap']
+                      .filter(Boolean)
+                      .join(' ')}
                     aria-current={row.me ? 'true' : undefined}
                   >
                     <span className="league-rank">

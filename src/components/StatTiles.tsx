@@ -1,4 +1,3 @@
-import { levelOf } from '../lib/level';
 import { fmt } from '../lib/pages';
 import type { Progress } from '../lib/progress';
 import type { ProgressCopy, SiteCopy } from '../lib/schema';
@@ -13,13 +12,12 @@ type Props = {
   compact?: boolean;
   /** Accessible name of the row, when the page has no heading for it. */
   label?: string;
-  /** Shown in the XP tile instead of the level line while the user has 0 XP. */
+  /** Shown in the XP tile instead of `p.xpHint` while the user has 0 XP. */
   xpEmptyHint?: string;
 };
 
-/** The three tiles shared by Progress and Home: level/XP, streak, to-do progress. */
+/** The three tiles shared by Progress and Home: XP, streak, to-do progress. */
 export default function StatTiles({ cityId, progress, p, t, compact, label, xpEmptyHint }: Props) {
-  const level = levelOf(progress.xp);
   const tasksPct = progress.total ? (progress.doneCount / progress.total) * 100 : 0;
 
   // Last 7 days as dots, assuming the streak runs up to today.
@@ -37,14 +35,8 @@ export default function StatTiles({ cityId, progress, p, t, compact, label, xpEm
         <strong className="tile-big">
           {progress.xp} <small>{t.xp}</small>
         </strong>
-        <span className="tile-sub">
-          {progress.xp === 0 && xpEmptyHint
-            ? `${fmt(p.level, { n: level.level })} · ${xpEmptyHint}`
-            : `${fmt(p.level, { n: level.level })} · ${fmt(p.toNext, { n: level.toNext })}`}
-        </span>
-        <span className="meter" aria-hidden="true">
-          <i style={{ width: `${level.pct}%` }} />
-        </span>
+        {/* Only the total: there are no levels (DECISIONS.md D19). */}
+        <span className="tile-sub">{progress.xp === 0 && xpEmptyHint ? xpEmptyHint : p.xpHint}</span>
       </div>
 
       <div className="tile">

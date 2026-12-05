@@ -34,6 +34,9 @@ export const citySchema = z.strictObject({
   daily: z.strictObject({
     xp: z.strictObject(tierNumbers),
     perDay: z.strictObject(tierNumbers),
+    // The badge needs all to-do tasks done plus at least one daily task done on this many
+    // different days (DECISIONS.md D20): how long the pool lasts before tasks come back.
+    badgeDays: z.number().int().min(1),
   }),
 });
 
@@ -107,7 +110,7 @@ export const homeSchema = z.strictObject({
   dashboard: z.strictObject({
     // Accessible name of the stats row.
     statsLabel: z.string(),
-    // XP tile at 0 XP, after "Level 1 · ".
+    // XP tile at 0 XP, instead of progress.json `xpHint`.
     xpEmpty: z.string(),
     dailyTitle: z.string(),
     dailyDesc: z.string(),
@@ -144,8 +147,8 @@ export const progressSchema = z.strictObject({
   title: z.string(),
   subtitle: z.string(),
   xpLabel: z.string(),
-  level: z.string(),
-  toNext: z.string(),
+  // Under the XP total: where XP comes from. There are no levels (DECISIONS.md D19).
+  xpHint: z.string(),
   streakLabel: z.string(),
   streakHint: z.string(),
   tasksLabel: z.string(),

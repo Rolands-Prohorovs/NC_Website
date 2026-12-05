@@ -29,7 +29,7 @@ Goal: show the new content format on one real page.
 - [x] Living in Lahti page: rewrite in the short format with official sources (EN). Start from the content already there; main reference: City of Lahti Newcomer's Guide (see SOURCES.md). Done for 12 of 25 topics; the rest have no official source yet (SOURCES.md "Needs a source")
 - [x] Log every source used in `SOURCES.md`
 - [x] Add `source` + `checked` (date) to topics; show "Official source / checked <date>" in the UI. Changed 2026-11-24: the `checked` dates were removed from the content and the UI; the button stays and the dates are kept only in SOURCES.md
-- [ ] With Timofei: first draft of the API spec (auth, progress, streak, XP). Draft 2 is in `API.md`; Q4, Q7, Q9, Q10 (league) still open
+- [ ] With Timofei: first draft of the API spec (auth, progress, streak, XP). Draft 2 is in `API.md`; Q4, Q7, Q10 answered 2026-12-05 (D18, D19, D21)
 - [ ] Find out what the Rotary club's hosting supports (see Risks), ask at the meeting if unknown
 
 ## Phase B: Nov 11 to Nov 19 (Rotary presentation) ~10 h
@@ -44,7 +44,7 @@ Goal: the whole site looks like the finished product, on a phone.
 
 ## Phase C: Nov 19 to Dec 17 (feature freeze) ~40 h
 - [ ] Styling and colours (Miro step 4): final visual design
-- [ ] Progress page logic: streak and a badge when all to-do tasks are done (D9, D11). Streak shows 0 with an empty state until the backend sends it (`useStreak()` in `src/lib/streak.ts`, 2026-11-14)
+- [ ] Progress page logic: streak and the badge (D20: all to-do tasks + daily tasks on 100 different days; look not designed yet). Levels removed 2026-12-05 (D19), the XP tile shows only the total. League: top 50 + your own row (D21), done against the mock 2026-12-05. Streak shows 0 with an empty state until the backend sends it (`useStreak()` in `src/lib/streak.ts`, 2026-11-14)
 - [x] Daily tasks system (D11, D16): tiered pool in content (easy 5 / medium 10 / hard 15 XP), "today's 3" picked from it (same for everyone, seeded by city + date), ticks and XP on the device. Done 2026-11-14 with a pool of 9 **placeholder** tasks; the selection moves to the backend later (API.md "Daily offer algorithm")
 - [ ] Write the real daily task pool (~300, EN + FI) and import it: `node scripts/import-daily.mjs tasks.csv --replace`. 2026-12-05: the 43 tasks from the RCLI feedback (19 easy, 18 medium, 6 hard) replaced the placeholders; the Finnish needs a native read-through, and `pipolatka` and `kortteliliiga` have no hint yet
 - [x] Daily tasks need an account (D17), 2026-12-05: logged out they are shown without checkboxes and with a "Log in" line; logged in, `useDaily` uses `GET/PUT/DELETE /api/cities/:city/daily` once `USE_MOCK_API` is false. Needs those 3 endpoints from Timofei

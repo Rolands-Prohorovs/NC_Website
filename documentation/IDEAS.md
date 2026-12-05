@@ -12,7 +12,7 @@ How it works:
 | Idea | From | Status | Note |
 |---|---|---|---|
 | 3 daily tasks: easy, medium, bold | Contact, 11-19 | Planned (already built, D16) | |
-| Say what points are for (levels, badges) | Poll, 11-19 | Planned, scope to decide | Smallest version: named levels from XP + existing badge. Needs D-open-7 |
+| Say what points are for (levels, badges) | Poll, 11-19 | Planned | No levels (D19): XP ranks the league (D21) and counts towards nothing else; the badge is D20 |
 | Names of the developers on the site | Poll, 11-19 | Planned | Footer |
 | Brighter accent colour (orange or another bright colour) | Poll x2, 11-19 | Planned | In the styling step; mixed signal (one form respondent liked the colours) |
 | Safety hint on tasks involving strangers | Contact, 11-19 | Planned | Public place, no personal details |

@@ -361,6 +361,8 @@ button.menu-link { width: 100%; border: 0; background: none; font: inherit; text
 .league-rank { flex: none; width: 28px; text-align: center; font-family: var(--display); font-weight: 700; color: var(--muted); }
 .league-name { flex: 1; min-width: 0; font-weight: 700; overflow-wrap: anywhere; }
 .league-me .badge { background: var(--c); color: #fff; }
+/* The user's own row below the top places: a dotted line shows that places were skipped. */
+.league-gap { border-top: 2px dashed var(--line); }
 .league-empty, .league-join { margin: 0; padding: 14px 18px; border-top: 1px solid var(--line); color: var(--muted); }
 .league-join a { color: var(--c); font-weight: 700; }
 /* Next to the short daily list the card would be much taller, so from 720px the rows scroll
