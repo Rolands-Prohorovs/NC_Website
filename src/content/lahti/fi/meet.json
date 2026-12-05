@@ -18,8 +18,7 @@
           "source": {
             "label": "Rotary Club Lahti International (englanniksi)",
             "url": "https://rcli.fi/"
-          },
-          "checked": "2026-11-15"
+          }
         },
         {
           "id": "rotary-meeting",
@@ -39,8 +38,7 @@
           "source": {
             "label": "Rotary Club Lahti International (englanniksi)",
             "url": "https://rcli.fi/"
-          },
-          "checked": "2026-11-15"
+          }
         },
         {
           "id": "rotary-contact",
@@ -76,8 +74,7 @@
           "source": {
             "label": "Rotary Club Lahti International (englanniksi)",
             "url": "https://rcli.fi/contact-us/"
-          },
-          "checked": "2026-11-15"
+          }
         }
       ]
     },

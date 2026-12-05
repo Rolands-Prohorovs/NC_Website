@@ -78,8 +78,7 @@
           "source": {
             "label": "Lahden kaupunki: Joukkoliikenne",
             "url": "https://www.lahti.fi/asuminen-ja-ymparisto/liikenne-ja-kadut/joukkoliikenne/"
-          },
-          "checked": "2026-11-03"
+          }
         },
         {
           "label": "Vuokra-asunnon etsiminen",
@@ -113,8 +112,7 @@
           "source": {
             "label": "Lahden kaupunki: Living in Lahti (englanniksi)",
             "url": "https://www.lahti.fi/en/newcomers-guide/living-in-lahti/"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "label": "Oleskelulupa tai EU-rekisteröinti",
@@ -179,8 +177,7 @@
           "source": {
             "label": "Migri: Opiskelu Suomessa",
             "url": "https://migri.fi/opiskelu-suomessa"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "identity-code",
@@ -213,8 +210,7 @@
           "source": {
             "label": "DVV: Ulkomaalaisen rekisteröinti",
             "url": "https://dvv.fi/ulkomaalaisen-rekisterointi"
-          },
-          "checked": "2026-11-03"
+          }
         },
         {
           "id": "kela",
@@ -241,8 +237,7 @@
           "source": {
             "label": "Kela: Korkeakouluopiskelijan terveydenhoitomaksu",
             "url": "https://www.kela.fi/terveydenhoitomaksu"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "label": "Raha ja pankkitili",
@@ -267,8 +262,7 @@
           "source": {
             "label": "Lahden kaupunki: Moving to Lahti (englanniksi)",
             "url": "https://www.lahti.fi/en/newcomers-guide/moving-to-lahti/"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "label": "Puhelinnumero",
@@ -297,8 +291,7 @@
           "source": {
             "label": "Lahden kaupunki: Moving to Lahti (englanniksi)",
             "url": "https://www.lahti.fi/en/newcomers-guide/moving-to-lahti/"
-          },
-          "checked": "2026-11-06"
+          }
         }
       ]
     },
@@ -339,8 +332,7 @@
           "source": {
             "label": "LSL: Liput ja hinnat",
             "url": "https://www.lsl.fi/liput-ja-hinnat/"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "health",
@@ -356,8 +348,7 @@
           "source": {
             "label": "Lahden kaupunki: Sosiaali- ja terveyspalvelut",
             "url": "https://www.lahti.fi/vapaa-aika/sosiaali-ja-terveyspalvelut/"
-          },
-          "checked": "2026-11-03"
+          }
         },
         {
           "label": "Ruokakaupat",
@@ -382,8 +373,7 @@
           "source": {
             "label": "Palpa: usein kysytyt kysymykset",
             "url": "https://www.palpa.fi/kuluttajille/ukk/"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "label": "Kirpputorit ja löydöt",
@@ -416,8 +406,7 @@
           "source": {
             "label": "Fida: Lahden myymälä",
             "url": "https://fida.fi/myymalat/lahti/"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "label": "Tekemistä ja vapaa-aika",
@@ -440,8 +429,7 @@
           "source": {
             "label": "Visit Lahti: Tapahtumat",
             "url": "https://visitlahti.fi/etusivu/tapahtumat/"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "gyms",
@@ -483,8 +471,7 @@
           "source": {
             "label": "Lahden kaupunki: Liikunta ja ulkoilu",
             "url": "https://www.lahti.fi/vapaa-aika/liikunta-ja-ulkoilu/"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "label": "International House Lahti",
@@ -508,8 +495,7 @@
           "source": {
             "label": "Lahden kaupunki: International House Lahti",
             "url": "https://www.lahti.fi/tyo-ja-yrittaminen/international-house-lahti/"
-          },
-          "checked": "2026-11-03"
+          }
         },
         {
           "label": "Verokortti",
@@ -536,8 +522,7 @@
           "source": {
             "label": "Lahden kaupunki: Moving to Lahti (englanniksi)",
             "url": "https://www.lahti.fi/en/newcomers-guide/moving-to-lahti/"
-          },
-          "checked": "2026-11-03"
+          }
         }
       ]
     },

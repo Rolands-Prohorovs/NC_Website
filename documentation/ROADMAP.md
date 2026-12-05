@@ -28,7 +28,7 @@ Goal: show the new content format on one real page.
 - [x] Design the "short format" for a topic (see Content format below) and add it to `schema.ts`
 - [x] Living in Lahti page: rewrite in the short format with official sources (EN). Start from the content already there; main reference: City of Lahti Newcomer's Guide (see SOURCES.md). Done for 12 of 25 topics; the rest have no official source yet (SOURCES.md "Needs a source")
 - [x] Log every source used in `SOURCES.md`
-- [x] Add `source` + `checked` (date) to topics; show "Official source / checked <date>" in the UI
+- [x] Add `source` + `checked` (date) to topics; show "Official source / checked <date>" in the UI. Changed 2026-11-24: the `checked` dates were removed from the content and the UI; the button stays and the dates are kept only in SOURCES.md
 - [ ] With Timofei: first draft of the API spec (auth, progress, streak, XP). Draft 2 is in `API.md`; Q4, Q7, Q9, Q10 (league) still open
 - [ ] Find out what the Rotary club's hosting supports (see Risks), ask at the meeting if unknown
 
@@ -68,7 +68,7 @@ Goal: the whole site looks like the finished product, on a phone.
 Nobody reads walls of text. Each topic becomes:
 - **one-line summary**: the answer in one sentence
 - **steps or key facts**: 2 to 5 short bullets
-- **official source** button + "checked <date>"
+- **official source** button (the date it was checked is logged in SOURCES.md, not shown on the site)
 - optional chips: "what you need" (passport, residence permit...), cost, time
 Longer text only where it really helps (culture, etiquette).
 
@@ -78,7 +78,7 @@ Rule: copy only stable facts; link to the official page for anything that change
 |---|---|
 | Bus routes, stops, timetables, journey planning | Digitransit routing API (covers the Waltti region incl. Lahti/LSL). Needs a free API key, so call it **through the backend**, never from the browser |
 | Airport -> Lahti, trains | Deep link into a journey planner (zero maintenance) |
-| Ticket prices, office opening hours, DVV/Kela/bank steps | No API: short summary + link to official page + "checked" date |
+| Ticket prices, office opening hours, DVV/Kela/bank steps | No API: short summary + link to official page (checked date logged in SOURCES.md) |
 | Broken official links | Build-time link checker |
 | Weather / daylight for the winter section (nice to have) | FMI open data |
 

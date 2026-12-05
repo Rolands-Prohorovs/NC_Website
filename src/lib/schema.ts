@@ -75,7 +75,6 @@ export const siteSchema = z.strictObject({
     jumpTo: z.string(),
     sources: z.string(),
     officialSource: z.string(),
-    checked: z.string(),
     need: z.string(),
     cost: z.string(),
     time: z.string(),
@@ -214,12 +213,10 @@ const topic = z
     label: z.string(),
     ...short,
     sections: z.array(topicSection).optional(),
-    // Official page the facts come from, and the day they were last confirmed there.
+    // Official page the facts come from. When it was last confirmed is logged in SOURCES.md only.
     source: link.optional(),
-    checked: z.iso.date().optional(),
   })
   .refine(notStepsAndFacts, stepsOrFacts)
-  .refine((t) => !t.source === !t.checked, { message: 'source and checked go together' })
   // Every short-format topic needs an official source (DECISIONS.md D10).
   .refine((t) => !t.summary || t.source, { message: 'a topic with a summary needs a source' })
   // No empty placeholders: a topic that isn't written yet stays out of the file.

@@ -5,7 +5,8 @@ content review, testing (link checks) and thesis writing.
 
 How to use it:
 - Add a source when you use it for content, with the page/topic it supports.
-- `Checked` = date the information was last confirmed on the source page.
+- `Checked` = date the information was last confirmed on the source page. This file is the only
+  place the date is kept: the site shows the "Official source" button without a date.
 - The same URL also goes into the topic's `source` field in the content JSON.
 - A topic has one `source` (the "Official source" button). When its facts come from more than
   one page, the others are listed here and usually also appear in the topic's `links`.
@@ -125,7 +126,7 @@ The Finnish pages (`fi/living.json`, `fi/students.json`) have the same topics as
 ones and link to the Finnish version of each page where the site has one. Each Finnish URL was
 taken from the English page's own language link (`hreflang="fi"` or its language switcher),
 never guessed, and answered HTTP 200 on 2026-11-14. Only the link was verified that day, not
-the facts on the Finnish page, so the `checked` dates in the fi files are the same as in en.
+the facts on the Finnish page, so the `Checked` dates above apply to the English pages.
 
 Topic sources (the "Virallinen lähde" button):
 

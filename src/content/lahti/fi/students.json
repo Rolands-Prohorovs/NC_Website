@@ -27,8 +27,7 @@
           "source": {
             "label": "eLAB: Lahden kampus",
             "url": "https://elab.lab.fi/fi/kampukset/lahden-kampus"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "first-steps",
@@ -50,8 +49,7 @@
           "source": {
             "label": "eLAB: Opintojen aloittaminen",
             "url": "https://elab.lab.fi/fi/opintojen-aloittaminen"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "student-card",
@@ -88,8 +86,7 @@
           "source": {
             "label": "KOE: Jäsenyys",
             "url": "https://www.koe.fi/liity"
-          },
-          "checked": "2026-11-06"
+          }
         }
       ]
     },
@@ -114,8 +111,7 @@
           "source": {
             "label": "eLAB: Lahden kampus",
             "url": "https://elab.lab.fi/fi/kampukset/lahden-kampus"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "lunch",
@@ -135,8 +131,7 @@
           "source": {
             "label": "Kela: Ateriatuki",
             "url": "https://www.kela.fi/ateriatuki"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "library",
@@ -154,8 +149,7 @@
           "source": {
             "label": "eLAB: LUT-tiedekirjasto",
             "url": "https://elab.lab.fi/fi/opintojen-ohjaus-ja-palvelut/lut-tiedekirjasto"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "sports",
@@ -176,8 +170,7 @@
           "source": {
             "label": "eLAB: MOVEO Lahti",
             "url": "https://elab.lab.fi/fi/opintojen-ohjaus-ja-palvelut/opiskelijoiden-tuki-ja-hyvinvointipalvelut/moveo-hyvinvointi-ja"
-          },
-          "checked": "2026-11-06"
+          }
         }
       ]
     },
@@ -205,8 +198,7 @@
           "source": {
             "label": "eLAB: Opiskelijoiden asiakaspalvelu",
             "url": "https://elab.lab.fi/fi/opintojen-ohjaus-ja-palvelut/opiskelijoiden-asiakaspalvelu"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "health",
@@ -245,8 +237,7 @@
           "source": {
             "label": "YTHS: Lahti",
             "url": "https://www.yths.fi/palvelupisteet/lahti/"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "student-life",
@@ -264,8 +255,7 @@
           "source": {
             "label": "LAB: Opiskelijatapahtumien ABC",
             "url": "https://lab.fi/fi/artikkeli/kurkistus-opiskelijaelamaan-opiskelijatapahtumien-abc"
-          },
-          "checked": "2026-11-06"
+          }
         }
       ]
     }

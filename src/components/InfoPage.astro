@@ -3,7 +3,7 @@
  * One component for Students, Living in Lahti and Meet people.
  * Rendered to plain HTML: topics open and close with <details>, so no JavaScript is needed.
  */
-import { fmt, type InfoPageId, type Locale } from '../lib/pages';
+import type { InfoPageId, Locale } from '../lib/pages';
 import type { InfoCopy, SiteCopy } from '../lib/schema';
 import LinkList from './LinkList.astro';
 import TopicContent from './TopicContent.astro';
@@ -21,10 +21,6 @@ interface Props {
   loc: Locale;
 }
 const { page, copy, ui, loc } = Astro.props;
-
-const dateFormat = new Intl.DateTimeFormat(loc.lang, { day: 'numeric', month: 'long', year: 'numeric' });
-/** "2026-11-03" -> "3 November 2026" / "3. marraskuuta 2026". */
-const showDate = (iso: string) => dateFormat.format(new Date(`${iso}T00:00:00Z`));
 ---
 
 <section class="hero hero-compact">
@@ -69,12 +65,11 @@ const showDate = (iso: string) => dateFormat.format(new Date(`${iso}T00:00:00Z`)
                   </div>
                 ))}
 
-                {topic.source && topic.checked && (
+                {topic.source && (
                   <p class="topic-source">
                     <a class="source-btn" href={topic.source.url} target="_blank" rel="noreferrer">
                       {ui.officialSource}: {topic.source.label}
                     </a>
-                    <span>{fmt(ui.checked, { date: showDate(topic.checked) })}</span>
                   </p>
                 )}
               </div>

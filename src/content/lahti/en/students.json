@@ -27,8 +27,7 @@
           "source": {
             "label": "eLAB: Lahti campus",
             "url": "https://elab.lab.fi/en/campuses/lahti-campus"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "first-steps",
@@ -50,8 +49,7 @@
           "source": {
             "label": "eLAB: Starting studies",
             "url": "https://elab.lab.fi/en/starting-studies"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "student-card",
@@ -88,8 +86,7 @@
           "source": {
             "label": "KOE: Membership",
             "url": "https://www.koe.fi/liity"
-          },
-          "checked": "2026-11-06"
+          }
         }
       ]
     },
@@ -114,8 +111,7 @@
           "source": {
             "label": "eLAB: Lahti campus",
             "url": "https://elab.lab.fi/en/campuses/lahti-campus"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "lunch",
@@ -135,8 +131,7 @@
           "source": {
             "label": "Kela: Meal subsidy",
             "url": "https://www.kela.fi/meal-subsidy"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "library",
@@ -154,8 +149,7 @@
           "source": {
             "label": "eLAB: LUT Academic Library",
             "url": "https://elab.lab.fi/en/study-guidance-and-support-services/lut-academic-library"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "sports",
@@ -176,8 +170,7 @@
           "source": {
             "label": "eLAB: Moveo sport and well-being",
             "url": "https://elab.lab.fi/en/study-guidance-and-support-services/student-support-and-wellbeing/moveo-sport-and-well-being"
-          },
-          "checked": "2026-11-06"
+          }
         }
       ]
     },
@@ -205,8 +198,7 @@
           "source": {
             "label": "eLAB: Student customer service",
             "url": "https://elab.lab.fi/en/study-guidance-and-support-services/student-customer-service"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "health",
@@ -245,8 +237,7 @@
           "source": {
             "label": "FSHS: Lahti",
             "url": "https://www.yths.fi/en/service-units/lahti-2/"
-          },
-          "checked": "2026-11-06"
+          }
         },
         {
           "id": "student-life",
@@ -264,8 +255,7 @@
           "source": {
             "label": "LAB: The ABCs of student events",
             "url": "https://lab.fi/en/story/peek-student-life-abcs-student-events"
-          },
-          "checked": "2026-11-06"
+          }
         }
       ]
     }
