@@ -23,6 +23,10 @@
     "label": "Juttele tuntemattoman kanssa yleisessä saunassa",
     "hint": "Opiskelija- tai yleinen sauna: kysy, mikä on hänen lempisanansa suomeksi"
   },
+  "commu-app": {
+    "label": "Lataa Commu-sovellus",
+    "hint": "Pyydä tai tarjoa apua omassa yhteisössäsi. Kun etsit itse, löydät enemmän."
+  },
   "finnish-in-the-wild": {
     "label": "Opi kolme suomen sanaa kylteistä",
     "hint": "Näyteikkunat ja katukyltit käyvät. Käytä yhtä oikeassa keskustelussa tänään."
@@ -31,129 +35,97 @@
     "label": "Kysy lahtelaiselta vinkkiä hänen lempipaikastaan",
     "hint": "Paikka, jota kaikki eivät tunne. Käy sitten siellä."
   },
-  "rcli-meeting": {
-    "label": "Mene RCLI:n kokoukseen",
-    "hint": "Saat muilta tukea asettumiseen. Aika ja paikka löytyvät osoitteesta rcli.fi."
-  },
-  "commu-app": {
-    "label": "Lataa Commu-sovellus",
-    "hint": "Pyydä tai tarjoa apua omassa yhteisössäsi. Kun etsit itse, löydät enemmän."
+  "check-rcli": {
+    "label": "Tutustu sivustoon rcli.fi",
+    "hint": "Rotary Club Lahti International: kokoukset, tapahtumat ja jäseneksi liittyminen (englanniksi)"
   },
   "museum-hop": {
     "label": "Käy lahtelaisessa museossa",
     "hint": "Historia, taide, radio ja tv tai hiihto: valitse lempiesineesi ja kirjoita lause siitä, miksi"
   },
-  "volunteer": {
-    "label": "Tee vapaaehtoistyötä tunnin ajan",
-    "hint": "Siivoustalkoot, vuoro hyväntekeväisyyskirpputorilla tai Rotary-tapahtuma"
-  },
-  "check-rcli": {
-    "label": "Tutustu sivustoon rcli.fi",
-    "hint": "Rotary Club Lahti International: kokoukset, tapahtumat ja jäseneksi liittyminen (englanniksi)"
-  },
-  "decode-a-tradition": {
-    "label": "Kysy suomalaiselta perinteestä",
-    "hint": "Mitä ovat vappu, juhannus tai pikkujoulu? Kirjoita vastaus muistiin."
-  },
-  "finnish-buddy": {
-    "label": "Hanki itsellesi suomalainen kaveri",
-    "hint": "Joku, joka auttaa sinua uusissa asioissa Suomessa"
-  },
-  "campus-contact": {
-    "label": "Selvitä, kuka kampuksella voi auttaa sinua",
-    "hint": "Tuttuun ihmiseen on helpompi ottaa yhteyttä, kun kaikki tuntuu liialta"
-  },
-  "coffee-roulette": {
-    "label": "Kutsu joku kahvitauolle",
-    "hint": "Joku toisesta maasta tai koulutusohjelmasta: kysy, mikä Lahdessa yllätti hänet eniten"
-  },
-  "newcomer-buddy": {
-    "label": "Näytä uudemmalle tulijalle yksi käytännön asia",
-    "hint": "Bussikortti, ruokakauppa tai osoitteen rekisteröinti"
-  },
-  "swap-a-word": {
-    "label": "Vaihda sana jonkun kanssa",
-    "hint": "Opeta suomalaiselle tai toiselle tulijalle yksi sana omalla kielelläsi ja opi yksi takaisin"
-  },
-  "lake-to-ski-jumps": {
-    "label": "Kävele Vesijärveltä hyppyrimäille",
-    "hint": "Rannasta Salpausselälle. Ota kuva ylhäältä tai näköalapaikalta."
-  },
-  "compliment": {
-    "label": "Kehu jotakuta vilpittömästi",
-    "hint": "Tänään, ja suomeksi jos osaat"
-  },
-  "sibelius-hall": {
-    "label": "Käy Sibeliustalolla",
-    "hint": "Sisällä tai ulkona: opi siitä yksi asia ja kerro se jollekulle"
-  },
-  "library-card": {
-    "label": "Hanki kirjastokortti ja lainaa jotain yllättävää",
-    "hint": "Lautapeli, selkokirja tai kirja Lahden historiasta"
-  },
-  "order-in-finnish": {
-    "label": "Tilaa kahvi tai lounas suomeksi",
-    "hint": "Vaikka vain ”Yksi kahvi, kiitos.”"
+  "rcli-meeting": {
+    "label": "Mene RCLI:n kokoukseen",
+    "hint": "Saat muilta tukea asettumiseen. Aika ja paikka löytyvät osoitteesta rcli.fi."
   },
   "nature-reset": {
     "label": "Vietä 30 minuuttia ulkona",
     "hint": "Mukkulassa, Pesäkalliolla tai Messilän metsissä, puhelin taskussa"
   },
-  "small-kindness": {
-    "label": "Tee yksi pieni hyvä teko",
-    "hint": "Pidä ovea auki, auta kantamaan lastenvaunuja tai auta toista tulijaa lomakkeen kanssa"
+  "campus-contact": {
+    "label": "Selvitä, kuka kampuksella voi auttaa sinua",
+    "hint": "Tuttuun ihmiseen on helpompi ottaa yhteyttä, kun kaikki tuntuu liialta"
+  },
+  "volunteer": {
+    "label": "Tee vapaaehtoistyötä tunnin ajan",
+    "hint": "Siivoustalkoot, vuoro hyväntekeväisyyskirpputorilla tai Rotary-tapahtuma"
   },
   "talk-to-a-cashier": {
     "label": "Juttele kassamyyjän kanssa paikallisessa kaupassa",
     "hint": "Pelkkä ”moi” ja ”kiitos” riittää"
   },
-  "moveo-pass": {
-    "label": "Hanki Moveo-liikuntapassi",
-    "hint": "LABin ja LUTin kampuksen kuntosali, palloiluvuorot ja ryhmäliikunta yhdellä passilla"
+  "swap-a-word": {
+    "label": "Vaihda sana jonkun kanssa",
+    "hint": "Opeta suomalaiselle tai toiselle tulijalle yksi sana omalla kielelläsi ja opi yksi takaisin"
   },
-  "ask-at-the-bus-stop": {
-    "label": "Kysy jotain bussipysäkillä",
-    "hint": "Mikä bussi menee minne tai milloin seuraava tulee"
-  },
-  "student-activities": {
-    "label": "Osallistu korkeakoulusi opiskelijatoimintaan",
-    "hint": "Tapahtuma, kerho tai ylioppilaskunnan ilta"
+  "decode-a-tradition": {
+    "label": "Kysy suomalaiselta perinteestä",
+    "hint": "Mitä ovat vappu, juhannus tai pikkujoulu? Kirjoita vastaus muistiin."
   },
   "greet-neighbours": {
     "label": "Tervehdi naapureitasi",
     "hint": "Nyökkäys tai ”hei” rappukäytävässä riittää"
   },
-  "finnish-plan": {
-    "label": "Tee suunnitelma suomen opiskeluun",
-    "hint": "Kurssi, sovellus tai kielikahvila: mitä, milloin ja kuinka usein"
+  "lake-to-ski-jumps": {
+    "label": "Kävele Vesijärveltä hyppyrimäille",
+    "hint": "Rannasta Salpausselälle. Ota kuva ylhäältä tai näköalapaikalta."
+  },
+  "finnish-buddy": {
+    "label": "Hanki itsellesi suomalainen kaveri",
+    "hint": "Joku, joka auttaa sinua uusissa asioissa Suomessa"
   },
   "sort-waste": {
     "label": "Lajittele jätteesi kierrätysohjeiden mukaan",
     "hint": "Selvitä, mihin astiaan bio-, kartonki-, lasi-, metalli- ja muovijäte menevät"
   },
-  "reflector": {
-    "label": "Hanki heijastin takkiisi",
-    "hint": "Pimeänä vuodenaikana autoilijat eivät näe sinua ilman sitä"
+  "compliment": {
+    "label": "Kehu jotakuta vilpittömästi",
+    "hint": "Tänään, ja suomeksi jos osaat"
+  },
+  "coffee-roulette": {
+    "label": "Kutsu joku kahvitauolle",
+    "hint": "Joku toisesta maasta tai koulutusohjelmasta: kysy, mikä Lahdessa yllätti hänet eniten"
   },
   "practise-finnish": {
     "label": "Harjoittele suomea muutama minuutti",
     "hint": "Pienikin askel vie pitkälle"
   },
-  "hobby-options": {
-    "label": "Selvitä, mitä harrastuksia voisit kokeilla",
-    "hint": "Harrastus tuo tasapainoa opiskeluun ja työhön"
+  "sibelius-hall": {
+    "label": "Käy Sibeliustalolla",
+    "hint": "Sisällä tai ulkona: opi siitä yksi asia ja kerro se jollekulle"
+  },
+  "newcomer-buddy": {
+    "label": "Näytä uudemmalle tulijalle yksi käytännön asia",
+    "hint": "Bussikortti, ruokakauppa tai osoitteen rekisteröinti"
   },
   "be-on-time": {
     "label": "Opi suomalainen tapa: ole ajoissa",
     "hint": "Täsmällisyyttä odotetaan varsinkin töissä: kaksi minuuttia myöhässä on myöhässä"
   },
-  "four-seasons": {
-    "label": "Valitse paikka, jonka kuvaat joka vuodenaikana",
-    "hint": "Ota ensimmäinen kuva tänään ja palaa paikalle joka vuodenaikana"
+  "library-card": {
+    "label": "Hanki kirjastokortti ja lainaa jotain yllättävää",
+    "hint": "Lautapeli, selkokirja tai kirja Lahden historiasta"
+  },
+  "student-activities": {
+    "label": "Osallistu korkeakoulusi opiskelijatoimintaan",
+    "hint": "Tapahtuma, kerho tai ylioppilaskunnan ilta"
   },
   "berries-and-mushrooms": {
     "label": "Tutustu marjojen ja sienten poimintaan",
     "hint": "Jokamiehenoikeuksien ansiosta saat poimia niitä metsästä, mutta et pihoilta"
+  },
+  "order-in-finnish": {
+    "label": "Tilaa kahvi tai lounas suomeksi",
+    "hint": "Vaikka vain ”Yksi kahvi, kiitos.”"
   },
   "pipolatka": {
     "label": "Lähde pelaamaan pipolätkää",
@@ -163,6 +135,10 @@
     "label": "Maista suomalaista ruokaa, jota et ole ennen syönyt",
     "hint": "Esimerkiksi ruisleipää, salmiakkia tai leipäjuustoa"
   },
+  "small-kindness": {
+    "label": "Tee yksi pieni hyvä teko",
+    "hint": "Pidä ovea auki, auta kantamaan lastenvaunuja tai auta toista tulijaa lomakkeen kanssa"
+  },
   "kortteliliiga": {
     "label": "Löydä oma seurasi Kortteliliigasta",
     "hint": ""
@@ -170,5 +146,457 @@
   "home-groceries": {
     "label": "Etsi ruokaa kotimaastasi",
     "hint": "Etninen ruokakauppa tai marketin ulkomaisten ruokien hylly auttaa koti-ikävään"
+  },
+  "moveo-pass": {
+    "label": "Hanki Moveo-liikuntapassi",
+    "hint": "LABin ja LUTin kampuksen kuntosali, palloiluvuorot ja ryhmäliikunta yhdellä passilla"
+  },
+  "invite-over": {
+    "label": "Kutsu joku kylään ruoalle tai kahville",
+    "hint": "Opiskelukaveri, naapuri tai suomalainen: sovi päivä jo tänään"
+  },
+  "say-kiitos": {
+    "label": "Sano ”kiitos” aina kun se sopii",
+    "hint": "Bussikuskille, kassalle tai ovenpitäjälle"
+  },
+  "ask-at-the-bus-stop": {
+    "label": "Kysy jotain bussipysäkillä",
+    "hint": "Mikä bussi menee minne tai milloin seuraava tulee"
+  },
+  "event-alone": {
+    "label": "Mene tapahtumaan, jossa et tunne ketään",
+    "hint": "Tapaaminen, opiskelijailta tai harrasteilta: viivy vähintään tunti"
+  },
+  "try-pulla": {
+    "label": "Maista pullaa tai korvapuustia kahvin kanssa",
+    "hint": "Klassinen suomalainen kahvitauon herkku, jota saa melkein joka kahvilasta ja kaupasta"
+  },
+  "finnish-plan": {
+    "label": "Tee suunnitelma suomen opiskeluun",
+    "hint": "Kurssi, sovellus tai kielikahvila: mitä, milloin ja kuinka usein"
+  },
+  "introduce-yourself": {
+    "label": "Esittäydy uudelle ihmiselle suomeksi",
+    "hint": "”Hei, olen…”, mistä olet kotoisin ja yksi kysymys"
+  },
+  "read-a-label": {
+    "label": "Lue yhden ruokapakkauksen tuoteseloste suomeksi",
+    "hint": "Etsi sanat ”sokeri”, ”maito” tai ”vehnä” ja katso tuntemattomat sanat sanakirjasta"
+  },
+  "reflector": {
+    "label": "Hanki heijastin takkiisi",
+    "hint": "Pimeänä vuodenaikana autoilijat eivät näe sinua ilman sitä"
+  },
+  "chat-with-a-finn": {
+    "label": "Keskustele suomalaisen kanssa viisi minuuttia",
+    "hint": "Kysy paikallisvinkkiä: ”Tiedätkö hyvän paikan…?”"
+  },
+  "dress-for-weather": {
+    "label": "Suunnittele asut erilaisille säille",
+    "hint": "Valitse asu aurinkoiselle, sateiselle, pilviselle ja sumuiselle päivälle. Suomalaiset sanovat, ettei ole huonoa säätä, vain vääriä vaatteita"
+  },
+  "hobby-options": {
+    "label": "Selvitä, mitä harrastuksia voisit kokeilla",
+    "hint": "Harrastus tuo tasapainoa opiskeluun ja työhön"
+  },
+  "neighbour-coffee": {
+    "label": "Kutsu naapuri kahville",
+    "hint": "Koputa oveen tai jätä viesti rappuun: ”Kahville?”"
+  },
+  "open-your-mail": {
+    "label": "Tarkista kaikki postisi: postilaatikko, sähköposti ja verkkoviestit",
+    "hint": "Viestit DVV:ltä, Kelalta, Migriltä, verottajalta tai oppilaitokseltasi jäävät helposti huomaamatta, ja monet tulevat verkossa"
+  },
+  "four-seasons": {
+    "label": "Valitse paikka, jonka kuvaat joka vuodenaikana",
+    "hint": "Ota ensimmäinen kuva tänään ja palaa paikalle joka vuodenaikana"
+  },
+  "sign-up-volunteer": {
+    "label": "Ilmoittaudu vapaaehtoiseksi",
+    "hint": "Löydä yhdistys, Punainen Risti tai oppilaitoksesi vapaaehtoistoiminta ja lähetä viesti tai tarjoa apua Commussa"
+  },
+  "look-at-kela": {
+    "label": "Tutustu kela.fi-sivustoon",
+    "hint": "Kela hoitaa Suomen sosiaaliturvaa: katso, mitä se tarjoaa opiskelijoille ja asukkaille"
+  },
+  "swimming-and-sauna": {
+    "label": "Käy uimahallissa tai yleisessä saunassa",
+    "hint": "Tarkista ensin aukioloajat ja hinta"
+  },
+  "join-talkoot": {
+    "label": "Osallistu talkoisiin",
+    "hint": "Naapuruston siivous tai puutarhapäivä: kysy taloyhtiöstä tai yhdistykseltä"
+  },
+  "count-to-ten": {
+    "label": "Opettele laskemaan kymmeneen suomeksi",
+    "hint": "Yksi, kaksi, kolme… Lue sitten jokin hinta tai bussinumero ääneen"
+  },
+  "harbour-visit": {
+    "label": "Kävele Lahden satamaan",
+    "hint": "Katso järvelle laiturilta: kahvi lähistöllä kelpaa myös"
+  },
+  "organise-hangout": {
+    "label": "Järjestä pieni tapaaminen",
+    "hint": "Pelilta, piknik tai kävely: kutsu kolme ihmistä"
+  },
+  "days-of-the-week": {
+    "label": "Opettele viikonpäivät suomeksi",
+    "hint": "Maanantaista sunnuntaihin: kerro jollekulle, mikä päivä on"
+  },
+  "cook-finnish": {
+    "label": "Valmista suomalainen ruoka",
+    "hint": "Lohikeitto, makaronilaatikko tai karjalanpaisti: etsi resepti ja kokeile"
+  },
+  "teach-a-skill": {
+    "label": "Opeta jollekulle jotain 30 minuutin ajan",
+    "hint": "Ruokalaji, korttipeli, tanssiaskel tai fraaseja omalla kielelläsi"
+  },
+  "two-hellos": {
+    "label": "Opettele kaksi tapaa tervehtiä",
+    "hint": "”Moi” sopii lähes kaikkialle, ”Hyvää päivää” on muodollisempi"
+  },
+  "cook-your-own": {
+    "label": "Valmista ruoka kotimaastasi ja jaa se",
+    "hint": "Tarjoa maistiainen naapurille tai opiskelukaverille ja kerro, mitä se on"
+  },
+  "learn-from-a-finn": {
+    "label": "Pyydä suomalaista opettamaan sinulle jotain",
+    "hint": "Ruoanlaittoa, neulomista, kalastusta tai saunatapoja: anna hänen valita"
+  },
+  "easy-finnish-news": {
+    "label": "Lue yksi uutinen Ylen selkouutisista",
+    "hint": "Uutiset selkosuomeksi: etsi viisi sinulle tuntematonta sanaa"
+  },
+  "try-a-sport": {
+    "label": "Kokeile Suomessa suosittua lajia",
+    "hint": "Salibandy, luistelu tai hiihto: yksi kokeilukerta riittää"
+  },
+  "sign-up-course": {
+    "label": "Ilmoittaudu kurssille tai harrasteryhmään",
+    "hint": "Kansalaisopistossa on edullisia kursseja: valitse yksi"
+  },
+  "finnish-radio": {
+    "label": "Kuuntele suomalaista radiota 15 minuuttia",
+    "hint": "Mikä tahansa kanava käy: huomaa sanat, jotka tunnistat"
+  },
+  "kirpputori": {
+    "label": "Käy kirpputorilla",
+    "hint": "Käytetyn tavaran ostaminen on suomalaisten suosikkipuuhaa: etsi jotain tarpeellista edullisesti"
+  },
+  "book-in-finnish": {
+    "label": "Varaa jotain suomeksi",
+    "hint": "Kampaaja, pöytä tai aika: käytä suomea puhelimessa tai verkossa"
+  },
+  "finnish-song": {
+    "label": "Kuuntele suomalainen kappale ja etsi siitä yksi sana",
+    "hint": "Artisti on vapaa, kaikkea ei tarvitse ymmärtää"
+  },
+  "finnish-lesson": {
+    "label": "Tee yksi suomen oppitunti loppuun",
+    "hint": "Sovelluksen oppitunti, video tai kirjan luku: lopeta, kun se on valmis"
+  },
+  "dip-in-water": {
+    "label": "Pulahda järveen, mereen tai avantoon",
+    "hint": "Kesällä järveen. Talvella avantoon ryhmän kanssa, ei koskaan yksin"
+  },
+  "finnish-show": {
+    "label": "Katso kymmenen minuuttia suomalaista ohjelmaa",
+    "hint": "Laita suomenkieliset tekstit päälle, niin luet ja kuulet sanat yhtä aikaa"
+  },
+  "send-a-postcard": {
+    "label": "Lähetä postikortti Lahdesta",
+    "hint": "Osta kortti ja postimerkki ja lähetä se jollekulle kotiin"
+  },
+  "talk-to-a-tutor": {
+    "label": "Varaa lyhyt keskustelu opettajan tai opinto-ohjaajan kanssa",
+    "hint": "Puhukaa siitä, miten opinnot sujuvat: se on täysin tavallista"
+  },
+  "finnish-berries": {
+    "label": "Maista suomalaista marjatuotetta",
+    "hint": "Mustikka, puolukka tai lakka: hilloa, mehua tai piirakkaa"
+  },
+  "local-news-story": {
+    "label": "Lue paikallinen uutinen suomeksi",
+    "hint": "Valitse yksi Lahti-aiheinen uutinen, etsi viisi sanaa ja kerro siitä jollekulle"
+  },
+  "ask-for-help": {
+    "label": "Pyydä apua johonkin, mikä tuntuu vaikealta",
+    "hint": "Lomake, suomen lause tai bussireitti: suomalaiset auttavat, kun heiltä pyytää"
+  },
+  "campus-lunch": {
+    "label": "Syö lounas kampuksen ravintolassa",
+    "hint": "Opiskelijalounas on yleensä edullinen ja sisältää salaatin ja leivän: tarkista hinta ensin"
+  },
+  "study-somewhere-new": {
+    "label": "Opiskele tai lue uudessa paikassa",
+    "hint": "Kirjasto, kahvila tai kampuksen oleskelutila: vaihda totuttua paikkaasi"
+  },
+  "only-finnish-hour": {
+    "label": "Yritä puhua vain suomea tunnin ajan",
+    "hint": "Kauppa, bussi tai lounaan tilaus: aloita suomeksi, ennen kuin vaihdat englantiin"
+  },
+  "return-bottles": {
+    "label": "Palauta pulloja tai tölkkejä pantilla",
+    "hint": "Käytä kaupan palautusautomaattia ja vie kuitti kassalle"
+  },
+  "new-cafe": {
+    "label": "Kokeile kahvilaa, jossa et ole ennen käynyt",
+    "hint": "Tilaa jotain, minkä nimeä et vielä osaa lausua"
+  },
+  "ask-to-sit": {
+    "label": "Kysy, voitko istua jonkun pöytään ruokalassa",
+    "hint": "”Saako tähän istua?” riittää"
+  },
+  "laundry-rules": {
+    "label": "Selvitä, miten pyykinpesu toimii talossasi",
+    "hint": "Monessa talossa yhteisessä pesutuvassa on varattavia vuoroja: katso ilmoitustaululta tai kysy naapurilta"
+  },
+  "weekday-lunch": {
+    "label": "Syö arkilounas ravintolassa",
+    "hint": "Monessa ravintolassa on edullinen lounas arkisin: etsi kyltti"
+  },
+  "invite-a-walk": {
+    "label": "Kutsu joku kävelylle metsään tai järven rantaan",
+    "hint": "Opiskelukaveri tai naapuri: raikas ilma helpottaa juttelua"
+  },
+  "quiet-hours": {
+    "label": "Selvitä talosi hiljaiset tunnit",
+    "hint": "Usein klo 22–7: katso talon järjestyssäännöt"
+  },
+  "nature-spot-near-home": {
+    "label": "Etsi luontokohde läheltä kotiasi",
+    "hint": "Katso kartalta metsä, järvi tai polku 30 minuutin säteellä ja mene sinne"
+  },
+  "ask-in-class": {
+    "label": "Kysy kysymys luennolla tai seminaarissa",
+    "hint": "Tai vastaa yhteen: äänesi on tärkeä luokkahuoneessa"
+  },
+  "dress-in-layers": {
+    "label": "Harjoittele pukeutumista kerroksittain",
+    "hint": "Pohjakerros, lämmin välikerros ja tuulta pitävä päällinen: villa toimii puuvillaa paremmin"
+  },
+  "ask-where-is": {
+    "label": "Kysy kaupassa ”Anteeksi, missä on…?”",
+    "hint": "Löydä tuote myyjän avulla suomeksi"
+  },
+  "write-about-yourself": {
+    "label": "Kirjoita itsestäsi kolme lausetta suomeksi ja lue ne ääneen",
+    "hint": "Opiskelukaverille, naapurille tai kielikaverille"
+  },
+  "noon-daylight": {
+    "label": "Käy ulkona päivänvalossa 15 minuuttia",
+    "hint": "Talvella päivät ovat lyhyitä, ja lounastauon kävely auttaa jaksamaan"
+  },
+  "loyalty-card": {
+    "label": "Liity kauppaketjun kanta-asiakkaaksi",
+    "hint": "S-Bonus ja Plussa tuovat bonuksia ruokaostoksista: kysy kassalta"
+  },
+  "ask-for-career-advice": {
+    "label": "Pyydä joltakulta 15 minuuttia uraneuvontaa",
+    "hint": "Opettaja, alumni tai rotarijäsen: miten Suomessa löytää työpaikan?"
+  },
+  "lake-walk": {
+    "label": "Kävele Vesijärven rannalla 15 minuuttia",
+    "hint": "Järvi on Lahden takapiha: katsele vettä, veneitä tai jäätä"
+  },
+  "compare-prices": {
+    "label": "Vertaile yhden ostoskorin hintaa kahdessa kaupassa",
+    "hint": "Valitse viisi tuotetta ja katso, kumpi kauppa on halvempi"
+  },
+  "career-event": {
+    "label": "Mene ura- tai verkostoitumistapahtumaan",
+    "hint": "Tervehdi yhtä ihmistä ja kysy, mitä hän tekee: tarkista ensin aika ja paikka"
+  },
+  "find-an-event": {
+    "label": "Etsi yksi tapahtuma Lahdesta tältä viikolta",
+    "hint": "Katso lahti.fi, oppilaitoksesi sivut tai ilmoitustaulu: sinun ei tarvitse mennä"
+  },
+  "track-spending": {
+    "label": "Kirjaa ylös kaikki tämänpäiväiset menosi",
+    "hint": "Kahvikin lasketaan: näet, mihin rahasi menevät"
+  },
+  "look-for-a-job": {
+    "label": "Etsi osa-aikatyötä ja lähetä yksi hakemus",
+    "hint": "Tarkista ensin oleskelulupasi työaikarajoitukset"
+  },
+  "save-112": {
+    "label": "Tallenna puhelimeesi 112 ja yksi numero lisää",
+    "hint": "112 on Suomen hätänumero: tallenna myös vuokranantajasi numero"
+  },
+  "canteen-chat": {
+    "label": "Vaihda muutama sana ruokalassa tai jonossa",
+    "hint": "”Onko tämä paikka vapaa?” tai ”Mitä sinä otit?” riittää alkuun"
+  },
+  "thank-you-note": {
+    "label": "Kirjoita kiitosviesti suomeksi",
+    "hint": "Jollekulle, joka on auttanut sinua Suomessa: ”Kiitos avusta!”"
+  },
+  "untranslatable-word": {
+    "label": "Opettele suomen sana, jolle ei ole oikeaa käännöstä",
+    "hint": "Sisu, kaamos tai talkoot: onko omassa kielessäsi vastaava sana?"
+  },
+  "student-union-site": {
+    "label": "Etsi opiskelijakuntasi verkkosivut",
+    "hint": "Katso, mitä tapahtumia ja etuja se tarjoaa, ja merkitse muistiin yksi mieleinen"
+  },
+  "welcome-newcomer": {
+    "label": "Toivota juuri saapunut tervetulleeksi",
+    "hint": "Lähetä viesti uudelle opiskelijalle ja tarjoudu vastaamaan yhteen kysymykseen"
+  },
+  "easy-finnish-shelf": {
+    "label": "Etsi kirjastosta selkokirjat",
+    "hint": "Selkokirjat on kirjoitettu selkeällä suomella: selaile yhtä"
+  },
+  "sign-up-event": {
+    "label": "Ilmoittaudu tapahtumaan",
+    "hint": "Oppilaitoksen tai kaupungin tapahtuma: varaa paikka ja merkitse se kalenteriin"
+  },
+  "sport-with-someone": {
+    "label": "Liikkukaa yhdessä jonkun vastatavatun kanssa",
+    "hint": "Lenkki, kuntosali tai pallopeli: kysy häneltä jo tänään"
+  },
+  "nearest-pharmacy": {
+    "label": "Etsi lähin apteekki",
+    "hint": "Tiedä sen sijainti ennen kuin tarvitset sitä: apteekissa saa neuvoja myös lieviin vaivoihin"
+  },
+  "newcomer-group-online": {
+    "label": "Liity verkossa Lahden uusien tulijoiden ryhmään",
+    "hint": "Tervehdi, mutta älä jaa henkilötietoja, kuten osoitettasi"
+  },
+  "charity-shop-chat": {
+    "label": "Juttele vapaaehtoisen kanssa hyväntekeväisyys- tai kierrätyskaupassa",
+    "hint": "Kysy, miten hän on tullut mukaan ja miten uudet tulijat voivat auttaa"
+  },
+  "where-to-get-care": {
+    "label": "Selvitä, minne mennä, jos sairastut",
+    "hint": "Oppilaitoksesi tai kaupungin sivut kertovat sen: tallenna osoite ja puhelinnumero"
+  },
+  "learn-your-address": {
+    "label": "Opettele sanomaan osoitteesi suomeksi",
+    "hint": "Katu, numero ja postinumero sekä puhelinnumerosi"
+  },
+  "cook-together": {
+    "label": "Kokatkaa ja syökää yhdessä asuinkavereiden tai naapureiden kanssa",
+    "hint": "Yhteisillallinen onnistuu: jokainen tuo yhden ruoan"
+  },
+  "plan-a-trip": {
+    "label": "Suunnittele joukkoliikennematka uuteen paikkaan",
+    "hint": "Nähtävyys, lähikaupunki tai Helsinki: selvitä reitti, pysäkki ja matka-aika"
+  },
+  "phone-a-shop": {
+    "label": "Soita kauppaan tai palveluun ja kysy jotain",
+    "hint": "Aukioloajat tai saatavuus: sano se suomeksi, jos uskallat"
+  },
+  "ask-about-mokki": {
+    "label": "Kysy suomalaiselta hänen mökistään",
+    "hint": "Monella suomalaisella on kesämökki: kysy, mitä siellä tehdään"
+  },
+  "shop-opening-hours": {
+    "label": "Tarkista, milloin lähin kauppa on auki",
+    "hint": "Sunnuntaisin aukioloajat ovat lyhyempiä ja pyhäpäivinä kaupat ovat kiinni: suunnittele etukäteen"
+  },
+  "collect-a-parcel": {
+    "label": "Lähetä tai nouda paketti",
+    "hint": "Opettele, miten noutopisteet ja pakettiautomaatit toimivat Suomessa"
+  },
+  "interview-a-finn": {
+    "label": "Kysy suomalaiselta kolme kysymystä elämästä Suomessa",
+    "hint": "Mitä hän tekee viikonloppuisin, mitä hän kaipaa ulkomailla ja mikä on hänen paras neuvonsa uudelle tulijalle"
+  },
+  "sauna-rules": {
+    "label": "Lue saunan käyttösäännöt",
+    "hint": "Suihku ensin, mitä päälle puetaan ja onko sauna yhteinen vai erillinen"
+  },
+  "live-music": {
+    "label": "Käy ilmaisessa konsertissa tai avoimessa mikissä",
+    "hint": "Katso kirjaston, kahvilan tai oppilaitoksen tapahtumat: jää kuuntelemaan vähintään yksi kappale"
+  },
+  "day-trip": {
+    "label": "Tee päiväretki Lahden ulkopuolelle",
+    "hint": "Helsinkiin on junalla noin tunti. Kokeile Suomenlinnaa: lautta kuuluu Helsingin joukkoliikenteeseen, joten tavallinen HSL-lippu riittää"
+  },
+  "hi-in-course-chat": {
+    "label": "Tervehdi kurssisi ryhmächatissa",
+    "hint": "Tai kysy opiskelukaverilta yksi kysymys kurssista"
+  },
+  "board-game-night": {
+    "label": "Mene lautapeli-iltaan",
+    "hint": "Kirjastot, kahvilat ja opiskelijajärjestöt järjestävät niitä usein"
+  },
+  "language-exchange": {
+    "label": "Tapaa kielenvaihtokaveri",
+    "hint": "Etsi joku, joka haluaa oppia kieltäsi: 30 minuuttia kumpaakin kieltä"
+  },
+  "different-way-home": {
+    "label": "Kävele kotiin eri reittiä",
+    "hint": "Huomaa kolme asiaa, joita et ole ennen nähnyt tavallisella reitilläsi"
+  },
+  "find-a-viewpoint": {
+    "label": "Etsi Lahdesta näköalapaikka",
+    "hint": "Mäki, torni tai rantapolku: mene korkealle paikalle lähelläsi tai kokeile tätä paikkaa keskustan lähellä: 60.98225, 25.63342 (liitä koordinaatit karttasovellukseen)"
+  },
+  "correct-my-finnish": {
+    "label": "Pyydä suomalaista korjaamaan suomeasi",
+    "hint": "Sano lause ja kysy ”Onko tämä oikein?”"
+  },
+  "finnish-photo": {
+    "label": "Ota kuva jostain tyypillisen suomalaisesta",
+    "hint": "Koivu, järvi, ruisleipä tai sauna: lähetä kuva jollekulle kotiin"
+  },
+  "cross-church": {
+    "label": "Käy Lahden Ristinkirkossa",
+    "hint": "Alvar Aallon suunnittelema kirkko: katso valoa suuresta ikkunasta ja tarkista aukioloajat"
+  },
+  "sing-karaoke": {
+    "label": "Mene karaokeen",
+    "hint": "Suomalaiset rakastavat sitä: baari, opiskelijabileet tai ilta ystävien kanssa"
+  },
+  "message-home": {
+    "label": "Kerro jollekulle kotona yksi asia, josta pidät Lahdessa",
+    "hint": "Lyhyt viesti riittää"
+  },
+  "town-hall": {
+    "label": "Käy katsomassa Lahden kaupungintaloa",
+    "hint": "Eliel Saarisen suunnittelema: hän suunnitteli myös Helsingin päärautatieaseman, kerro siitä jollekulle"
+  },
+  "public-talk": {
+    "label": "Mene julkiseen esitelmään tai näyttelyyn ja juttele yhden ihmisen kanssa",
+    "hint": "Kirjastot, museot ja yliopistot järjestävät maksuttomia tapahtumia"
+  },
+  "finnish-shopping-list": {
+    "label": "Kirjoita ostoslistasi suomeksi",
+    "hint": "Maito, leipä, juusto, kahvi… ja käytä sitä kaupassa"
+  },
+  "watch-a-match": {
+    "label": "Käy katsomassa paikallinen urheiluottelu",
+    "hint": "Lahdessa pelataan muun muassa jääkiekkoa, jalkapalloa ja salibandyä: tarkista liput ja ajat"
+  },
+  "contact-landlord": {
+    "label": "Ota yhteyttä vuokranantajaan asiassa, jota olet lykännyt",
+    "hint": "Rikkinäinen lamppu, sopimuskysymys tai vuokravakuus: kirjoita viesti tänään"
+  },
+  "label-things-at-home": {
+    "label": "Nimeä kolme esinettä kotonasi suomeksi",
+    "hint": "Laita post-it-lappu oveen, jääkaappiin ja ikkunaan: ovi, jääkaappi, ikkuna"
+  },
+  "dog-chat": {
+    "label": "Juttele koiranulkoiluttajan kanssa",
+    "hint": "Kysy koiran nimeä ja ikää: koiranomistajat kertovat mielellään"
+  },
+  "phone-free-meal": {
+    "label": "Syö jonkun kanssa ilman puhelimia pöydällä",
+    "hint": "Opiskelukaveri, naapuri tai suomalainen: vain juttelua"
+  },
+  "sunrise-sunset": {
+    "label": "Tarkista tämän päivän auringonnousun ja -laskun ajat",
+    "hint": "Talvella päivät ovat hyvin lyhyitä ja kesällä hyvin pitkiä: suunnittele ulkoiluaika valon mukaan"
+  },
+  "give-blood-check": {
+    "label": "Selvitä, voitko luovuttaa verta",
+    "hint": "Punaisen Ristin Veripalvelun sivuilla on säännöt: varaa aika, jos voit"
+  },
+  "phone-free-walk": {
+    "label": "Käy kävelyllä tai kaupassa ilman puhelinta",
+    "hint": "Tulosta tai hanki paperikartta ja kysy tietä, jos eksyt."
   }
 }

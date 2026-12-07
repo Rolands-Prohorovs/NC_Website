@@ -1,0 +1,140 @@
+---
+/**
+ * /dev/lahti/daily: every daily task of a city, grouped by set, in all its languages side by
+ * side. For checking the pool after an import (scripts/import-daily.mjs): the site itself only
+ * ever shows one set a day.
+ *
+ * Only exists under `npm run dev`: in a build getStaticPaths returns nothing, so the page is
+ * not in ./dist/ and is never deployed.
+ */
+import type { GetStaticPaths } from 'astro';
+import { getCities, loadDailyPool } from '../../../lib/content';
+import { TIERS, setNumbers, setOfTheDay, tasksOfSet, type DailyPoolEntry } from '../../../lib/daily';
+import type { City } from '../../../lib/schema';
+
+export const getStaticPaths = (async () =>
+  import.meta.env.DEV
+    ? (await getCities()).map((city) => ({ params: { city: city.id }, props: { city } }))
+    : []) satisfies GetStaticPaths;
+
+const { city } = Astro.props as { city: City };
+const langs = city.languages;
+const pools = await Promise.all(langs.map((lang) => loadDailyPool(city, lang)));
+const pool = pools[0].tasks;
+const text = (lang: number, id: string) => pools[lang].tasks.find((t) => t.id === id) as DailyPoolEntry;
+
+const sets = setNumbers(pool);
+const perTier = TIERS.map((tier) => [tier, pool.filter((t) => t.tier === tier).length] as const);
+const incomplete = sets.filter((set) => tasksOfSet(pool, set).length < TIERS.length);
+const noHint = langs.flatMap((lang, i) =>
+  pools[i].tasks.filter((t) => !t.hint).map((t) => `${t.id} (${lang})`)
+);
+const placeholders = pool.filter((t) => t.id.startsWith('placeholder-')).map((t) => t.id);
+// What logged-out visitors see today (the date in UTC, close enough for a dev check).
+const todaySet = setOfTheDay(pool, new Date().toISOString().slice(0, 10));
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Daily tasks: {city.name} (dev)</title>
+    <style>
+      body { font: 15px/1.45 system-ui, sans-serif; margin: 0 auto; max-width: 1200px; padding: 1rem; color: #222; }
+      h1 { margin: 0 0 .25rem; }
+      .summary { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin: .5rem 0 1rem; }
+      .warn { color: #a40000; }
+      .ok { color: #2a7a2a; }
+      nav { display: flex; flex-wrap: wrap; gap: .25rem; margin-bottom: 1.5rem; }
+      nav a { padding: .15rem .45rem; border: 1px solid #ccc; border-radius: 4px; text-decoration: none; color: inherit; }
+      nav a.bad { border-color: #a40000; color: #a40000; }
+      nav a.today { background: #ffe9a8; }
+      section { margin-bottom: 1.5rem; scroll-margin-top: 1rem; }
+      section.today h2::after { content: ' · shown to logged-out visitors today'; font-weight: normal; font-size: .8em; color: #8a6d00; }
+      h2 { font-size: 1.05rem; margin: 0 0 .35rem; }
+      table { border-collapse: collapse; width: 100%; table-layout: fixed; }
+      th, td { border: 1px solid #ddd; padding: .4rem .5rem; vertical-align: top; text-align: left; }
+      th { background: #f5f5f5; font-weight: 600; }
+      col.meta { width: 9rem; }
+      code { font-size: .85em; color: #555; }
+      small { display: block; color: #555; }
+      .empty { color: #a40000; font-style: italic; }
+      .tier { font-weight: 600; text-transform: capitalize; }
+      .easy { color: #2a7a2a; } .medium { color: #b06a00; } .hard { color: #a40000; }
+      @media (max-width: 700px) { table, tbody, tr, td, th, thead { display: block; } thead { display: none; } td { border-top: 0; } }
+    </style>
+  </head>
+  <body>
+    <h1>Daily tasks: {city.name}</h1>
+    <p>
+      Dev only, not in the build. {pool.length} tasks in {sets.length} sets. Edit the CSV, run
+      <code>node scripts/import-daily.mjs &lt;file.csv&gt;</code>, then reload.
+    </p>
+    <div class="summary">
+      {perTier.map(([tier, n]) => <span><span class={`tier ${tier}`}>{tier}</span>: {n} ({city.daily.xp[tier]} XP)</span>)}
+      <span class={incomplete.length ? 'warn' : 'ok'}>
+        Incomplete sets: {incomplete.length ? incomplete.join(', ') : 'none'}
+      </span>
+      <span class={noHint.length ? 'warn' : 'ok'}>Empty hints: {noHint.length ? noHint.join(', ') : 'none'}</span>
+      {placeholders.length > 0 && <span class="warn">Placeholders: {placeholders.join(', ')}</span>}
+    </div>
+
+    <nav aria-label="Sets">
+      {sets.map((set) => (
+        <a
+          href={`#set-${set}`}
+          class:list={{ bad: incomplete.includes(set), today: set === todaySet }}
+        >
+          {set}
+        </a>
+      ))}
+    </nav>
+
+    {sets.map((set) => (
+      <section id={`set-${set}`} class:list={{ today: set === todaySet }}>
+        <h2>Set {set}</h2>
+        <table>
+          <colgroup>
+            <col class="meta" />
+            {langs.map(() => <col />)}
+          </colgroup>
+          <thead>
+            <tr>
+              <th>Tier / id</th>
+              {langs.map((lang) => <th>{lang}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {TIERS.map((tier) => {
+              const task = tasksOfSet(pool, set).find((t) => t.tier === tier);
+              return task ? (
+                <tr>
+                  <td>
+                    <span class={`tier ${tier}`}>{tier}</span> +{city.daily.xp[tier]}
+                    <br />
+                    <code>{task.id}</code>
+                  </td>
+                  {langs.map((_, i) => {
+                    const t = text(i, task.id);
+                    return (
+                      <td>
+                        <strong>{t.label}</strong>
+                        {t.hint ? <small>{t.hint}</small> : <small class="empty">no hint</small>}
+                      </td>
+                    );
+                  })}
+                </tr>
+              ) : (
+                <tr>
+                  <td><span class={`tier ${tier}`}>{tier}</span></td>
+                  <td class="empty" colspan={langs.length}>missing</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </section>
+    ))}
+  </body>
+</html>

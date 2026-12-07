@@ -31,22 +31,22 @@
       "set": 2
     },
     {
-      "id": "finnish-in-the-wild",
+      "id": "commu-app",
       "tier": "easy",
       "set": 3
     },
     {
-      "id": "local-secret",
+      "id": "finnish-in-the-wild",
       "tier": "medium",
       "set": 3
     },
     {
-      "id": "rcli-meeting",
+      "id": "local-secret",
       "tier": "hard",
       "set": 3
     },
     {
-      "id": "commu-app",
+      "id": "check-rcli",
       "tier": "easy",
       "set": 4
     },
@@ -56,42 +56,42 @@
       "set": 4
     },
     {
-      "id": "volunteer",
+      "id": "rcli-meeting",
       "tier": "hard",
       "set": 4
     },
     {
-      "id": "check-rcli",
+      "id": "nature-reset",
       "tier": "easy",
-      "set": 5
-    },
-    {
-      "id": "decode-a-tradition",
-      "tier": "medium",
-      "set": 5
-    },
-    {
-      "id": "finnish-buddy",
-      "tier": "hard",
       "set": 5
     },
     {
       "id": "campus-contact",
+      "tier": "medium",
+      "set": 5
+    },
+    {
+      "id": "volunteer",
+      "tier": "hard",
+      "set": 5
+    },
+    {
+      "id": "talk-to-a-cashier",
       "tier": "easy",
       "set": 6
     },
     {
-      "id": "coffee-roulette",
+      "id": "swap-a-word",
       "tier": "medium",
       "set": 6
     },
     {
-      "id": "newcomer-buddy",
+      "id": "decode-a-tradition",
       "tier": "hard",
       "set": 6
     },
     {
-      "id": "swap-a-word",
+      "id": "greet-neighbours",
       "tier": "easy",
       "set": 7
     },
@@ -101,119 +101,654 @@
       "set": 7
     },
     {
-      "id": "compliment",
-      "tier": "easy",
-      "set": 8
-    },
-    {
-      "id": "sibelius-hall",
-      "tier": "medium",
-      "set": 8
-    },
-    {
-      "id": "library-card",
-      "tier": "easy",
-      "set": 9
-    },
-    {
-      "id": "order-in-finnish",
-      "tier": "medium",
-      "set": 9
-    },
-    {
-      "id": "nature-reset",
-      "tier": "easy",
-      "set": 10
-    },
-    {
-      "id": "small-kindness",
-      "tier": "medium",
-      "set": 10
-    },
-    {
-      "id": "talk-to-a-cashier",
-      "tier": "easy",
-      "set": 11
-    },
-    {
-      "id": "moveo-pass",
-      "tier": "medium",
-      "set": 11
-    },
-    {
-      "id": "ask-at-the-bus-stop",
-      "tier": "easy",
-      "set": 12
-    },
-    {
-      "id": "student-activities",
-      "tier": "medium",
-      "set": 12
-    },
-    {
-      "id": "greet-neighbours",
-      "tier": "easy",
-      "set": 13
-    },
-    {
-      "id": "finnish-plan",
-      "tier": "medium",
-      "set": 13
+      "id": "finnish-buddy",
+      "tier": "hard",
+      "set": 7
     },
     {
       "id": "sort-waste",
       "tier": "easy",
-      "set": 14
+      "set": 8
     },
     {
-      "id": "reflector",
+      "id": "compliment",
       "tier": "medium",
-      "set": 14
+      "set": 8
+    },
+    {
+      "id": "coffee-roulette",
+      "tier": "hard",
+      "set": 8
     },
     {
       "id": "practise-finnish",
       "tier": "easy",
-      "set": 15
+      "set": 9
     },
     {
-      "id": "hobby-options",
+      "id": "sibelius-hall",
       "tier": "medium",
-      "set": 15
+      "set": 9
+    },
+    {
+      "id": "newcomer-buddy",
+      "tier": "hard",
+      "set": 9
     },
     {
       "id": "be-on-time",
       "tier": "easy",
-      "set": 16
+      "set": 10
     },
     {
-      "id": "four-seasons",
+      "id": "library-card",
       "tier": "medium",
-      "set": 16
+      "set": 10
+    },
+    {
+      "id": "student-activities",
+      "tier": "hard",
+      "set": 10
     },
     {
       "id": "berries-and-mushrooms",
       "tier": "easy",
-      "set": 17
+      "set": 11
+    },
+    {
+      "id": "order-in-finnish",
+      "tier": "medium",
+      "set": 11
     },
     {
       "id": "pipolatka",
-      "tier": "medium",
-      "set": 17
+      "tier": "hard",
+      "set": 11
     },
     {
       "id": "taste-finnish-food",
       "tier": "easy",
-      "set": 18
+      "set": 12
+    },
+    {
+      "id": "small-kindness",
+      "tier": "medium",
+      "set": 12
     },
     {
       "id": "kortteliliiga",
-      "tier": "medium",
-      "set": 18
+      "tier": "hard",
+      "set": 12
     },
     {
       "id": "home-groceries",
       "tier": "easy",
+      "set": 13
+    },
+    {
+      "id": "moveo-pass",
+      "tier": "medium",
+      "set": 13
+    },
+    {
+      "id": "invite-over",
+      "tier": "hard",
+      "set": 13
+    },
+    {
+      "id": "say-kiitos",
+      "tier": "easy",
+      "set": 14
+    },
+    {
+      "id": "ask-at-the-bus-stop",
+      "tier": "medium",
+      "set": 14
+    },
+    {
+      "id": "event-alone",
+      "tier": "hard",
+      "set": 14
+    },
+    {
+      "id": "try-pulla",
+      "tier": "easy",
+      "set": 15
+    },
+    {
+      "id": "finnish-plan",
+      "tier": "medium",
+      "set": 15
+    },
+    {
+      "id": "introduce-yourself",
+      "tier": "hard",
+      "set": 15
+    },
+    {
+      "id": "read-a-label",
+      "tier": "easy",
+      "set": 16
+    },
+    {
+      "id": "reflector",
+      "tier": "medium",
+      "set": 16
+    },
+    {
+      "id": "chat-with-a-finn",
+      "tier": "hard",
+      "set": 16
+    },
+    {
+      "id": "dress-for-weather",
+      "tier": "easy",
+      "set": 17
+    },
+    {
+      "id": "hobby-options",
+      "tier": "medium",
+      "set": 17
+    },
+    {
+      "id": "neighbour-coffee",
+      "tier": "hard",
+      "set": 17
+    },
+    {
+      "id": "open-your-mail",
+      "tier": "easy",
+      "set": 18
+    },
+    {
+      "id": "four-seasons",
+      "tier": "medium",
+      "set": 18
+    },
+    {
+      "id": "sign-up-volunteer",
+      "tier": "hard",
+      "set": 18
+    },
+    {
+      "id": "look-at-kela",
+      "tier": "easy",
       "set": 19
+    },
+    {
+      "id": "swimming-and-sauna",
+      "tier": "medium",
+      "set": 19
+    },
+    {
+      "id": "join-talkoot",
+      "tier": "hard",
+      "set": 19
+    },
+    {
+      "id": "count-to-ten",
+      "tier": "easy",
+      "set": 20
+    },
+    {
+      "id": "harbour-visit",
+      "tier": "medium",
+      "set": 20
+    },
+    {
+      "id": "organise-hangout",
+      "tier": "hard",
+      "set": 20
+    },
+    {
+      "id": "days-of-the-week",
+      "tier": "easy",
+      "set": 21
+    },
+    {
+      "id": "cook-finnish",
+      "tier": "medium",
+      "set": 21
+    },
+    {
+      "id": "teach-a-skill",
+      "tier": "hard",
+      "set": 21
+    },
+    {
+      "id": "two-hellos",
+      "tier": "easy",
+      "set": 22
+    },
+    {
+      "id": "cook-your-own",
+      "tier": "medium",
+      "set": 22
+    },
+    {
+      "id": "learn-from-a-finn",
+      "tier": "hard",
+      "set": 22
+    },
+    {
+      "id": "easy-finnish-news",
+      "tier": "easy",
+      "set": 23
+    },
+    {
+      "id": "try-a-sport",
+      "tier": "medium",
+      "set": 23
+    },
+    {
+      "id": "sign-up-course",
+      "tier": "hard",
+      "set": 23
+    },
+    {
+      "id": "finnish-radio",
+      "tier": "easy",
+      "set": 24
+    },
+    {
+      "id": "kirpputori",
+      "tier": "medium",
+      "set": 24
+    },
+    {
+      "id": "book-in-finnish",
+      "tier": "hard",
+      "set": 24
+    },
+    {
+      "id": "finnish-song",
+      "tier": "easy",
+      "set": 25
+    },
+    {
+      "id": "finnish-lesson",
+      "tier": "medium",
+      "set": 25
+    },
+    {
+      "id": "dip-in-water",
+      "tier": "hard",
+      "set": 25
+    },
+    {
+      "id": "finnish-show",
+      "tier": "easy",
+      "set": 26
+    },
+    {
+      "id": "send-a-postcard",
+      "tier": "medium",
+      "set": 26
+    },
+    {
+      "id": "talk-to-a-tutor",
+      "tier": "hard",
+      "set": 26
+    },
+    {
+      "id": "finnish-berries",
+      "tier": "easy",
+      "set": 27
+    },
+    {
+      "id": "local-news-story",
+      "tier": "medium",
+      "set": 27
+    },
+    {
+      "id": "ask-for-help",
+      "tier": "hard",
+      "set": 27
+    },
+    {
+      "id": "campus-lunch",
+      "tier": "easy",
+      "set": 28
+    },
+    {
+      "id": "study-somewhere-new",
+      "tier": "medium",
+      "set": 28
+    },
+    {
+      "id": "only-finnish-hour",
+      "tier": "hard",
+      "set": 28
+    },
+    {
+      "id": "return-bottles",
+      "tier": "easy",
+      "set": 29
+    },
+    {
+      "id": "new-cafe",
+      "tier": "medium",
+      "set": 29
+    },
+    {
+      "id": "ask-to-sit",
+      "tier": "hard",
+      "set": 29
+    },
+    {
+      "id": "laundry-rules",
+      "tier": "easy",
+      "set": 30
+    },
+    {
+      "id": "weekday-lunch",
+      "tier": "medium",
+      "set": 30
+    },
+    {
+      "id": "invite-a-walk",
+      "tier": "hard",
+      "set": 30
+    },
+    {
+      "id": "quiet-hours",
+      "tier": "easy",
+      "set": 31
+    },
+    {
+      "id": "nature-spot-near-home",
+      "tier": "medium",
+      "set": 31
+    },
+    {
+      "id": "ask-in-class",
+      "tier": "hard",
+      "set": 31
+    },
+    {
+      "id": "dress-in-layers",
+      "tier": "easy",
+      "set": 32
+    },
+    {
+      "id": "ask-where-is",
+      "tier": "medium",
+      "set": 32
+    },
+    {
+      "id": "write-about-yourself",
+      "tier": "hard",
+      "set": 32
+    },
+    {
+      "id": "noon-daylight",
+      "tier": "easy",
+      "set": 33
+    },
+    {
+      "id": "loyalty-card",
+      "tier": "medium",
+      "set": 33
+    },
+    {
+      "id": "ask-for-career-advice",
+      "tier": "hard",
+      "set": 33
+    },
+    {
+      "id": "lake-walk",
+      "tier": "easy",
+      "set": 34
+    },
+    {
+      "id": "compare-prices",
+      "tier": "medium",
+      "set": 34
+    },
+    {
+      "id": "career-event",
+      "tier": "hard",
+      "set": 34
+    },
+    {
+      "id": "find-an-event",
+      "tier": "easy",
+      "set": 35
+    },
+    {
+      "id": "track-spending",
+      "tier": "medium",
+      "set": 35
+    },
+    {
+      "id": "look-for-a-job",
+      "tier": "hard",
+      "set": 35
+    },
+    {
+      "id": "save-112",
+      "tier": "easy",
+      "set": 36
+    },
+    {
+      "id": "canteen-chat",
+      "tier": "medium",
+      "set": 36
+    },
+    {
+      "id": "thank-you-note",
+      "tier": "hard",
+      "set": 36
+    },
+    {
+      "id": "untranslatable-word",
+      "tier": "easy",
+      "set": 37
+    },
+    {
+      "id": "student-union-site",
+      "tier": "medium",
+      "set": 37
+    },
+    {
+      "id": "welcome-newcomer",
+      "tier": "hard",
+      "set": 37
+    },
+    {
+      "id": "easy-finnish-shelf",
+      "tier": "easy",
+      "set": 38
+    },
+    {
+      "id": "sign-up-event",
+      "tier": "medium",
+      "set": 38
+    },
+    {
+      "id": "sport-with-someone",
+      "tier": "hard",
+      "set": 38
+    },
+    {
+      "id": "nearest-pharmacy",
+      "tier": "easy",
+      "set": 39
+    },
+    {
+      "id": "newcomer-group-online",
+      "tier": "medium",
+      "set": 39
+    },
+    {
+      "id": "charity-shop-chat",
+      "tier": "hard",
+      "set": 39
+    },
+    {
+      "id": "where-to-get-care",
+      "tier": "easy",
+      "set": 40
+    },
+    {
+      "id": "learn-your-address",
+      "tier": "medium",
+      "set": 40
+    },
+    {
+      "id": "cook-together",
+      "tier": "hard",
+      "set": 40
+    },
+    {
+      "id": "plan-a-trip",
+      "tier": "easy",
+      "set": 41
+    },
+    {
+      "id": "phone-a-shop",
+      "tier": "medium",
+      "set": 41
+    },
+    {
+      "id": "ask-about-mokki",
+      "tier": "hard",
+      "set": 41
+    },
+    {
+      "id": "shop-opening-hours",
+      "tier": "easy",
+      "set": 42
+    },
+    {
+      "id": "collect-a-parcel",
+      "tier": "medium",
+      "set": 42
+    },
+    {
+      "id": "interview-a-finn",
+      "tier": "hard",
+      "set": 42
+    },
+    {
+      "id": "sauna-rules",
+      "tier": "easy",
+      "set": 43
+    },
+    {
+      "id": "live-music",
+      "tier": "medium",
+      "set": 43
+    },
+    {
+      "id": "day-trip",
+      "tier": "hard",
+      "set": 43
+    },
+    {
+      "id": "hi-in-course-chat",
+      "tier": "easy",
+      "set": 44
+    },
+    {
+      "id": "board-game-night",
+      "tier": "medium",
+      "set": 44
+    },
+    {
+      "id": "language-exchange",
+      "tier": "hard",
+      "set": 44
+    },
+    {
+      "id": "different-way-home",
+      "tier": "easy",
+      "set": 45
+    },
+    {
+      "id": "find-a-viewpoint",
+      "tier": "medium",
+      "set": 45
+    },
+    {
+      "id": "correct-my-finnish",
+      "tier": "hard",
+      "set": 45
+    },
+    {
+      "id": "finnish-photo",
+      "tier": "easy",
+      "set": 46
+    },
+    {
+      "id": "cross-church",
+      "tier": "medium",
+      "set": 46
+    },
+    {
+      "id": "sing-karaoke",
+      "tier": "hard",
+      "set": 46
+    },
+    {
+      "id": "message-home",
+      "tier": "easy",
+      "set": 47
+    },
+    {
+      "id": "town-hall",
+      "tier": "medium",
+      "set": 47
+    },
+    {
+      "id": "public-talk",
+      "tier": "hard",
+      "set": 47
+    },
+    {
+      "id": "finnish-shopping-list",
+      "tier": "easy",
+      "set": 48
+    },
+    {
+      "id": "watch-a-match",
+      "tier": "medium",
+      "set": 48
+    },
+    {
+      "id": "contact-landlord",
+      "tier": "hard",
+      "set": 48
+    },
+    {
+      "id": "label-things-at-home",
+      "tier": "easy",
+      "set": 49
+    },
+    {
+      "id": "dog-chat",
+      "tier": "medium",
+      "set": 49
+    },
+    {
+      "id": "phone-free-meal",
+      "tier": "hard",
+      "set": 49
+    },
+    {
+      "id": "sunrise-sunset",
+      "tier": "easy",
+      "set": 50
+    },
+    {
+      "id": "give-blood-check",
+      "tier": "medium",
+      "set": 50
+    },
+    {
+      "id": "phone-free-walk",
+      "tier": "hard",
+      "set": 50
     }
   ]
 }
