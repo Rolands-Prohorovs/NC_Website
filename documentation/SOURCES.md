@@ -29,6 +29,11 @@ How to use it:
 | Residents' waste management | https://www.lahti.fi/en/housing-and-environment/living-in-lahti/residents-waste-management/ | Living: Unwritten rules (waste sorting), not used yet | to review |
 | Sports services | https://www.lahti.fi/en/leisure-and-sports/sports-services/ | Living: Gyms and sports (swimming halls Lahti, Kivimaa, Saksala, Nastola, Maauimala; ~180 km ski trails, Salpausselkä) | 2026-11-06 |
 | Lahti map service | https://kartta.lahti.fi/ims/en/Map | Not used (Students links to the campus map on eLAB instead) | to review |
+| Multicultural Centre Multi-Culti | https://www.lahti.fi/en/leisure-and-sports/culture/multicultural-centre-multi-culti/ | Meet: Multi-Culti (source; run by Lahti Youth Services, free for all, Finns and immigrants welcome without requirements, mostly free, study/hobby/peer groups, courses, lectures, events, volunteer or start a group, living room with games, piano and kitchen, Päijänteenkatu 1). Opening hours not copied | 2026-12-09 |
+| International House Lahti: News and events | https://www.lahti.fi/en/work-and-business/international-house-lahti/ihl-news-and-events/ | Meet: Morning Clubs (source; once a month, free, open to all and meant for foreign-speaking residents, a theme each time, Fellmannia Kirkkokatu 27, easy Finnish and English, coffee and tea, registration recommended; civic orientation courses in English several times a year). Dates of single events not copied | 2026-12-09 |
+| Public libraries | https://www.lahti.fi/en/leisure-and-sports/libraries/ | Meet: Where to find events (free events and groups, open to everyone, drop in for a single session; links to the event calendar) | 2026-12-09 |
+| Lahti libraries event calendar (Lastu, Finnish only) | https://lastufinna.lahti.fi/tapahtumat/ | Meet: Where to find events (link). Covers all Lastu libraries, also Hollola and Orimattila | 2026-12-09 |
+| Tourism and events | https://www.lahti.fi/en/leisure-and-sports/tourism-and-events/ | Meet: Find a hobby (over 100 sports clubs), Where to find events (over 200 sports and exercise events a year, Lahti Ski Games, Finlandia Ski Marathon) | 2026-12-09 |
 
 ## Official: national
 | Source | URL | Used for | Checked |
@@ -85,6 +90,13 @@ Migri page itself does not say this, so neither is on the site. Confirm on Migri
 | KOE: Membership | https://www.koe.fi/liity | Students: Student card (source; €25 semester / €35 year, optional, exchange students can join) | 2026-11-06 |
 | KOE: Student card | https://www.koe.fi/opiskelijakortti | Students: Student card (Slice digital card in a few days, physical card ~4 weeks, doubles as key card) | 2026-11-06 |
 | LTKY: Student card | https://ltky.fi/en/for-students/student-card/ | Students: Student card (Slice via slice.fi/ltky, allow data from Sisu, Lahti combined card free) | 2026-11-06 |
+| LAB eLab: Student associations | https://elab.lab.fi/en/student-life/student-associations | Meet: Student associations (source; purpose, Lahti associations LINKKI, LIRO, ReLa, MIO, PINO, LASOLA, ESN Lahti, LaKu, overall colours, Instagram/Telegram, LASOLA sells via Kide.app; ESN events open to all students) | 2026-12-09 |
+| LTKY: Associations in Lahti | https://ltky.fi/en/yhdistykset/?kampus=lahti | Meet: Student associations (LUT associations in Lahti: ESN Lahti, Fuusio, Kapital, LASTU ry hobby clubs, SoSA, SAHTI ry sauna events, others) | 2026-12-09 |
+| ESN Lahti | https://esnlahti.fi/ | Meet: Student associations (link; events, trips, activities for international students). English only | 2026-12-09 |
+| LAB eLab: Free time and hobbies | https://elab.lab.fi/en/student-life/free-time-and-hobbies | Meet: Find a hobby (source; Hobbla maintained by KOE and LTKY, Moveo group classes and ball games, city sports pages, band room / podcast / photo studio in the Niemi building). Also lists HarrasteLahti and Kaptam: not used (see note below) | 2026-12-09 |
+| Hobbla: Lahti | https://www.hobbla.fi/en/lahti | Meet: Find a hobby (link; sports, art and music, other activities). Answers plain curl with 403, but loads in a browser | 2026-12-09 |
+| LAB eLab: Meet a Local Friend | https://elab.lab.fi/en/student-life/meet-local-friend | Meet: Meet a Local Friend (source; Finnish student / local / family, voluntary, application once a year in August/early September for autumn starters, coordinators arrange the first meeting, examples cook/swim/basketball). The 2026 deadline (13 Sep) is not copied | 2026-12-09 |
+| LAB eLab: Finnish student culture | https://elab.lab.fi/en/student-life/finnish-student-culture | Meet: Student events (source; sitsit and toastmasters, appro incl. Aleksanterinkadun appro and KOEputki, Wappu and the Moose statue cap at Paasikivenpuisto on 30 April, overalls and dress code) | 2026-12-09 |
 
 ## Companies and services
 Not official, but the company's own page is the best source for its own offer.
@@ -100,8 +112,8 @@ Not official, but the company's own page is the best source for its own offer.
 | Kierrätyskeskus Patina (Google Maps from Rolands; OpenStreetMap) | https://www.openstreetmap.org/node/13290223183 | Living: Second-hand shops (Katsastajankatu 14, Kärpänen). Its listed website kierratyskeskuspatina.fi does not resolve (2026-11-06), so the topic links to a map search | 2026-11-06 |
 | SPR Kontti Lahti | https://www.sprkontti.fi/pages/lahden-kontti | Living: Second-hand shops (Ajokatu 65) | 2026-11-06 |
 | Fida Lahti | https://fida.fi/en/myymalat/lahti/ | Living: Second-hand shops (source; Launeenkatu 70, furniture, clothes, household, hobby) | 2026-11-06 |
-| Visit Lahti: Events | https://visitlahti.fi/en/frontpage/events/ | Living: Things to do (source) | 2026-11-06 |
-| Kide.app | https://kide.app/ | Living: Things to do (student event tickets and memberships; ESN Lahti and KOE use it) | 2026-11-06 |
+| Visit Lahti: Events | https://visitlahti.fi/en/frontpage/events/ | Living: Things to do (source); Meet: Where to find events (source; concerts, festivals, exhibitions etc.) | 2026-12-09 |
+| Kide.app | https://kide.app/ | Living: Things to do (student event tickets and memberships; ESN Lahti and KOE use it); Meet: Student associations, Where to find events, Student events (links) | 2026-11-06 |
 | LAB: The ABCs of student events | https://lab.fi/en/story/peek-student-life-abcs-student-events | Living: Things to do (events open to LAB and LUT students) | 2026-11-06 |
 | Fressi, GoGo Express, Kuntokeskus Liikku | https://www.fressi.fi/ , https://www.gogoexpress.fi/ , https://www.liikku.fi/ | Living: Gyms and sports (names and links only; prices and hours not copied) | 2026-11-06 |
 
@@ -122,7 +134,7 @@ in advance so we know you're coming" in an event post shown on the front page, a
 are interested in visiting a meeting ... please feel free to contact us" in the meetings text.
 
 ## Finnish versions (fi pages)
-The Finnish pages (`fi/living.json`, `fi/students.json`) have the same topics as the English
+The Finnish pages (`fi/living.json`, `fi/students.json`, `fi/meet.json`) have the same topics as the English
 ones and link to the Finnish version of each page where the site has one. Each Finnish URL was
 taken from the English page's own language link (`hreflang="fi"` or its language switcher),
 never guessed, and answered HTTP 200 on 2026-11-14. Only the link was verified that day, not
@@ -153,6 +165,15 @@ Topic sources (the "Virallinen lähde" button):
 | FSHS (YTHS): Lahti | https://www.yths.fi/palvelupisteet/lahti/ |
 | LAB: The ABCs of student events | https://lab.fi/fi/artikkeli/kurkistus-opiskelijaelamaan-opiskelijatapahtumien-abc |
 | KOE: Membership | https://www.koe.fi/liity (already Finnish, same URL) |
+| eLAB: Student associations | https://elab.lab.fi/fi/opiskelijaelama/ainealayhdistykset |
+| eLAB: Free time and hobbies | https://elab.lab.fi/fi/opiskelijaelama/vapaa-aika-ja-harrastukset |
+| eLAB: Meet a Local Friend | https://elab.lab.fi/fi/opiskelijaelama/kansainvalinen-ystavatoiminta |
+| eLAB: Finnish student culture | https://elab.lab.fi/fi/opiskelijaelama/opiskelijakulttuuri |
+| City of Lahti: Multicultural Centre Multi-Culti | https://www.lahti.fi/vapaa-aika/kulttuuri/monikulttuurikeskus-multi-culti/ |
+| City of Lahti: IHL News and events | https://www.lahti.fi/tyo-ja-yrittaminen/international-house-lahti/ajankohtaista-ihlssa/ |
+| City of Lahti: Tourism and events (link on Meet) | https://www.lahti.fi/vapaa-aika/tapahtumat/ |
+| LTKY: Associations in Lahti (link on Meet) | https://ltky.fi/yhdistykset/?kampus=lahti |
+| Hobbla: Lahti (link on Meet) | https://www.hobbla.fi/lahti |
 
 The other links inside topics (Matkahuolto, VR, Migri, DVV, Kela, Vero, Police, eLAB/eLUT,
 LTKY, LUT, Compass Group, LUT Shop, Lahden Talot, Vuokraovi, S-Etukortti, Finanssivalvonta,
@@ -184,3 +205,28 @@ Topics still in the old long-text format, with no official source yet (Living, E
 - Culture, Sauna, Weather, First winter (FMI?), Unwritten rules (waste: Salpakierto / lahti.fi), Useful phrases
 
 Not found (2026-11-06): "Euro Fresh Shop" in Lahti; need a link before adding.
+
+Meet people, "How Finns communicate" (3 long-text topics, EN + FI): no source yet. Rolands said
+(2026-12-09) these are unwritten rules and may stay without one; candidates proposed for him to
+verify:
+- LAB eLab: Finnish Culture and Language, https://elab.lab.fi/en/student-life/living-finland/finnish-culture-and-language
+  (updated 29.10.2025; shy, quiet, straightforward, honest, value privacy and space; open, warm
+  and reliable once the ice is broken; sports as a conversation topic). No Finnish version.
+- Visit Finland: What are Finns like?, https://www.visitfinland.com/en/articles/what-are-finns-like/
+  (not big on small talk, silence not awkward, Finns mean what they say, "let's have a beer
+  sometime" is meant). No Finnish version.
+- This is Finland: A guide to Finnish customs and manners, https://finland.fi/life-society/a-guide-to-finnish-customs-and-manners/
+  (Olli Alho, 2002, updated 2010; better listeners than talkers, silence is part of
+  communication, small talk not valued, casual invitations taken at face value). Old.
+- University of Turku: What's Up With the Finnish Silence?, https://www.utu.fi/en/news/news/whats-up-with-the-finnish-silence
+  (2013 news article on Docent Michael Berry's research; silence and respect, little small talk).
+
+Checked for Meet people and not used (2026-12-09):
+- HarrasteLahti (harrastelahti.lahti.fi): the city says it is replaced by the HOP IN platform and
+  the old site closes on 15 September; it is mostly children's and youth hobbies. No HOP IN page
+  for Lahti found yet.
+- Kaptam Gamers (kaptam.fi): its site says game nights are on pause.
+- LTKY events (ltky.fi/en/events/): the list is loaded by script, so it could not be checked
+  that it shows Lahti events.
+- Wellamo-opisto (adult education centre, wellamo-opisto.fi): courses are in Finnish; no page
+  in English found.

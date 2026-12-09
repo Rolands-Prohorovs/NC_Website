@@ -101,8 +101,99 @@
       "title": "Kerhot ja järjestöt",
       "topics": [
         {
-          "label": "Opiskelijajärjestöt",
-          "body": "Opiskelijakunnat ja ainejärjestöt järjestävät bileitä, urheilua, matkoja ja kulttuuri-iltoja pitkin vuotta. Liittyminen on nopein tapa tavata ihmisiä, sekä suomalaisia että kansainvälisiä. Löydät tietoa orientaatioviikolla ja oppilaitoksesi sosiaalisen median kanavista."
+          "id": "student-associations",
+          "label": "Ainejärjestöt",
+          "summary": "Ainejärjestöt kokoavat saman alan opiskelijat yhteen ja järjestävät heille tapahtumia. Liittyminen on nopein tapa tavata ihmisiä, sekä suomalaisia että kansainvälisiä.",
+          "facts": [
+            "Jokaisella Lahden kampuksen alalla on oma järjestönsä, esimerkiksi LINKKI (liiketalous), LIRO (tekniikka), LASOLA (sosiaali- ja terveysala) ja MIO (muotoilu).",
+            "ESN Lahti on kansainvälisten ja vaihto-opiskelijoiden järjestö. Sen tapahtumat ovat avoimia kaikille opiskelijoille.",
+            "LUTin opiskelijoilla on Lahdessa myös ala- ja harrastusjärjestöjä, kuten LASTU ry (harrastekerhot) ja SAHTI ry (saunatapahtumat).",
+            "Jokaisella järjestöllä on oma haalarivärinsä. Haalarit ostetaan omalta järjestöltä.",
+            "Järjestöt kertovat tapahtumistaan Instagramissa tai Telegramissa, ja moni myy lippuja ja jäsenyyksiä Kide.appissa."
+          ],
+          "links": [
+            {
+              "label": "LAB: kaikki ainealayhdistykset",
+              "url": "https://elab.lab.fi/fi/opiskelijaelama/ainealayhdistykset"
+            },
+            {
+              "label": "LTKY: yhdistykset Lahdessa",
+              "url": "https://ltky.fi/yhdistykset/?kampus=lahti"
+            },
+            {
+              "label": "ESN Lahti (englanniksi)",
+              "url": "https://esnlahti.fi/"
+            },
+            {
+              "label": "Kide.app",
+              "url": "https://kide.app/"
+            }
+          ],
+          "source": {
+            "label": "LAB: Ainealayhdistykset",
+            "url": "https://elab.lab.fi/fi/opiskelijaelama/ainealayhdistykset"
+          }
+        },
+        {
+          "id": "hobbies",
+          "label": "Löydä harrastus",
+          "summary": "Harrastusryhmässä tapaat helposti samoja ihmisiä joka viikko. Hobbla kokoaa Lahden harrastukset opiskelijoille ja nuorille aikuisille.",
+          "facts": [
+            "Hobblassa on liikuntaa ja urheilua, taidetta ja musiikkia sekä muita harrastuksia. Sitä ylläpitävät opiskelijakunnat KOE ja LTKY.",
+            "Kampuksen liikuntapalvelu Moveo tarjoaa ryhmäliikuntatunteja ja pallopelivuoroja.",
+            "Lahdessa on yli 100 urheiluseuraa. Kaupungin liikuntasivuilla on tietoa liikuntapalveluista ja reiteistä.",
+            "Opiskelijat voivat käyttää Niemen rakennuksen bändikämppää, podcast-studiota ja valokuvastudiota."
+          ],
+          "links": [
+            {
+              "label": "Hobbla: harrastukset Lahdessa",
+              "url": "https://www.hobbla.fi/lahti"
+            },
+            {
+              "label": "Liikunta: Moveo",
+              "page": "students",
+              "topic": "sports"
+            },
+            {
+              "label": "Lahden kaupunki: Liikunta ja ulkoilu",
+              "url": "https://www.lahti.fi/vapaa-aika/liikunta-ja-ulkoilu/"
+            }
+          ],
+          "source": {
+            "label": "LAB: Vapaa-aika ja harrastukset",
+            "url": "https://elab.lab.fi/fi/opiskelijaelama/vapaa-aika-ja-harrastukset"
+          }
+        },
+        {
+          "id": "multi-culti",
+          "label": "Monikulttuurikeskus Multi-Culti",
+          "summary": "Multi-Culti on Lahden keskustassa toimiva toimintakeskus, jossa suomalaiset ja Lahteen muuttaneet kohtaavat. Sitä ylläpitävät Lahden nuorisopalvelut.",
+          "facts": [
+            "Kaikki ovat tervetulleita ilman ehtoja, ja suurin osa toiminnasta on maksutonta.",
+            "Tarjolla on opinto- ja harrastusryhmiä, vertaisryhmiä, kursseja, luentoja ja tapahtumia.",
+            "Voit myös vain poiketa: siellä on olohuone, jossa on pelejä, piano ja keittiö, jossa voi syödä omia eväitä.",
+            "Voit liittyä ryhmään, tulla vapaaehtoiseksi tai perustaa oman ryhmän henkilökunnan tuella.",
+            "Osoite: Päijänteenkatu 1, Lahti."
+          ],
+          "source": {
+            "label": "Lahden kaupunki: Monikulttuurikeskus Multi-Culti",
+            "url": "https://www.lahti.fi/vapaa-aika/kulttuuri/monikulttuurikeskus-multi-culti/"
+          }
+        },
+        {
+          "id": "local-friend",
+          "label": "Kansainvälinen ystävätoiminta",
+          "summary": "LAB ja LUT yhdistävät kansainvälisiä opiskelijoita suomalaisen opiskelijan, paikallisen asukkaan tai perheen kanssa tapaamaan ja tekemään asioita yhdessä.",
+          "steps": [
+            "Hae eLABin lomakkeella. Haku on kerran vuodessa, elo- ja syyskuun alussa, syksyllä aloittaville opiskelijoille.",
+            "Koordinaattorit esittelevät teidät toisillenne ja järjestävät ensimmäisen tapaamisen syksyn alussa.",
+            "Sen jälkeen sinä ja paikallinen ystäväsi päätätte itse, kuinka usein tapaatte ja mitä teette, esimerkiksi kokkaatte, käytte uimassa tai koripallo-ottelussa."
+          ],
+          "time": "Haku elo- tai syyskuun alussa",
+          "source": {
+            "label": "LAB: Kansainvälinen ystävätoiminta",
+            "url": "https://elab.lab.fi/fi/opiskelijaelama/kansainvalinen-ystavatoiminta"
+          }
         }
       ]
     },
@@ -111,8 +202,79 @@
       "title": "Tapahtumat",
       "topics": [
         {
-          "label": "Tapahtumat Lahdessa",
-          "body": "Tarkista paikalliset tapahtumakalenterit ja kaupungin verkkosivut konserttien, festivaalien ja yhteisötoiminnan löytämiseksi. Uuden harrastuksen aloittaminen on yksi parhaista tavoista saada ystäviä."
+          "id": "event-calendars",
+          "label": "Mistä löydät tapahtumat",
+          "summary": "Visit Lahden tapahtumakalenterissa on Lahden seudun konsertit, urheilutapahtumat, festivaalit, markkinat, teatteri ja näyttelyt.",
+          "facts": [
+            "Kide.appissa myydään lippuja opiskelijatapahtumiin ja opiskelijajärjestöjen jäsenyyksiä.",
+            "Lahden kirjastoissa on maksuttomia tapahtumia ja ryhmiä, joihin kuka tahansa voi tulla mukaan. Kalenteri on suomeksi.",
+            "Lahdessa järjestetään vuosittain yli 200 urheilutapahtumaa, kuten Salpausselän kisat ja Finlandia-hiihto."
+          ],
+          "links": [
+            {
+              "label": "Visit Lahti: tapahtumat",
+              "url": "https://visitlahti.fi/etusivu/tapahtumat/"
+            },
+            {
+              "label": "Kide.app",
+              "url": "https://kide.app/"
+            },
+            {
+              "label": "Kirjastojen tapahtumakalenteri",
+              "url": "https://lastufinna.lahti.fi/tapahtumat/"
+            },
+            {
+              "label": "Lahden kaupunki: Tapahtumat",
+              "url": "https://www.lahti.fi/vapaa-aika/tapahtumat/"
+            }
+          ],
+          "source": {
+            "label": "Visit Lahti: Tapahtumat",
+            "url": "https://visitlahti.fi/etusivu/tapahtumat/"
+          }
+        },
+        {
+          "id": "morning-club",
+          "label": "International House Lahden aamuklubit",
+          "summary": "International House Lahti järjestää maksuttoman aamuklubin kerran kuussa. Se on avoin kaikille ja tarkoitettu erityisesti ulkomailta Lahteen muuttaneille.",
+          "facts": [
+            "Jokaisella aamuklubilla on oma teemansa, esimerkiksi opiskelu, kielitestit tai suomalainen joulu.",
+            "Ne pidetään Fellmanniassa, Kirkkokatu 27, selkosuomeksi ja englanniksi. Tarjolla on kahvia ja teetä.",
+            "Ilmoittautuminen etukäteen on suositeltavaa. Linkki on jokaisen tapahtuman kohdalla.",
+            "International House Lahti järjestää myös englanninkielisen yhteiskuntaorientaatiokurssin useita kertoja vuodessa. Kurssilla käsitellään suomalaista kulttuuria, yhteiskuntaa, palveluja ja oikeuksia."
+          ],
+          "cost": "Maksuton",
+          "source": {
+            "label": "International House Lahti: Ajankohtaista",
+            "url": "https://www.lahti.fi/tyo-ja-yrittaminen/international-house-lahti/ajankohtaista-ihlssa/"
+          }
+        },
+        {
+          "id": "student-events",
+          "label": "Opiskelijatapahtumat",
+          "summary": "Tapahtumat ovat iso osa opiskelijaelämää, ja useimmat Lahden opiskelijatapahtumat ovat avoimia sekä LABin että LUTin opiskelijoille.",
+          "facts": [
+            "Sitsit: illallisjuhla lauluineen, jossa toastmasterien sana on laki. Tule ajoissa ja pukeudu teeman mukaan.",
+            "Appro: baarikierros, kuten Aleksanterinkadun appro tai KOEn KOEputki.",
+            "Wappu (vappu): opiskelijat juhlivat viikkoja ennen vappua. 30. huhtikuuta Paasikivenpuiston hirvipatsas saa insinöörilakin.",
+            "Haalareita käytetään monissa tapahtumissa, mutta ei kaikissa, joten tarkista pukukoodi.",
+            "Liput myydään Kide.appissa."
+          ],
+          "links": [
+            {
+              "label": "Opiskelijaelämä ja tapahtumat",
+              "page": "students",
+              "topic": "student-life"
+            },
+            {
+              "label": "Kide.app",
+              "url": "https://kide.app/"
+            }
+          ],
+          "source": {
+            "label": "LAB: Opiskelijakulttuuri",
+            "url": "https://elab.lab.fi/fi/opiskelijaelama/opiskelijakulttuuri"
+          }
         }
       ]
     }

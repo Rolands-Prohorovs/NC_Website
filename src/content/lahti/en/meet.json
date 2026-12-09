@@ -101,8 +101,99 @@
       "title": "Clubs and organisations",
       "topics": [
         {
-          "label": "Student organisations",
-          "body": "Student unions and subject-based associations organise parties, sports, trips and cultural evenings throughout the year. Joining one is the quickest way to meet people, both Finnish and international. Look for information during your orientation week and on your university's social media channels."
+          "id": "student-associations",
+          "label": "Student associations",
+          "summary": "Student associations bring together students of the same field and organise events for them. Joining one is the quickest way to meet people, both Finnish and international.",
+          "facts": [
+            "Every field at the Lahti campus has its own association, for example LINKKI (business), LIRO (engineering), LASOLA (social and health care) and MIO (design).",
+            "ESN Lahti is the association for international and exchange students. Its events are open to all students.",
+            "LUT students in Lahti also have associations for their fields and for hobbies, such as LASTU ry (hobby clubs) and SAHTI ry (sauna events).",
+            "Each association has its own overall colour. You buy your overalls from your association.",
+            "Associations post their events on Instagram or Telegram, and many sell tickets and memberships in Kide.app."
+          ],
+          "links": [
+            {
+              "label": "LAB: all student associations",
+              "url": "https://elab.lab.fi/en/student-life/student-associations"
+            },
+            {
+              "label": "LTKY: associations in Lahti",
+              "url": "https://ltky.fi/en/yhdistykset/?kampus=lahti"
+            },
+            {
+              "label": "ESN Lahti",
+              "url": "https://esnlahti.fi/"
+            },
+            {
+              "label": "Kide.app",
+              "url": "https://kide.app/"
+            }
+          ],
+          "source": {
+            "label": "LAB: Student associations",
+            "url": "https://elab.lab.fi/en/student-life/student-associations"
+          }
+        },
+        {
+          "id": "hobbies",
+          "label": "Find a hobby",
+          "summary": "A hobby group is an easy way to meet the same people every week. Hobbla lists hobbies in Lahti for students and young adults.",
+          "facts": [
+            "Hobbla covers sports, art and music, and other hobbies. The student unions KOE and LTKY maintain it.",
+            "Moveo, the campus sports service, has group fitness classes and ball game sessions.",
+            "Lahti has over 100 sports clubs. The city’s sports pages list its sports services and trails.",
+            "Students can use a band room, a podcast studio and a photo studio in the Niemi building."
+          ],
+          "links": [
+            {
+              "label": "Hobbla: hobbies in Lahti",
+              "url": "https://www.hobbla.fi/en/lahti"
+            },
+            {
+              "label": "Sports: Moveo",
+              "page": "students",
+              "topic": "sports"
+            },
+            {
+              "label": "City of Lahti: Sports services",
+              "url": "https://www.lahti.fi/en/leisure-and-sports/sports-services/"
+            }
+          ],
+          "source": {
+            "label": "LAB: Free time and hobbies",
+            "url": "https://elab.lab.fi/en/student-life/free-time-and-hobbies"
+          }
+        },
+        {
+          "id": "multi-culti",
+          "label": "Multicultural Centre Multi-Culti",
+          "summary": "Multi-Culti is an activity centre in Lahti city centre where Finns and people who have moved to Lahti meet. Lahti Youth Services runs it.",
+          "facts": [
+            "Everyone is welcome, with no requirements, and most activities are free.",
+            "There are study and hobby groups, peer groups, courses, lectures and events.",
+            "You can also just drop in: it is a living room with games, a piano and a kitchen where you can eat your own snacks.",
+            "You can join a group, volunteer, or start your own group with help from the staff.",
+            "Address: Päijänteenkatu 1, Lahti."
+          ],
+          "source": {
+            "label": "City of Lahti: Multicultural Centre Multi-Culti",
+            "url": "https://www.lahti.fi/en/leisure-and-sports/culture/multicultural-centre-multi-culti/"
+          }
+        },
+        {
+          "id": "local-friend",
+          "label": "Meet a Local Friend",
+          "summary": "LAB and LUT pair international students with a Finnish student, a local person or a family, to meet and do things together.",
+          "steps": [
+            "Apply with the form on eLAB. Applications open once a year, in August and early September, for students who start in the autumn.",
+            "The coordinators introduce you to each other and arrange your first meeting at the start of the autumn.",
+            "After that, you and your local friend decide how often to meet and what to do, for example cook, go swimming or see a basketball game."
+          ],
+          "time": "Apply in August or early September",
+          "source": {
+            "label": "LAB: Meet a Local Friend",
+            "url": "https://elab.lab.fi/en/student-life/meet-local-friend"
+          }
         }
       ]
     },
@@ -111,8 +202,79 @@
       "title": "Events",
       "topics": [
         {
-          "label": "Events in Lahti",
-          "body": "Check local event calendars and the city's websites for concerts, festivals and community activities. Trying a new hobby is one of the best ways to make friends."
+          "id": "event-calendars",
+          "label": "Where to find events",
+          "summary": "Visit Lahti’s event calendar lists concerts, sports, festivals, markets, theatre and exhibitions in the Lahti region.",
+          "facts": [
+            "Kide.app sells tickets for student events and memberships of student associations.",
+            "Lahti’s libraries hold free events and groups that anyone can drop in to. Their calendar is in Finnish.",
+            "Lahti hosts over 200 sports events a year, such as the Lahti Ski Games and the Finlandia Ski Marathon."
+          ],
+          "links": [
+            {
+              "label": "Visit Lahti: events",
+              "url": "https://visitlahti.fi/en/frontpage/events/"
+            },
+            {
+              "label": "Kide.app",
+              "url": "https://kide.app/"
+            },
+            {
+              "label": "Library event calendar (in Finnish)",
+              "url": "https://lastufinna.lahti.fi/tapahtumat/"
+            },
+            {
+              "label": "City of Lahti: Tourism and events",
+              "url": "https://www.lahti.fi/en/leisure-and-sports/tourism-and-events/"
+            }
+          ],
+          "source": {
+            "label": "Visit Lahti: Events",
+            "url": "https://visitlahti.fi/en/frontpage/events/"
+          }
+        },
+        {
+          "id": "morning-club",
+          "label": "Morning Clubs at International House Lahti",
+          "summary": "International House Lahti holds a free Morning Club once a month. It is open to everyone, and meant especially for people who have moved to Lahti from abroad.",
+          "facts": [
+            "Each Morning Club has its own theme, for example studies, language tests or Christmas in Finland.",
+            "They are held at Fellmannia, Kirkkokatu 27, in easy Finnish and English. Coffee and tea are served.",
+            "Registering in advance is recommended. The link is with each event.",
+            "International House Lahti also runs a civic orientation course in English several times a year, about Finnish culture, society, services and rights."
+          ],
+          "cost": "Free",
+          "source": {
+            "label": "International House Lahti: News and events",
+            "url": "https://www.lahti.fi/en/work-and-business/international-house-lahti/ihl-news-and-events/"
+          }
+        },
+        {
+          "id": "student-events",
+          "label": "Student events",
+          "summary": "Student events are a big part of student life, and most of them in Lahti are open to both LAB and LUT students.",
+          "facts": [
+            "Sitsit: a dinner party with songs, where the toastmasters’ word is law. Be on time and dress for the theme.",
+            "Appro: a bar-hopping event, such as Aleksanterinkadun appro or KOE’s KOEputki.",
+            "Wappu (vappu): students celebrate for weeks before 1 May. On 30 April, the Moose statue in Paasikivenpuisto gets an engineer’s cap.",
+            "Overalls are worn at many events, but not all, so check the dress code.",
+            "Tickets are sold in Kide.app."
+          ],
+          "links": [
+            {
+              "label": "Student life and events",
+              "page": "students",
+              "topic": "student-life"
+            },
+            {
+              "label": "Kide.app",
+              "url": "https://kide.app/"
+            }
+          ],
+          "source": {
+            "label": "LAB: Finnish student culture",
+            "url": "https://elab.lab.fi/en/student-life/finnish-student-culture"
+          }
         }
       ]
     }
