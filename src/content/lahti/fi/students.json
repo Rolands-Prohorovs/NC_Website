@@ -18,11 +18,27 @@
             "Ota mukaan oma kannettava tietokone. Korkeakoulut edellyttävät, että jokaisella opiskelijalla on sellainen."
           ],
           "links": [
-            { "label": "Bussilla kampukselle", "page": "living", "topic": "getting-around" },
-            { "label": "eLAB: Lahden kampus", "url": "https://elab.lab.fi/fi/kampukset/lahden-kampus" },
-            { "label": "eLUT: Lahden kampus", "url": "https://elut.lut.fi/fi/kampukset-ja-alueyksikot/lahden-kampus" },
-            { "label": "Kampuskartta", "url": "https://elab.lab.fi/fi/kampukset/lahden-kampus/kampuskartta-lahti" },
-            { "label": "TimeEdit", "url": "https://cloud.timeedit.net/lut-saimia/web" }
+            {
+              "label": "Bussilla kampukselle",
+              "page": "living",
+              "topic": "getting-around"
+            },
+            {
+              "label": "eLAB: Lahden kampus",
+              "url": "https://elab.lab.fi/fi/kampukset/lahden-kampus"
+            },
+            {
+              "label": "eLUT: Lahden kampus",
+              "url": "https://elut.lut.fi/fi/kampukset-ja-alueyksikot/lahden-kampus"
+            },
+            {
+              "label": "Kampuskartta",
+              "url": "https://elab.lab.fi/fi/kampukset/lahden-kampus/kampuskartta-lahti"
+            },
+            {
+              "label": "TimeEdit",
+              "url": "https://cloud.timeedit.net/lut-saimia/web"
+            }
           ],
           "source": {
             "label": "eLAB: Lahden kampus",
@@ -41,10 +57,23 @@
             "Rekisteröidy DVV:ssä saadaksesi suomalaisen henkilötunnuksen. Syksyllä DVV tulee kampukselle muutamaksi päiväksi. Ota mukaan passi ja leimattu opiskelutodistus."
           ],
           "links": [
-            { "label": "eLAB: opintojen aloittaminen", "url": "https://elab.lab.fi/fi/opintojen-aloittaminen" },
-            { "label": "eLUT: opintojen aloittaminen", "url": "https://elut.lut.fi/fi/opintojen-aloittaminen" },
-            { "label": "Aktivoi LUT-tunnus", "url": "https://id.lut.fi" },
-            { "label": "Henkilötunnus (DVV)", "page": "living", "topic": "identity-code" }
+            {
+              "label": "eLAB: opintojen aloittaminen",
+              "url": "https://elab.lab.fi/fi/opintojen-aloittaminen"
+            },
+            {
+              "label": "eLUT: opintojen aloittaminen",
+              "url": "https://elut.lut.fi/fi/opintojen-aloittaminen"
+            },
+            {
+              "label": "Aktivoi LUT-tunnus",
+              "url": "https://id.lut.fi"
+            },
+            {
+              "label": "Henkilötunnus (DVV)",
+              "page": "living",
+              "topic": "identity-code"
+            }
           ],
           "source": {
             "label": "eLAB: Opintojen aloittaminen",
@@ -66,8 +95,14 @@
               ],
               "cost": "25 € lukukaudessa, 35 € vuodessa",
               "links": [
-                { "label": "Liity KOEen", "url": "https://member.koe.fi/" },
-                { "label": "KOE: opiskelijakortti", "url": "https://www.koe.fi/opiskelijakortti" }
+                {
+                  "label": "Liity KOEen",
+                  "url": "https://member.koe.fi/"
+                },
+                {
+                  "label": "KOE: opiskelijakortti",
+                  "url": "https://www.koe.fi/opiskelijakortti"
+                }
               ]
             },
             {
@@ -79,7 +114,10 @@
               ],
               "cost": "75 € vuodessa, 43 € lukukaudessa (2026–27)",
               "links": [
-                { "label": "LTKY: opiskelijakortti", "url": "https://ltky.fi/opiskelijalle/opiskelijakortti/" }
+                {
+                  "label": "LTKY: opiskelijakortti",
+                  "url": "https://ltky.fi/opiskelijalle/opiskelijakortti/"
+                }
               ]
             }
           ],
@@ -105,8 +143,14 @@
             "Kadotitko jotain? Lähetä sähköpostia aulapalveluun (tilapalvelut.lahti@lut.fi) ennen kuin tulet etsimään."
           ],
           "links": [
-            { "label": "eLAB: kulkukortti", "url": "https://elab.lab.fi/fi/kampukset/lahden-kampus/kulkukortti-lahti" },
-            { "label": "eLUT: kulkukortti", "url": "https://elut.lut.fi/fi/kampukset-ja-alueyksikot/lahden-kampus/kulkukortti-lahti" }
+            {
+              "label": "eLAB: kulkukortti",
+              "url": "https://elab.lab.fi/fi/kampukset/lahden-kampus/kulkukortti-lahti"
+            },
+            {
+              "label": "eLUT: kulkukortti",
+              "url": "https://elut.lut.fi/fi/kampukset-ja-alueyksikot/lahden-kampus/kulkukortti-lahti"
+            }
           ],
           "source": {
             "label": "eLAB: Lahden kampus",
@@ -125,8 +169,14 @@
           ],
           "cost": "3,10 € (erikoisannokset 4,50–5,90 €)",
           "links": [
-            { "label": "Food&Co Isku Centerin ruokalista", "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/lahti/isku-center/" },
-            { "label": "eLAB: opiskelijaravintolat ja kahvilat", "url": "https://elab.lab.fi/fi/kampukset/lahden-kampus/opiskelijaravintolat-ja-kahvilat-lahti" }
+            {
+              "label": "Food&Co Isku Centerin ruokalista",
+              "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/lahti/isku-center/"
+            },
+            {
+              "label": "eLAB: opiskelijaravintolat ja kahvilat",
+              "url": "https://elab.lab.fi/fi/kampukset/lahden-kampus/opiskelijaravintolat-ja-kahvilat-lahti"
+            }
           ],
           "source": {
             "label": "Kela: Ateriatuki",
@@ -143,8 +193,14 @@
             "Kun tulostat, valitse tulostimeksi SecurePrint ja hae tuloste miltä tahansa kampuksen opiskelijatulostimelta, esimerkiksi M19:n huoneesta C234 tai D238."
           ],
           "links": [
-            { "label": "Kirjaston aukioloajat", "url": "https://www.lut.fi/fi/tutustu-meihin/lut-tiedekirjasto/aukioloajat-tilat-ja-yhteystiedot" },
-            { "label": "eLAB: tulostaminen", "url": "https://elab.lab.fi/fi/opiskelijan-it-opas/tulostaminen/tulostimien-sijainnit-lahdessa" }
+            {
+              "label": "Kirjaston aukioloajat",
+              "url": "https://www.lut.fi/fi/tutustu-meihin/lut-tiedekirjasto/aukioloajat-tilat-ja-yhteystiedot"
+            },
+            {
+              "label": "eLAB: tulostaminen",
+              "url": "https://elab.lab.fi/fi/opiskelijan-it-opas/tulostaminen/tulostimien-sijainnit-lahdessa"
+            }
           ],
           "source": {
             "label": "eLAB: LUT-tiedekirjasto",
@@ -164,8 +220,15 @@
           ],
           "cost": "30 € lukukaudessa",
           "links": [
-            { "label": "Osta Moveo-passi (LUT Shop)", "url": "https://lutshop.lut.fi/tuote-osasto/moveo-liikuntapalvelut/" },
-            { "label": "Muut kuntosalit ja liikunta Lahdessa", "page": "living", "topic": "gyms" }
+            {
+              "label": "Osta Moveo-passi (LUT Shop)",
+              "url": "https://lutshop.lut.fi/tuote-osasto/moveo-liikuntapalvelut/"
+            },
+            {
+              "label": "Muut kuntosalit ja liikunta Lahdessa",
+              "page": "living",
+              "topic": "gyms"
+            }
           ],
           "source": {
             "label": "eLAB: MOVEO Lahti",
@@ -190,10 +253,22 @@
             "Lue opiskelijasähköpostisi joka päivä. Kaikki viralliset viestit lähetetään sinne."
           ],
           "links": [
-            { "label": "LABin opiskelijapalvelut", "url": "https://elab.lab.fi/fi/opintojen-ohjaus-ja-palvelut/opiskelijoiden-asiakaspalvelu" },
-            { "label": "LUTin opiskelijapalvelut", "url": "https://elut.lut.fi/fi/opintojen-ohjaus-ja-palvelut/opiskelijoiden-asiakaspalvelu" },
-            { "label": "IT-helpdesk", "url": "https://elab.lab.fi/fi/opiskelijan-it-opas/opiskelijoiden-it-helpdesk" },
-            { "label": "LAB Newcomers -Discord", "url": "https://discord.gg/hsqfsmvdca" }
+            {
+              "label": "LABin opiskelijapalvelut",
+              "url": "https://elab.lab.fi/fi/opintojen-ohjaus-ja-palvelut/opiskelijoiden-asiakaspalvelu"
+            },
+            {
+              "label": "LUTin opiskelijapalvelut",
+              "url": "https://elut.lut.fi/fi/opintojen-ohjaus-ja-palvelut/opiskelijoiden-asiakaspalvelu"
+            },
+            {
+              "label": "IT-helpdesk",
+              "url": "https://elab.lab.fi/fi/opiskelijan-it-opas/opiskelijoiden-it-helpdesk"
+            },
+            {
+              "label": "LAB Newcomers -Discord",
+              "url": "https://discord.gg/hsqfsmvdca"
+            }
           ],
           "source": {
             "label": "eLAB: Opiskelijoiden asiakaspalvelu",
@@ -216,8 +291,16 @@
               ],
               "cost": "Kelan maksu 35,35 € lukukaudessa (2026)",
               "links": [
-                { "label": "Kelan terveydenhoitomaksu", "page": "living", "topic": "kela" },
-                { "label": "Terveydenhuolto Lahdessa", "page": "living", "topic": "health" }
+                {
+                  "label": "Kelan terveydenhoitomaksu",
+                  "page": "living",
+                  "topic": "kela"
+                },
+                {
+                  "label": "Terveydenhuolto Lahdessa",
+                  "page": "living",
+                  "topic": "health"
+                }
               ]
             },
             {
@@ -229,9 +312,23 @@
                 "Muut opiskelijat: hanki yksityinen sairausvakuutus, joka kattaa myös yksityiset lääkäriasemat, kuten Mehiläisen, Pihlajalinnan tai Terveystalon."
               ],
               "links": [
-                { "label": "eLAB: vaihto-opiskelijoiden terveydenhuolto", "url": "https://elab.lab.fi/fi/opintojen-ohjaus-ja-palvelut/opiskeluterveydenhuolto/opiskeluterveydenhuolto-vaihto-opiskelijat" },
-                { "label": "Terveydenhuolto Lahdessa", "page": "living", "topic": "health" }
+                {
+                  "label": "eLAB: vaihto-opiskelijoiden terveydenhuolto",
+                  "url": "https://elab.lab.fi/fi/opintojen-ohjaus-ja-palvelut/opiskeluterveydenhuolto/opiskeluterveydenhuolto-vaihto-opiskelijat"
+                },
+                {
+                  "label": "Terveydenhuolto Lahdessa",
+                  "page": "living",
+                  "topic": "health"
+                }
               ]
+            }
+          ],
+          "links": [
+            {
+              "label": "Hätänumerot",
+              "page": "living",
+              "topic": "emergency"
             }
           ],
           "source": {
@@ -249,8 +346,14 @@
             "Lamkooma M19:ssä on opiskelijoiden olohuone ja tapahtumatila."
           ],
           "links": [
-            { "label": "Kide.app", "url": "https://kide.app/" },
-            { "label": "Tapaa ihmisiä", "page": "meet" }
+            {
+              "label": "Kide.app",
+              "url": "https://kide.app/"
+            },
+            {
+              "label": "Tapaa ihmisiä",
+              "page": "meet"
+            }
           ],
           "source": {
             "label": "LAB: Opiskelijatapahtumien ABC",

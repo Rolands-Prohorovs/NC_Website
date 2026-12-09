@@ -44,6 +44,19 @@ const chips = [
 }
 
 {
+  c.terms && (
+    <dl class="terms">
+      {c.terms.map((t) => (
+        <div class="term">
+          <dt>{t.term}</dt>
+          <dd>{t.meaning}</dd>
+        </div>
+      ))}
+    </dl>
+  )
+}
+
+{
   c.steps && (
     <ol class="topic-list topic-steps">
       {c.steps.map((s) => (
@@ -59,19 +72,6 @@ const chips = [
         <li>{f}</li>
       ))}
     </ul>
-  )
-}
-
-{
-  c.terms && (
-    <dl class="terms">
-      {c.terms.map((t) => (
-        <div class="term">
-          <dt>{t.term}</dt>
-          <dd>{t.meaning}</dd>
-        </div>
-      ))}
-    </dl>
   )
 }
 

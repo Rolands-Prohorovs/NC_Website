@@ -265,8 +265,26 @@
           }
         },
         {
+          "id": "phone",
           "label": "Puhelinnumero",
-          "body": "Prepaid-SIM-kortin saa kioskeista, R-kioskeista ja marketeista sekä operaattorien myymälöistä keskustassa. Pääoperaattorit ovat Elisa, DNA ja Telia. Ota passi mukaan siltä varalta, että sitä pyydetään. Tallenna osoitteesi ja tärkeät puhelinnumerot offline-tilaan siltä varalta, ettei mobiilidata toimi saapuessasi."
+          "summary": "Prepaid-liittymällä saat suomalaisen numeron heti. Siihen et tarvitse henkilötunnusta etkä osoitetta Suomessa.",
+          "facts": [
+            "Prepaid-liittymiä myydään R-kioskeissa, joissakin supermarketeissa ja verkossa.",
+            "Kuukausimaksullinen liittymä vaatii suomalaisen henkilötunnuksen, osoitteen Suomessa ja moitteettomat maksutiedot. Muuten voit joutua maksamaan ennakkomaksun.",
+            "Suurimmat operaattorit ovat Elisa, Telia ja DNA.",
+            "Kirjastoissa voit käyttää internetiä ilmaiseksi kirjastokortilla, ja kortin saa maksutta."
+          ],
+          "links": [
+            {
+              "label": "Henkilötunnus (DVV)",
+              "page": "living",
+              "topic": "identity-code"
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Arkielämä Suomessa",
+            "url": "https://infofinland.fi/fi/settling-in-finland/everyday-life-in-finland"
+          }
         },
         {
           "label": "Ulkomaalaisen henkilökortti",
@@ -344,6 +362,13 @@
             "Lääkkeitä myydään vain apteekeissa, ei ruokakaupoissa.",
             "Reseptit ovat sähköisiä, ja lääkkeet saa mistä tahansa suomalaisesta apteekista henkilötodistuksella. Ulkomailla kirjoitettua reseptiä ei välttämättä hyväksytä.",
             "Käyntimerkintäsi, tutkimustuloksesi ja reseptisi näet OmaKannasta."
+          ],
+          "links": [
+            {
+              "label": "Hätänumerot",
+              "page": "living",
+              "topic": "emergency"
+            }
           ],
           "source": {
             "label": "Lahden kaupunki: Sosiaali- ja terveyspalvelut",
@@ -522,6 +547,46 @@
           "source": {
             "label": "Lahden kaupunki: Moving to Lahti (englanniksi)",
             "url": "https://www.lahti.fi/en/newcomers-guide/moving-to-lahti/"
+          }
+        },
+        {
+          "id": "emergency",
+          "label": "Hätänumerot",
+          "summary": "Hätätilanteessa soita 112. Puhelu on maksuton mistä tahansa puhelimesta, myös ulkomaisella liittymällä, ja numero toimii kaikissa EU-maissa.",
+          "terms": [
+            {
+              "term": "112",
+              "meaning": "Ambulanssi, tulipalo tai kiireellinen poliisin apu"
+            },
+            {
+              "term": "116 117",
+              "meaning": "Neuvoa kiireelliseen, mutta ei hengenvaaralliseen sairauteen, myös iltaisin, öisin ja viikonloppuisin"
+            },
+            {
+              "term": "0800 147 111",
+              "meaning": "Myrkytystietokeskus, maksuton, ympäri vuorokauden (myös 09 471 977)"
+            }
+          ],
+          "facts": [
+            "Päivystäjä vastaa suomeksi, ruotsiksi tai englanniksi. Jos puhut muuta kieltä, kerro ensin kielesi ja odota tulkkia.",
+            "Vastaa päivystäjän kysymyksiin äläkä katkaise puhelua ennen kuin saat luvan.",
+            "Maksuttoman 112 Suomi -sovelluksen kautta päivystäjä näkee sijaintisi automaattisesti.",
+            "Älä soita hätänumeroon tavallisen sairauden takia tai kysyäksesi poliisilta lupa-asioista."
+          ],
+          "links": [
+            {
+              "label": "Hätäkeskuslaitos: näin soitat hätänumeroon",
+              "url": "https://112.fi/hatanumero112"
+            },
+            {
+              "label": "Terveydenhuolto ja apteekit",
+              "page": "living",
+              "topic": "health"
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Hätätilanteet",
+            "url": "https://infofinland.fi/fi/health/emergencies"
           }
         }
       ]

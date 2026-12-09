@@ -2,6 +2,13 @@
   "welcome": "Welcome to Lahti.",
   "tagline": "You are not alone.",
   "subtitle": "A friendly guide for international students, made by Rotary Club Lahti International.",
+  "emergency": {
+    "label": "Emergency?",
+    "call": "Call 112",
+    "more": "All emergency numbers",
+    "page": "living",
+    "topic": "emergency"
+  },
   "dashboard": {
     "statsLabel": "Your progress so far",
     "xpEmpty": "Tick your first task to earn XP",

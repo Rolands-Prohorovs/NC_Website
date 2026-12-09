@@ -20,7 +20,7 @@ How to use it:
 | Public transport | https://www.lahti.fi/en/housing-and-environment/transportation-and-streets/public-transport/ | Living: Getting to Lahti | 2026-11-03 |
 | Transportation and streets | https://www.lahti.fi/en/housing-and-environment/transportation-and-streets/ | Living: Getting around (bicycle paths: 543 km, figure from 2020) | 2026-11-03 |
 | City bikes | https://www.lahti.fi/en/housing-and-environment/transportation-and-streets/city-bikes/ | Living: Getting around (Freebike, season until 8 Nov 2026, contract until early 2027) | 2026-11-03 |
-| Health in Lahti (social and health services) | https://www.lahti.fi/en/leisure-and-sports/social-and-health-services/ | Living: Health care and pharmacies | 2026-11-03 |
+| Health in Lahti (social and health services) | https://www.lahti.fi/en/leisure-and-sports/social-and-health-services/ | Living: Health care and pharmacies; Emergency numbers (116 117) | 2026-11-03 |
 | International House Lahti | https://www.lahti.fi/en/work-and-business/international-house-lahti/ | Living: International House Lahti | 2026-11-03 |
 | Palvelutori Service Centre | https://www.lahti.fi/en/city-and-decision-making/palvelutori-service-centre/ | Living: International House Lahti, Finding a rental apartment (address: Trio, 2nd floor, Aleksanterinkatu 18) | 2026-11-03 |
 | Education in Lahti | https://www.lahti.fi/en/work-and-business/international-house-lahti/newcomers-guide/education-in-lahti/ | Not used: nothing on LUT/LAB beyond a link to "Studying in Lahti" | 2026-11-06 |
@@ -57,6 +57,11 @@ How to use it:
 | InfoFinland: Rights and obligations of occupants | https://infofinland.fi/housing/rights-and-obligations-of-occupants | Living: House rules and recycling (house rules in the stairway, quiet times, guests follow them too, noisy neighbour: talk first, then building manager or lessor). No quiet-hour times given, so the site gives none | 2026-12-09 |
 | InfoFinland: Waste and recycling | https://infofinland.fi/housing/waste-and-recycling | Living: House rules and recycling (source; sort at home, instructions next to containers, hazardous waste to collection points, nothing down the toilet, only your own building's containers; bin names Biojäte, Paperi, Kartonki, Lasi, Metalli, Muovi, Sekajäte and what goes in them) | 2026-12-09 |
 | InfoFinland: Housing in Finland | https://infofinland.fi/housing/housing-in-finland | Living: Sauna, "Sauna in your building" (terraced and detached houses usually have a private sauna, new flats often too; in old blocks of flats the sauna is in the communal premises and may be booked for a monthly fee) | 2026-12-09 |
+| InfoFinland: Everyday life in Finland | https://infofinland.fi/settling-in-finland/everyday-life-in-finland | Living: Phone number (source, "Telephone" section; contract needs identity code, address in Finland and payment history or an advance payment; prepaid needs neither, sold at R-kiosks, some supermarkets and online; "Internet" section: free internet in libraries with a free library card) | 2026-12-09 |
+| InfoFinland: Emergencies | https://infofinland.fi/health/emergencies | Living: Emergency numbers (source; 112 for ambulance, fire, urgent police; free from any phone, foreign subscriptions too, works in all EU countries; Finnish, Swedish, English, interpreter for other languages; answer questions, don't hang up; 112 Suomi app shows location; not for ordinary illness or permit questions); Home: emergency line. Lists the Poison Information Centre as (09) 471 977 only | 2026-12-09 |
+| Emergency Response Centre (112.fi): The emergency number 112 | https://112.fi/en/erc-number | Living: Emergency numbers (link). Finnish: https://112.fi/hatanumero112 | 2026-12-09 |
+| HUS: Poison Information Center | https://www.hus.fi/en/hospitals-and-other-units/poison-information-center | Living: Emergency numbers (0800 147 111 toll free and 09 471 977, on call 24/7). Not linked. Finnish: https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus | 2026-12-09 |
+| Traficom: Telecommunications operators investments (news, 25.9.2024) | https://www.traficom.fi/en/news/investments-telecommunications-operators-fixed-net-works-increased-significantly | Living: Phone number (biggest operators: Elisa 37%, Telia 29%, DNA 23% of telecom turnover in 2023, others 11%). Not linked. Finnish: https://www.traficom.fi/fi/uutiset/teleyritysten-investoinnit-kiinteaan-verkkoon-kasvaneet-merkittavasti | 2026-12-09 |
 | Kierrätys.info | https://www.kierratys.info/ | Living: House rules and recycling (link; recycling points, linked from InfoFinland) | 2026-12-09 |
 | Liikenneturva: Reflector | https://extrat.liikenneturva.fi/heijastin/en/ | Living: First winter (link; shows how a reflector makes a pedestrian visible). Finnish: https://extrat.liikenneturva.fi/heijastin/ | 2026-12-09 |
 | THL: Voi hyvin talvella (Finnish only) | https://thl.fi/fi/ajankohtaista/kampanjat/voi-hyvin-talvella | Living: First winter (link, "How to stay well in winter", linked from InfoFinland: Finnish climate) | 2026-12-09 |
@@ -218,8 +223,7 @@ Practical tips from the team, worded as "may" / "often". Re-check with newcomers
 - Living: Sauna: Lahden Talot buildings have a free shared sauna turn besides the booked weekly turns (Rolands, 2026-12-09; their website only mentions booking).
 
 ## Needs a source
-Topics still in the old long-text format, with no official source yet (Living, EN):
-- Phone number
+Topics still in the old long-text format, with no official source yet: none (Phone number got its source 2026-12-09; the old tips "bring your passport" and "save your address offline" had no source and were dropped).
 
 Done 2026-12-09: Living "Finnish life" got sources (InfoFinland, above). Culture, the social part
 of Unwritten rules and Useful phrases moved to Meet people ("How Finns communicate"); Sauna,

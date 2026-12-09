@@ -2,6 +2,13 @@
   "welcome": "Tervetuloa Lahteen.",
   "tagline": "Et ole yksin.",
   "subtitle": "Ystävällinen opas kansainvälisille opiskelijoille, Rotary Club Lahti Internationalin tekemä.",
+  "emergency": {
+    "label": "Hätätilanne?",
+    "call": "Soita 112",
+    "more": "Kaikki hätänumerot",
+    "page": "living",
+    "topic": "emergency"
+  },
   "dashboard": {
     "statsLabel": "Edistymisesi tähän mennessä",
     "xpEmpty": "Tee ensimmäinen tehtäväsi, niin saat XP:tä",

@@ -125,6 +125,15 @@ export const homeSchema = z.strictObject({
   welcome: z.string(),
   tagline: z.string(),
   subtitle: z.string(),
+  // Emergency line in the Home hero: "{label} {call}" as plain text (deliberately not a tel:
+  // link, so nobody calls by accident) and a link to the emergency topic (`page` + `topic`).
+  emergency: z.strictObject({
+    label: z.string(),
+    call: z.string(),
+    more: z.string(),
+    page: z.enum(PAGES),
+    topic: z.string(),
+  }),
   // The dashboard at the top of Home: stats row, today's daily tasks, the to-do list card.
   // Tile labels and task texts come from progress.json; these are Home's own strings.
   dashboard: z.strictObject({

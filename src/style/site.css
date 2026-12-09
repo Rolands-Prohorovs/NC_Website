@@ -162,6 +162,15 @@ button.menu-link { width: 100%; border: 0; background: none; font: inherit; text
 /* Home: the hero is only a greeting; the dashboard starts right below it. */
 .hero-home { padding: 36px 0 32px; }
 .hero-home p { margin: 0; }
+/* Emergency shortcut under the Home hero text. */
+.sos {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; width: fit-content; max-width: 100%;
+  margin-top: 18px; padding: 8px 10px 8px 14px; border-radius: 14px; background: rgba(255, 255, 255, 0.1);
+  color: #fff; font-weight: 600;
+}
+.sos a { color: #8ec5ff; }
+.sos a { min-height: 44px; display: inline-flex; align-items: center; }
+.sos .sos-call { color: #fff; font-size: 18px; font-weight: 800; }
 @media (min-width: 720px) { .hero-home { padding: 56px 0 48px; } }
 
 /* ---------- Shared blocks ---------- */

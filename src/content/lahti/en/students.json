@@ -18,11 +18,27 @@
             "Bring your own laptop. The universities expect every student to have one."
           ],
           "links": [
-            { "label": "Getting to campus by bus", "page": "living", "topic": "getting-around" },
-            { "label": "eLAB: Lahti campus", "url": "https://elab.lab.fi/en/campuses/lahti-campus" },
-            { "label": "eLUT: Lahti campus", "url": "https://elut.lut.fi/en/campuses-and-units/lahti-campus" },
-            { "label": "Campus map", "url": "https://elab.lab.fi/en/campuses/lahti-campus/campus-map-lahti" },
-            { "label": "TimeEdit", "url": "https://cloud.timeedit.net/lut-saimia/web" }
+            {
+              "label": "Getting to campus by bus",
+              "page": "living",
+              "topic": "getting-around"
+            },
+            {
+              "label": "eLAB: Lahti campus",
+              "url": "https://elab.lab.fi/en/campuses/lahti-campus"
+            },
+            {
+              "label": "eLUT: Lahti campus",
+              "url": "https://elut.lut.fi/en/campuses-and-units/lahti-campus"
+            },
+            {
+              "label": "Campus map",
+              "url": "https://elab.lab.fi/en/campuses/lahti-campus/campus-map-lahti"
+            },
+            {
+              "label": "TimeEdit",
+              "url": "https://cloud.timeedit.net/lut-saimia/web"
+            }
           ],
           "source": {
             "label": "eLAB: Lahti campus",
@@ -41,10 +57,23 @@
             "Register with DVV for a Finnish personal identity code. In autumn DVV comes to the campus for a few days. Bring your passport and a stamped study certificate."
           ],
           "links": [
-            { "label": "eLAB: Starting studies", "url": "https://elab.lab.fi/en/starting-studies" },
-            { "label": "eLUT: Starting studies", "url": "https://elut.lut.fi/en/starting-studies" },
-            { "label": "Activate your LUT ID", "url": "https://id.lut.fi" },
-            { "label": "Personal identity code (DVV)", "page": "living", "topic": "identity-code" }
+            {
+              "label": "eLAB: Starting studies",
+              "url": "https://elab.lab.fi/en/starting-studies"
+            },
+            {
+              "label": "eLUT: Starting studies",
+              "url": "https://elut.lut.fi/en/starting-studies"
+            },
+            {
+              "label": "Activate your LUT ID",
+              "url": "https://id.lut.fi"
+            },
+            {
+              "label": "Personal identity code (DVV)",
+              "page": "living",
+              "topic": "identity-code"
+            }
           ],
           "source": {
             "label": "eLAB: Starting studies",
@@ -66,8 +95,14 @@
               ],
               "cost": "€25 per semester, €35 per year",
               "links": [
-                { "label": "Join KOE", "url": "https://member.koe.fi/" },
-                { "label": "KOE: student card", "url": "https://www.koe.fi/opiskelijakortti" }
+                {
+                  "label": "Join KOE",
+                  "url": "https://member.koe.fi/"
+                },
+                {
+                  "label": "KOE: student card",
+                  "url": "https://www.koe.fi/opiskelijakortti"
+                }
               ]
             },
             {
@@ -79,7 +114,10 @@
               ],
               "cost": "€75 per year, €43 per semester (2026–27)",
               "links": [
-                { "label": "LTKY: student card", "url": "https://ltky.fi/en/for-students/student-card/" }
+                {
+                  "label": "LTKY: student card",
+                  "url": "https://ltky.fi/en/for-students/student-card/"
+                }
               ]
             }
           ],
@@ -105,8 +143,14 @@
             "Lost something? Email the lobby service (tilapalvelut.lahti@lut.fi) before you come to look."
           ],
           "links": [
-            { "label": "eLAB: access card", "url": "https://elab.lab.fi/en/campuses/lahti-campus/electronic-access-card-lahti" },
-            { "label": "eLUT: access card", "url": "https://elut.lut.fi/en/campuses-and-units/lahti-campus/electronic-access-card-lahti" }
+            {
+              "label": "eLAB: access card",
+              "url": "https://elab.lab.fi/en/campuses/lahti-campus/electronic-access-card-lahti"
+            },
+            {
+              "label": "eLUT: access card",
+              "url": "https://elut.lut.fi/en/campuses-and-units/lahti-campus/electronic-access-card-lahti"
+            }
           ],
           "source": {
             "label": "eLAB: Lahti campus",
@@ -125,8 +169,14 @@
           ],
           "cost": "€3.10 (special dishes €4.50–5.90)",
           "links": [
-            { "label": "Food&Co Isku Center menu", "url": "https://www.compass-group.fi/en/ravintolat-ja-ruokalistat/food--co/kaupungit/lahti/isku-center/" },
-            { "label": "eLAB: restaurants and cafés", "url": "https://elab.lab.fi/en/campuses/lahti-campus/students-restaurants-and-cafeterias-lahti" }
+            {
+              "label": "Food&Co Isku Center menu",
+              "url": "https://www.compass-group.fi/en/ravintolat-ja-ruokalistat/food--co/kaupungit/lahti/isku-center/"
+            },
+            {
+              "label": "eLAB: restaurants and cafés",
+              "url": "https://elab.lab.fi/en/campuses/lahti-campus/students-restaurants-and-cafeterias-lahti"
+            }
           ],
           "source": {
             "label": "Kela: Meal subsidy",
@@ -143,8 +193,14 @@
             "To print, choose the SecurePrint printer, then collect your printout from any student printer on campus, for example in room C234 or D238 at M19."
           ],
           "links": [
-            { "label": "Library opening hours", "url": "https://www.lut.fi/en/about-us/lut-academic-library/opening-hours-contact-information-and-locations" },
-            { "label": "eLAB: printing", "url": "https://elab.lab.fi/en/student-it-guide/printing/location-printers-lahti-campus" }
+            {
+              "label": "Library opening hours",
+              "url": "https://www.lut.fi/en/about-us/lut-academic-library/opening-hours-contact-information-and-locations"
+            },
+            {
+              "label": "eLAB: printing",
+              "url": "https://elab.lab.fi/en/student-it-guide/printing/location-printers-lahti-campus"
+            }
           ],
           "source": {
             "label": "eLAB: LUT Academic Library",
@@ -164,8 +220,15 @@
           ],
           "cost": "€30 per semester",
           "links": [
-            { "label": "Buy a Moveo pass (LUT Shop)", "url": "https://lutshop.lut.fi/product-category/moveo-sports/?lang=en" },
-            { "label": "Other gyms and sports in Lahti", "page": "living", "topic": "gyms" }
+            {
+              "label": "Buy a Moveo pass (LUT Shop)",
+              "url": "https://lutshop.lut.fi/product-category/moveo-sports/?lang=en"
+            },
+            {
+              "label": "Other gyms and sports in Lahti",
+              "page": "living",
+              "topic": "gyms"
+            }
           ],
           "source": {
             "label": "eLAB: Moveo sport and well-being",
@@ -190,10 +253,22 @@
             "Check your student email every day. All official messages are sent there."
           ],
           "links": [
-            { "label": "LAB student services", "url": "https://elab.lab.fi/en/study-guidance-and-support-services/student-customer-service" },
-            { "label": "LUT student services", "url": "https://elut.lut.fi/en/study-guidance-and-support-services/student-customer-service" },
-            { "label": "IT helpdesk", "url": "https://elab.lab.fi/en/student-it-guide/student-it-helpdesk" },
-            { "label": "LAB Newcomers Discord", "url": "https://discord.gg/hsqfsmvdca" }
+            {
+              "label": "LAB student services",
+              "url": "https://elab.lab.fi/en/study-guidance-and-support-services/student-customer-service"
+            },
+            {
+              "label": "LUT student services",
+              "url": "https://elut.lut.fi/en/study-guidance-and-support-services/student-customer-service"
+            },
+            {
+              "label": "IT helpdesk",
+              "url": "https://elab.lab.fi/en/student-it-guide/student-it-helpdesk"
+            },
+            {
+              "label": "LAB Newcomers Discord",
+              "url": "https://discord.gg/hsqfsmvdca"
+            }
           ],
           "source": {
             "label": "eLAB: Student customer service",
@@ -216,8 +291,16 @@
               ],
               "cost": "Kela fee €35.35 per term (2026)",
               "links": [
-                { "label": "Kela student healthcare fee", "page": "living", "topic": "kela" },
-                { "label": "Health care in Lahti", "page": "living", "topic": "health" }
+                {
+                  "label": "Kela student healthcare fee",
+                  "page": "living",
+                  "topic": "kela"
+                },
+                {
+                  "label": "Health care in Lahti",
+                  "page": "living",
+                  "topic": "health"
+                }
               ]
             },
             {
@@ -229,9 +312,23 @@
                 "Other students: get private health insurance that also covers private clinics such as Mehiläinen, Pihlajalinna or Terveystalo."
               ],
               "links": [
-                { "label": "eLAB: health care for exchange students", "url": "https://elab.lab.fi/en/study-guidance-and-support-services/student-health-care-services/student-healthcare-services" },
-                { "label": "Health care in Lahti", "page": "living", "topic": "health" }
+                {
+                  "label": "eLAB: health care for exchange students",
+                  "url": "https://elab.lab.fi/en/study-guidance-and-support-services/student-health-care-services/student-healthcare-services"
+                },
+                {
+                  "label": "Health care in Lahti",
+                  "page": "living",
+                  "topic": "health"
+                }
               ]
+            }
+          ],
+          "links": [
+            {
+              "label": "Emergency numbers",
+              "page": "living",
+              "topic": "emergency"
             }
           ],
           "source": {
@@ -249,8 +346,14 @@
             "Lamkooma at M19 is the student living room and an event space."
           ],
           "links": [
-            { "label": "Kide.app", "url": "https://kide.app/" },
-            { "label": "Meet people", "page": "meet" }
+            {
+              "label": "Kide.app",
+              "url": "https://kide.app/"
+            },
+            {
+              "label": "Meet people",
+              "page": "meet"
+            }
           ],
           "source": {
             "label": "LAB: The ABCs of student events",

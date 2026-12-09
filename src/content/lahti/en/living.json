@@ -265,8 +265,26 @@
           }
         },
         {
+          "id": "phone",
           "label": "Phone number",
-          "body": "You can buy a prepaid SIM card at kiosks, R-kioski shops, supermarkets and mobile operator stores in the city centre. The main operators are Elisa, DNA and Telia. Bring your passport in case it is requested. Save your address and important phone numbers offline in case mobile data does not work when you arrive."
+          "summary": "Buy a prepaid SIM card to get a Finnish number right away. You don’t need a personal identity code or an address in Finland for it.",
+          "facts": [
+            "Prepaid SIM cards are sold at R-kioski shops, some supermarkets and online.",
+            "A monthly phone contract needs a Finnish personal identity code, an address in Finland and a clean payment history. Otherwise you may have to pay in advance.",
+            "The biggest operators are Elisa, Telia and DNA.",
+            "Libraries have free internet if you have a library card, and the card is free."
+          ],
+          "links": [
+            {
+              "label": "Personal identity code (DVV)",
+              "page": "living",
+              "topic": "identity-code"
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Everyday life in Finland",
+            "url": "https://infofinland.fi/settling-in-finland/everyday-life-in-finland"
+          }
         },
         {
           "label": "Foreigner’s identity card",
@@ -344,6 +362,13 @@
             "Medicines are sold only in pharmacies (apteekki), not in supermarkets.",
             "Prescriptions are electronic and work in any Finnish pharmacy with your ID. A prescription from abroad may not be accepted.",
             "Your visit notes, test results and prescriptions are in MyKanta."
+          ],
+          "links": [
+            {
+              "label": "Emergency numbers",
+              "page": "living",
+              "topic": "emergency"
+            }
           ],
           "source": {
             "label": "City of Lahti: Health in Lahti",
@@ -522,6 +547,46 @@
           "source": {
             "label": "City of Lahti: Moving to Lahti",
             "url": "https://www.lahti.fi/en/newcomers-guide/moving-to-lahti/"
+          }
+        },
+        {
+          "id": "emergency",
+          "label": "Emergency numbers",
+          "summary": "In an emergency, call 112. It is free from any phone, also with a foreign SIM card, and works in all EU countries.",
+          "terms": [
+            {
+              "term": "112",
+              "meaning": "Ambulance, fire, or police help that is needed quickly"
+            },
+            {
+              "term": "116 117",
+              "meaning": "Medical advice when it is urgent but not an emergency, also evenings, nights and weekends"
+            },
+            {
+              "term": "0800 147 111",
+              "meaning": "Poison Information Centre, free, 24 hours a day (also 09 471 977)"
+            }
+          ],
+          "facts": [
+            "The operator answers in Finnish, Swedish or English. For another language, say which language you speak and wait for an interpreter.",
+            "Answer the operator’s questions and don’t hang up until you are told to.",
+            "With the free 112 Suomi app, the operator sees your location automatically.",
+            "Don’t call 112 for an ordinary illness or to ask the police about permits."
+          ],
+          "links": [
+            {
+              "label": "Emergency Response Centre: how to call 112",
+              "url": "https://112.fi/en/erc-number"
+            },
+            {
+              "label": "Health care and pharmacies",
+              "page": "living",
+              "topic": "health"
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Emergencies",
+            "url": "https://infofinland.fi/health/emergencies"
           }
         }
       ]

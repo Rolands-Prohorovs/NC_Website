@@ -60,6 +60,13 @@ export default function Home({ city, loc, h, p, t }: Props) {
             <span>{h.tagline}</span>
           </h1>
           <p>{h.subtitle}</p>
+          <div className="sos">
+            {/* Plain text, not a tel: link, so nobody calls 112 by accident. */}
+            <span>
+              {h.emergency.label} <strong className="sos-call">{h.emergency.call}</strong>
+            </span>
+            <a href={pageUrl(loc, h.emergency.page, h.emergency.topic)}>{h.emergency.more}</a>
+          </div>
         </div>
       </section>
 
