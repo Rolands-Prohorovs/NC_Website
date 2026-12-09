@@ -216,6 +216,12 @@ const short = {
   need: z.array(z.string()).optional(),
   cost: z.string().optional(),
   time: z.string().optional(),
+  // Words or phrases with their meaning (useful phrases, sauna words, labels on bins): the
+  // term is shown in bold next to its meaning.
+  terms: z
+    .array(z.strictObject({ term: z.string(), meaning: z.string() }))
+    .min(1)
+    .optional(),
   // Longer text, only where it really helps. Blank lines ("\n\n") split it into paragraphs.
   body: z.string().optional(),
   links: z.array(z.union([link, pageLink])).optional(),
@@ -227,7 +233,9 @@ const stepsOrFacts = { message: 'use steps or facts, not both' };
 const topicSection = z
   .strictObject({ label: z.string(), ...short })
   .refine(notStepsAndFacts, stepsOrFacts)
-  .refine((s) => s.summary || s.body, { message: 'a sub-section needs a summary or body' });
+  .refine((s) => s.summary || s.body || s.terms, {
+    message: 'a sub-section needs a summary, body or terms',
+  });
 
 const topic = z
   .strictObject({
@@ -246,8 +254,8 @@ const topic = z
   // Every short-format topic needs an official source (DECISIONS.md D10).
   .refine((t) => !t.summary || t.source, { message: 'a topic with a summary needs a source' })
   // No empty placeholders: a topic that isn't written yet stays out of the file.
-  .refine((t) => t.summary || t.body || t.sections?.length, {
-    message: 'a topic needs a summary, body or sections',
+  .refine((t) => t.summary || t.body || t.terms || t.sections?.length, {
+    message: 'a topic needs a summary, body, terms or sections',
   });
 
 // src/content/<city>/<lang>/{students,living,meet}.json

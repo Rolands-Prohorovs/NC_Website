@@ -531,28 +531,166 @@
       "title": "Suomalainen elämä",
       "topics": [
         {
-          "label": "Kulttuuri",
-          "body": "Suomalaiset arvostavat rehellisyyttä, yksityisyyttä, luontoa ja tasa-arvoa. Ihmiset voivat vaikuttaa aluksi varautuneilta, mutta ystävyydet ovat yleensä uskollisia ja pitkäikäisiä, kun ne syntyvät. Luonto on osa arkea, ja ulkona oleminen jokaisena vuodenaikana on tavallista."
-        },
-        {
+          "id": "sauna",
           "label": "Sauna",
-          "body": "Sauna on tärkeä osa suomalaista elämää. Monissa kerrostaloissa on yhteinen sauna, jonka vuoroja asukkaat voivat varata. Saunassa ollaan yleensä ilman vaatteita yksin tai samaa sukupuolta olevien seurassa, mutta sekaseurassa pyyhe tai uimapuku käy hyvin. Istu pyyhkeen tai pefletin päällä, juo riittävästi vettä ja kuuntele kehoasi."
+          "summary": "Saunassa peseydytään ja rentoudutaan, ja moni suomalainen saunoo joka viikko. Rauha ja hiljaisuus kuuluvat kokemukseen.",
+          "facts": [
+            "Ota mukaan pyyhe, shampoo ja suihkusaippua sekä pefletti eli pieni pyyhe, jonka päällä istut.",
+            "Käy suihkussa ennen saunaan menoa. Juo vettä ja pidä taukoja ulkona tai suihkussa.",
+            "Heitä kiukaalle vähän vettä kerrallaan. Saunassa on yleensä 70–90 °C, joten istu alemmas, jos on liian kuuma.",
+            "Uimahalleissa ja monissa yleisissä saunoissa naisilla ja miehillä on omat saunat, ja niissä ollaan alasti. Voit peittää itsesi pyyhkeellä. Monissa sekasaunoissa uima-asu on sallittu.",
+            "Lähde pois, jos tunnet olosi heikoksi tai huonoksi, ja jätä sauna väliin, jos sinulla on kuumetta."
+          ],
+          "sections": [
+            {
+              "label": "Sauna omassa talossa",
+              "summary": "Rivi- ja omakotitaloissa sekä uusissa kerrostaloasunnoissa on usein oma sauna. Vanhemmissa kerrostaloissa sauna on yhteisissä tiloissa, ja sinne voi varata viikkovuoron kuukausimaksua vastaan.",
+              "facts": [
+                "Lahden Talot: varaa viikkovuoro asiakaspalvelusta. Se maksaa 12 € kuukaudessa, ja maksu maksetaan vuokran mukana.",
+                "Useimmissa Lahden Talojen opiskelijataloissa saunavuoro varataan Extranetissä.",
+                "Monissa taloissa on myös maksuton yhteinen vuoro (lenkkisauna) kaikille asukkaille ilman varausta. Ajankohta lukee yleensä saunan ovessa.",
+                "Yhteisessä saunassa ei käytetä ulkokenkiä, laudeliinaa käytetään aina ja sauna jätetään siistiksi. Lahden Taloissa vihtoja ja voimakkaita tuoksuja ei saa käyttää yhteisessä saunassa."
+              ],
+              "links": [
+                {
+                  "label": "Lahden Talot: saunavuoron varaaminen",
+                  "url": "https://lahdentalot.fi/asukasopas/asuntoon-muuttaminen/"
+                }
+              ]
+            },
+            {
+              "label": "Saunasanastoa",
+              "terms": [
+                {
+                  "term": "kiuas",
+                  "meaning": "saunan kivillä päällystetty uuni"
+                },
+                {
+                  "term": "löyly",
+                  "meaning": "höyry, joka nousee, kun kiukaan kiville heitetään vettä"
+                },
+                {
+                  "term": "lauteet",
+                  "meaning": "penkit, joilla saunassa istutaan"
+                },
+                {
+                  "term": "vihta / vasta",
+                  "meaning": "koivunoksista sidottu kimppu, jolla taputellaan kehoa"
+                }
+              ]
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Suomalainen sauna",
+            "url": "https://infofinland.fi/fi/leisure/finnish-sauna"
+          }
         },
         {
+          "id": "weather",
           "label": "Sää vuoden mittaan",
-          "body": "Kesät ovat valoisia ja päivät hyvin pitkiä, talvet pimeitä ja kylmiä ja päivät lyhyitä. Kevät ja syksy voivat olla märkiä ja liukkaita. Tarkista sääennuste päivittäin ja pukeudu kerroksittain."
+          "summary": "Lahdessa on neljä hyvin erilaista vuodenaikaa: kylmät ja pimeät talvet ja kesät, joiden illat ja yöt ovat valoisia.",
+          "facts": [
+            "Talvikuukaudet ovat joulu-, tammi- ja helmikuu, ja myös marras- ja maaliskuu ovat kylmiä. Lämpötila on usein pakkasen puolella ja voi laskea alle −20 °C:n.",
+            "Etelä-Suomessa kevät alkaa maaliskuun lopussa. Lumi sulaa ja luonto vihertyy.",
+            "Kesä on kesä-, heinä- ja elokuussa, ja etelässä keskilämpötila on noin 17 °C. Kesäkuussa on eniten valoa, ja silloin vietetään juhannusta.",
+            "Syksy alkaa elokuun lopussa tai syyskuun alussa: ensin ruska, sitten viileää ja usein sateista.",
+            "Jos valoisat kesäyöt vievät unen, hanki pimennysverhot."
+          ],
+          "source": {
+            "label": "InfoFinland: Suomen ilmasto",
+            "url": "https://infofinland.fi/fi/information-about-finland/finnish-climate"
+          }
         },
         {
+          "id": "first-winter",
           "label": "Ensimmäisestä talvesta selviäminen",
-          "body": "Hanki lämpimiä kerroksia, hyvä takki, pipo, hanskat ja hyväpitoiset kengät. Villa ja vastaavat materiaalit sopivat ihoa vasten olevaan kerrokseen. Käytä pimeällä heijastinta, jotta autoilijat näkevät sinut. Ulkoile päivänvalon aikaan ja kysy D-vitamiinista terveydenhuollon ammattilaiselta, jos et ole varma, tarvitsetko lisää. Ole itsellesi armollinen, jos pimeä aika painaa mieltä."
+          "summary": "Pukeudu kerroksittain, varo liukkaita teitä ja pidä huolta mielialastasi pimeinä kuukausina.",
+          "facts": [
+            "Tarvitset ainakin lämpimän talvitakin, pipon, hanskat, kaulahuivin ja lämpimät talvikengät. Pukeudu useisiin kerroksiin.",
+            "Maa on usein jäässä ja liukas, joten valitse kengät, joissa on hyvä pito.",
+            "Käytä heijastinta, kun kävelet pimeällä, jotta autoilijat näkevät sinut.",
+            "Aurinko nousee myöhään ja laskee jo iltapäivällä. Valon puute voi väsyttää ja ahdistaa.",
+            "Apua tuovat: yhteydenpito perheeseen ja ystäviin, liikunta, terveellinen ruoka, riittävä D-vitamiini ja kirkasvalolamppu."
+          ],
+          "links": [
+            {
+              "label": "Liikenneturva: katso, miten heijastin auttaa",
+              "url": "https://extrat.liikenneturva.fi/heijastin/"
+            },
+            {
+              "label": "THL: Voi hyvin talvella",
+              "url": "https://thl.fi/fi/ajankohtaista/kampanjat/voi-hyvin-talvella"
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Suomen ilmasto",
+            "url": "https://infofinland.fi/fi/information-about-finland/finnish-climate"
+          }
         },
         {
-          "label": "Kirjoittamattomat säännöt",
-          "body": "Ota kengät pois, kun menet jonkun kotiin. Ole ajoissa. Anna muille omaa tilaa bussipysäkillä ja jonossa. Bussit ja junat ovat yleensä hiljaisia. Monissa kerrostaloissa on yöllä hiljaisuusaika, usein klo 22–7, joten pidä äänet kurissa. Lajittele jätteet huolellisesti ja noudata taloyhtiösi ohjeita."
-        },
-        {
-          "label": "Hyödyllisiä fraaseja",
-          "body": "Hei tai Moi: hello. Kiitos: thank you. Ole hyvä: you’re welcome / here you go. Anteeksi: excuse me / sorry. Puhutko englantia?: Do you speak English? Kyllä: yes. Ei: no. Moi moi: bye. Kippis: cheers."
+          "id": "house-rules",
+          "label": "Järjestyssäännöt ja kierrätys",
+          "summary": "Jokaisessa kerrostalossa on järjestyssäännöt, jotka löytyvät yleensä porraskäytävästä ulko-oven läheltä. Niissä kerrotaan esimerkiksi, milloin on oltava hiljaa.",
+          "facts": [
+            "Noudata sääntöjä ja huolehdi, että myös vieraasi noudattavat niitä. Esimerkiksi Lahden Talojen taloissa hiljaisuus on klo 22–7.",
+            "Jos naapuri rikkoo sääntöjä toistuvasti, puhu ensin naapurin kanssa ja sitten isännöitsijän tai vuokranantajan kanssa.",
+            "Lajittele jätteet kotona. Ohjeet ovat jäteastioiden vieressä.",
+            "Vie paristot ja muut vaaralliset jätteet keräyspisteeseen, äläkä koskaan huuhtele roskia tai ruokaa vessanpönttöön.",
+            "Käytä vain oman taloyhtiösi jäteastioita."
+          ],
+          "links": [
+            {
+              "label": "Lahden Talot: järjestyssäännöt (englanniksi)",
+              "url": "https://lahdentalot.fi/instructions-for-common-areas-and-parking/"
+            },
+            {
+              "label": "InfoFinland: Asukkaan oikeudet ja velvollisuudet",
+              "url": "https://infofinland.fi/fi/housing/rights-and-obligations-of-occupants"
+            },
+            {
+              "label": "Kierrätys.info: lähimmät kierrätyspisteet",
+              "url": "https://www.kierratys.info/"
+            }
+          ],
+          "sections": [
+            {
+              "label": "Jäteastioiden nimet",
+              "terms": [
+                {
+                  "term": "Biojäte",
+                  "meaning": "ruoantähteet, kahvinporot, talouspaperi"
+                },
+                {
+                  "term": "Paperi",
+                  "meaning": "sanomalehdet, aikakauslehdet, kirjekuoret"
+                },
+                {
+                  "term": "Kartonki",
+                  "meaning": "maitotölkit, pahvi, paperipussit"
+                },
+                {
+                  "term": "Lasi",
+                  "meaning": "lasipullot ja -purkit"
+                },
+                {
+                  "term": "Metalli",
+                  "meaning": "säilyketölkit ja muut metallipakkaukset"
+                },
+                {
+                  "term": "Muovi",
+                  "meaning": "tyhjät muovipakkaukset ja -pussit"
+                },
+                {
+                  "term": "Sekajäte",
+                  "meaning": "kaikki muu paitsi vaarallinen jäte"
+                }
+              ]
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Jätteet ja kierrätys",
+            "url": "https://infofinland.fi/fi/housing/waste-and-recycling"
+          }
         }
       ]
     }

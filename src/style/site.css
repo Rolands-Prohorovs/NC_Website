@@ -263,6 +263,15 @@ button.menu-link { width: 100%; border: 0; background: none; font: inherit; text
 .topic-list { margin: 12px 0 0; padding-left: 22px; }
 .topic-list li + li { margin-top: 6px; }
 .topic-steps li::marker { color: var(--c); font-weight: 700; }
+/* Terms: a word or phrase in bold, its meaning next to it (stacked on narrow screens). */
+.terms { display: grid; gap: 6px; margin: 12px 0 0; }
+.term {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2px 16px; align-items: baseline;
+  padding: 9px 14px; border-radius: 10px; background: var(--bgc);
+}
+.term dt { font-weight: 700; color: var(--c); }
+.term dd { margin: 0; }
+@media (max-width: 520px) { .term { grid-template-columns: 1fr; } }
 .topic-sub { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
 .topic-sub h3 { margin: 0; font-size: 16px; color: var(--c); }
 .topic-source { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 18px 0 0; font-size: 14px; color: var(--muted); }

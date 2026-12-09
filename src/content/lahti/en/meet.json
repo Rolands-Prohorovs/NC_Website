@@ -83,16 +83,192 @@
       "title": "How Finns communicate",
       "topics": [
         {
-          "label": "Silence is fine",
-          "body": "Finns are comfortable with silence and do not feel the need to fill every pause. If a conversation goes quiet, it usually does not mean anything is wrong."
+          "id": "silence-small-talk",
+          "label": "Silence and small talk",
+          "summary": "Finns get straight to the point and mean what they say. Quiet moments in a conversation are normal, and you don’t need to fill them.",
+          "facts": [
+            "People believe what you say and expect you to act on it, so only suggest meeting up if you mean it.",
+            "Silence is not a bad sign. It feels natural to Finns.",
+            "Don’t interrupt: Finns wait for the other person to finish before they speak.",
+            "Speak calmly. Raising your voice, especially in public, is seen as rude.",
+            "Showing strong emotions in public is uncommon."
+          ],
+          "source": {
+            "label": "InfoFinland: Finnish culture and social norms",
+            "url": "https://infofinland.fi/information-about-finland/finnish-customs"
+          }
         },
         {
-          "label": "Small talk and directness",
-          "body": "Many Finns make little small talk with strangers and say what they mean in a few words. This is not rudeness. It is a way of showing respect for your time and space."
+          "id": "values",
+          "label": "What Finns value",
+          "summary": "Equality, trust, honesty and nature are some of the values that matter most to Finns.",
+          "facts": [
+            "Everyone is equal and should be treated fairly. Women and men share work, children and home.",
+            "Keep your promises and be on time. If you agree on 12:00, arrive a little before 12. At 12:10 you are late.",
+            "Finns value privacy and their own space, also at bus stops and in queues.",
+            "Modesty is valued: people avoid talking loudly and bragging.",
+            "Nature is important. Many Finns spend their free time outdoors, for example camping or picking berries."
+          ],
+          "source": {
+            "label": "InfoFinland: Finnish culture and social norms",
+            "url": "https://infofinland.fi/information-about-finland/finnish-customs"
+          }
         },
         {
+          "id": "greetings",
+          "label": "Greetings and visits",
+          "summary": "A handshake is the usual greeting in formal situations, and almost everyone uses first names.",
+          "facts": [
+            "Friends and relatives may hug, but cheek kissing is not common.",
+            "Look people in the eye when you talk. It shows you are being honest.",
+            "First names are used even with strangers and colleagues. Be a little more formal with elderly people.",
+            "Agree on a visit to someone’s home in advance, even with good friends.",
+            "Take your shoes off when you enter someone’s home, or ask if you can keep them on."
+          ],
+          "source": {
+            "label": "InfoFinland: Finnish culture and social norms",
+            "url": "https://infofinland.fi/information-about-finland/finnish-customs"
+          }
+        },
+        {
+          "id": "starting-conversation",
           "label": "Starting a conversation",
-          "body": "Do not be afraid to make the first move. Ask about studies, hobbies or the weather, and be patient. Once Finns get to know you, they are warm, reliable friends."
+          "summary": "Finns can seem shy and quiet at first, but once the ice is broken they are open, warm and reliable friends.",
+          "facts": [
+            "Make the first move yourself. It is the quickest way past the first awkward moments.",
+            "Sports are an easy topic: ask about ice hockey, cross-country skiing or javelin.",
+            "Learning some Finnish helps you settle in, and people notice when you try."
+          ],
+          "links": [
+            {
+              "label": "Useful Finnish phrases",
+              "page": "meet",
+              "topic": "phrases"
+            }
+          ],
+          "source": {
+            "label": "LAB: Finnish culture and language",
+            "url": "https://elab.lab.fi/en/student-life/living-finland/finnish-culture-and-language"
+          }
+        },
+        {
+          "id": "phrases",
+          "label": "Useful Finnish phrases",
+          "summary": "Start with these. They are the phrases InfoFinland suggests learning first when you move to Finland.",
+          "sections": [
+            {
+              "label": "Greetings",
+              "terms": [
+                {
+                  "term": "Hei! / Moi!",
+                  "meaning": "Hi!"
+                },
+                {
+                  "term": "Hyvää huomenta!",
+                  "meaning": "Good morning!"
+                },
+                {
+                  "term": "Hyvää päivää.",
+                  "meaning": "Good afternoon."
+                },
+                {
+                  "term": "Hyvää iltaa.",
+                  "meaning": "Good evening."
+                },
+                {
+                  "term": "Tervetuloa!",
+                  "meaning": "Welcome!"
+                },
+                {
+                  "term": "Hei hei! / Moi moi!",
+                  "meaning": "Bye!"
+                },
+                {
+                  "term": "Näkemiin.",
+                  "meaning": "Goodbye."
+                }
+              ]
+            },
+            {
+              "label": "Being polite",
+              "terms": [
+                {
+                  "term": "Kiitos.",
+                  "meaning": "Thank you."
+                },
+                {
+                  "term": "Ole hyvä.",
+                  "meaning": "You’re welcome. / Here you go."
+                },
+                {
+                  "term": "Anteeksi.",
+                  "meaning": "Sorry. / Excuse me."
+                },
+                {
+                  "term": "Mitä kuuluu?",
+                  "meaning": "How are you?"
+                },
+                {
+                  "term": "Kiitos, hyvää.",
+                  "meaning": "Fine, thank you."
+                },
+                {
+                  "term": "Kippis!",
+                  "meaning": "Cheers!"
+                }
+              ]
+            },
+            {
+              "label": "When you don’t speak Finnish yet",
+              "terms": [
+                {
+                  "term": "En puhu suomea.",
+                  "meaning": "I don’t speak Finnish."
+                },
+                {
+                  "term": "Puhun vain vähän suomea.",
+                  "meaning": "I only speak a little Finnish."
+                },
+                {
+                  "term": "Puhutko englantia?",
+                  "meaning": "Do you speak English?"
+                },
+                {
+                  "term": "En ymmärrä, voisitko toistaa?",
+                  "meaning": "I don’t understand, could you repeat that?"
+                }
+              ]
+            },
+            {
+              "label": "Everyday words",
+              "terms": [
+                {
+                  "term": "Kyllä.",
+                  "meaning": "Yes."
+                },
+                {
+                  "term": "Ei.",
+                  "meaning": "No."
+                },
+                {
+                  "term": "Olen opiskelija.",
+                  "meaning": "I’m a student."
+                },
+                {
+                  "term": "Missä on kauppa / apteekki / linja-autoasema?",
+                  "meaning": "Where is the shop / pharmacy / bus station?"
+                },
+                {
+                  "term": "Mikä on sinun puhelinnumerosi?",
+                  "meaning": "What’s your phone number?"
+                }
+              ]
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Important sentences in Finnish",
+            "url": "https://infofinland.fi/finnish-and-swedish/important-sentences-in-finnish"
+          }
         }
       ]
     },

@@ -531,28 +531,166 @@
       "title": "Finnish life",
       "topics": [
         {
-          "label": "Culture",
-          "body": "Finns value honesty, privacy, nature and equality. People may seem reserved at first, but friendships are often loyal and long-lasting once they develop. Nature is part of everyday life, and spending time outdoors in every season is common."
-        },
-        {
+          "id": "sauna",
           "label": "Sauna",
-          "body": "Sauna is an important part of Finnish life. Many apartment buildings have a shared sauna that residents can book. People usually use the sauna naked in private or same-gender groups, while a towel or swimsuit is fine in mixed company. Sit on a towel or sauna seat cover, drink enough water and listen to your body."
+          "summary": "Sauna is for washing and relaxing, and many Finns go every week. Peace and quiet are part of the experience.",
+          "facts": [
+            "Bring a towel, shampoo and shower gel, and a small towel to sit on.",
+            "Shower before you go in. Drink water, and take breaks outside or in the shower.",
+            "Throw a little water on the stove at a time. It is usually 70–90 °C, so sit lower if it is too hot.",
+            "In swimming halls and many public saunas, women and men have separate saunas and go in naked. You can cover yourself with a towel. Many mixed saunas allow swimwear.",
+            "Leave if you feel weak or unwell, and skip the sauna if you have a fever."
+          ],
+          "sections": [
+            {
+              "label": "Sauna in your building",
+              "summary": "Houses and newer flats often have their own sauna. In older apartment buildings, the sauna is in the shared rooms and you can book a weekly turn for a monthly fee.",
+              "facts": [
+                "Lahden Talot: book a weekly turn from customer service. It costs €12 a month, paid with the rent.",
+                "In most Lahden Talot student buildings, you book your turn in the Extranet.",
+                "Many buildings also have a free shared turn (lenkkisauna) for all residents, with no booking. The time is usually on the sauna door.",
+                "In a shared sauna, don’t wear outdoor shoes, always sit on a sauna towel and leave it clean. Lahden Talot doesn’t allow birch whisks or strong fragrances there."
+              ],
+              "links": [
+                {
+                  "label": "Lahden Talot: book a sauna turn",
+                  "url": "https://lahdentalot.fi/en/resident_guide/moving-in/"
+                }
+              ]
+            },
+            {
+              "label": "Sauna words",
+              "terms": [
+                {
+                  "term": "kiuas",
+                  "meaning": "the sauna stove, with stones on top"
+                },
+                {
+                  "term": "löyly",
+                  "meaning": "the steam that rises when you throw water on the stones"
+                },
+                {
+                  "term": "lauteet",
+                  "meaning": "the benches you sit on"
+                },
+                {
+                  "term": "vihta / vasta",
+                  "meaning": "a bundle of birch branches to pat yourself with"
+                }
+              ]
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Finnish sauna",
+            "url": "https://infofinland.fi/leisure/finnish-sauna"
+          }
         },
         {
+          "id": "weather",
           "label": "Weather throughout the year",
-          "body": "Summers are bright with very long days, while winters are dark and cold with short days. Spring and autumn can be wet and slippery. Check the weather forecast daily and dress in layers."
+          "summary": "Lahti has four very different seasons: cold, dark winters and summers with bright evenings and nights.",
+          "facts": [
+            "Winter is December to February, and November and March are cold too. It is often below 0 °C and can fall below −20 °C.",
+            "Spring starts at the end of March in southern Finland. The snow melts and everything turns green.",
+            "Summer is June to August, about 17 °C on average in the south. June has the most daylight, and Midsummer (juhannus) is celebrated then.",
+            "Autumn starts at the end of August or in early September: first bright autumn colours, then cool and often rainy weather.",
+            "If the light summer nights keep you awake, get blackout curtains."
+          ],
+          "source": {
+            "label": "InfoFinland: Finnish climate",
+            "url": "https://infofinland.fi/information-about-finland/finnish-climate"
+          }
         },
         {
+          "id": "first-winter",
           "label": "Getting through your first winter",
-          "body": "Get warm layers, a good coat, a hat, gloves and shoes with good grip. Wool and similar materials are useful as a layer close to your skin. Wear a reflector in the dark so drivers can see you. Consider getting daylight outdoors and discuss vitamin D with a healthcare professional if you are unsure whether you need a supplement. Be kind to yourself if the dark season affects your mood."
+          "summary": "Dress in layers, watch your step on the ice, and look after your mood in the dark months.",
+          "facts": [
+            "You need at least a warm winter jacket, a hat, gloves, a scarf and warm winter shoes. Wear several layers.",
+            "The ground is often frozen and slippery, so choose shoes with good grip.",
+            "Wear a reflector when you walk in the dark, so drivers can see you.",
+            "The sun rises late and sets in the afternoon. The lack of daylight can make you tired or anxious.",
+            "What helps: stay in touch with family and friends, exercise, eat well, get enough vitamin D and try a bright light lamp."
+          ],
+          "links": [
+            {
+              "label": "Liikenneturva: see how a reflector helps",
+              "url": "https://extrat.liikenneturva.fi/heijastin/en/"
+            },
+            {
+              "label": "THL: How to stay well in winter (in Finnish)",
+              "url": "https://thl.fi/fi/ajankohtaista/kampanjat/voi-hyvin-talvella"
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Finnish climate",
+            "url": "https://infofinland.fi/information-about-finland/finnish-climate"
+          }
         },
         {
-          "label": "Unwritten rules",
-          "body": "Take your shoes off when entering someone's home. Be on time. Give others some personal space at bus stops and in queues. Buses and trains are usually quiet. Many apartment buildings have quiet hours at night, often from 10 pm to 7 am, so keep noise down. Sort your waste carefully and follow the instructions provided by your building."
-        },
-        {
-          "label": "Useful phrases",
-          "body": "Hei or Moi: hello. Kiitos: thank you. Ole hyvä: you're welcome / here you go. Anteeksi: excuse me / sorry. Puhutko englantia?: Do you speak English? Kyllä: yes. Ei: no. Moi moi: bye. Kippis: cheers."
+          "id": "house-rules",
+          "label": "House rules and recycling",
+          "summary": "Every apartment building has house rules, usually posted in the stairway near the front door. They say, for example, when you must be quiet.",
+          "facts": [
+            "Follow the rules and make sure your guests do too. In Lahden Talot buildings, for example, quiet hours are 22:00–07:00.",
+            "If a neighbour keeps breaking them, talk to the neighbour first, then to the building manager or your landlord.",
+            "Sort your waste at home. The instructions are next to the containers outside.",
+            "Take batteries and other hazardous waste to a collection point, and never flush rubbish or food down the toilet.",
+            "Use only your own building’s containers."
+          ],
+          "links": [
+            {
+              "label": "Lahden Talot: house rules",
+              "url": "https://lahdentalot.fi/instructions-for-common-areas-and-parking/"
+            },
+            {
+              "label": "InfoFinland: Rights and obligations of occupants",
+              "url": "https://infofinland.fi/housing/rights-and-obligations-of-occupants"
+            },
+            {
+              "label": "Kierrätys.info: recycling points near you",
+              "url": "https://www.kierratys.info/"
+            }
+          ],
+          "sections": [
+            {
+              "label": "Words on the bins",
+              "terms": [
+                {
+                  "term": "Biojäte",
+                  "meaning": "Biowaste: food waste, coffee grounds, kitchen paper"
+                },
+                {
+                  "term": "Paperi",
+                  "meaning": "Paper: newspapers, magazines, envelopes"
+                },
+                {
+                  "term": "Kartonki",
+                  "meaning": "Carton: milk cartons, cardboard, paper bags"
+                },
+                {
+                  "term": "Lasi",
+                  "meaning": "Glass: bottles and jars"
+                },
+                {
+                  "term": "Metalli",
+                  "meaning": "Metal: cans and other metal packaging"
+                },
+                {
+                  "term": "Muovi",
+                  "meaning": "Plastic: empty plastic packaging and bags"
+                },
+                {
+                  "term": "Sekajäte",
+                  "meaning": "Mixed waste: everything else, except hazardous waste"
+                }
+              ]
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Waste and recycling",
+            "url": "https://infofinland.fi/housing/waste-and-recycling"
+          }
         }
       ]
     }

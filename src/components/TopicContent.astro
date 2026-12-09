@@ -62,6 +62,19 @@ const chips = [
   )
 }
 
+{
+  c.terms && (
+    <dl class="terms">
+      {c.terms.map((t) => (
+        <div class="term">
+          <dt>{t.term}</dt>
+          <dd>{t.meaning}</dd>
+        </div>
+      ))}
+    </dl>
+  )
+}
+
 {c.body && paragraphs(c.body).map((p) => <p>{p}</p>)}
 
 <LinkList links={c.links} loc={loc} />

@@ -83,16 +83,192 @@
       "title": "Miten suomalaiset viestivät",
       "topics": [
         {
-          "label": "Hiljaisuus on okei",
-          "body": "Suomalaiset ovat sinut hiljaisuuden kanssa eivätkä koe tarvetta täyttää jokaista taukoa. Jos keskustelu hiljenee, se ei yleensä tarkoita, että jokin olisi vialla."
+          "id": "silence-small-talk",
+          "label": "Hiljaisuus ja small talk",
+          "summary": "Suomalaiset menevät suoraan asiaan ja tarkoittavat mitä sanovat. Hiljaiset hetket keskustelussa ovat tavallisia, eikä niitä tarvitse täyttää.",
+          "facts": [
+            "Sanaasi luotetaan ja sinun odotetaan toimivan sen mukaan, joten ehdota tapaamista vain, jos tarkoitat sitä.",
+            "Hiljaisuus ei ole huono merkki. Se tuntuu suomalaisista luontevalta.",
+            "Älä keskeytä: suomalaiset odottavat, että toinen puhuu loppuun, ennen kuin aloittavat itse.",
+            "Puhu rauhallisesti. Äänen korottamista varsinkin julkisella paikalla pidetään epäkohteliaana.",
+            "Voimakkaiden tunteiden näyttäminen julkisesti on harvinaista."
+          ],
+          "source": {
+            "label": "InfoFinland: Suomalainen tapakulttuuri",
+            "url": "https://infofinland.fi/fi/information-about-finland/finnish-customs"
+          }
         },
         {
-          "label": "Small talk ja suoruus",
-          "body": "Moni suomalainen käy vähän small talkia tuntemattomien kanssa ja sanoo asiansa lyhyesti. Tämä ei ole töykeyttä, vaan tapa kunnioittaa sinun aikaasi ja tilaasi."
+          "id": "values",
+          "label": "Mitä suomalaiset arvostavat",
+          "summary": "Tasa-arvo, luottamus, rehellisyys ja luonto ovat esimerkkejä suomalaisille tärkeistä arvoista.",
+          "facts": [
+            "Kaikki ovat yhdenvertaisia, ja kaikkia on kohdeltava reilusti. Naiset ja miehet jakavat työn, lapset ja kodin.",
+            "Pidä lupauksesi ja ole ajoissa. Jos sovitte kello 12, tule vähän ennen 12:ta. Kello 12.10 olet myöhässä.",
+            "Suomalaiset arvostavat yksityisyyttä ja omaa tilaa, myös bussipysäkillä ja jonossa.",
+            "Vaatimattomuutta arvostetaan: kovaäänistä puhetta ja kehuskelua vältetään.",
+            "Luonto on tärkeä. Moni suomalainen viettää vapaa-aikaa luonnossa, esimerkiksi retkeillen tai marjoja poimien."
+          ],
+          "source": {
+            "label": "InfoFinland: Suomalainen tapakulttuuri",
+            "url": "https://infofinland.fi/fi/information-about-finland/finnish-customs"
+          }
         },
         {
+          "id": "greetings",
+          "label": "Tervehtiminen ja kyläily",
+          "summary": "Muodollisissa tilanteissa tervehditään yleensä kättelemällä, ja lähes kaikki puhuttelevat toisiaan etunimellä.",
+          "facts": [
+            "Ystävät ja sukulaiset voivat halata, mutta poskisuudelmat eivät ole tavallisia.",
+            "Katso puhuessa silmiin. Se kertoo, että olet rehellinen.",
+            "Etunimiä käytetään myös tuntemattomien ja työkavereiden kesken. Iäkkäitä ihmisiä on hyvä puhutella vähän muodollisemmin.",
+            "Sovi kyläilystä etukäteen, myös hyvien ystävien kanssa.",
+            "Ota kengät pois, kun tulet jonkun kotiin, tai kysy, saatko pitää ne jalassa."
+          ],
+          "source": {
+            "label": "InfoFinland: Suomalainen tapakulttuuri",
+            "url": "https://infofinland.fi/fi/information-about-finland/finnish-customs"
+          }
+        },
+        {
+          "id": "starting-conversation",
           "label": "Keskustelun aloittaminen",
-          "body": "Älä pelkää ottaa ensimmäistä askelta. Kysy opinnoista, harrastuksista tai säästä ja ole kärsivällinen. Kun suomalaiset oppivat tuntemaan sinut, he ovat lämpimiä ja luotettavia ystäviä."
+          "summary": "Suomalaiset voivat aluksi vaikuttaa ujoilta ja hiljaisilta, mutta kun jää on murrettu, he ovat avoimia, lämpimiä ja luotettavia ystäviä.",
+          "facts": [
+            "Tee itse ensimmäinen aloite. Se on nopein tapa päästä alun kankeudesta yli.",
+            "Urheilu on helppo puheenaihe: kysy jääkiekosta, hiihdosta tai keihäänheitosta.",
+            "Suomen kielen opettelu auttaa kotoutumaan, ja yrittäminen huomataan."
+          ],
+          "links": [
+            {
+              "label": "Hyödyllisiä suomen fraaseja",
+              "page": "meet",
+              "topic": "phrases"
+            }
+          ],
+          "source": {
+            "label": "LAB: Finnish culture and language (englanniksi)",
+            "url": "https://elab.lab.fi/en/student-life/living-finland/finnish-culture-and-language"
+          }
+        },
+        {
+          "id": "phrases",
+          "label": "Hyödyllisiä suomen fraaseja",
+          "summary": "Aloita näistä. InfoFinland suosittelee opettelemaan nämä ensimmäisinä, kun muuttaa Suomeen. Merkitykset ovat englanniksi.",
+          "sections": [
+            {
+              "label": "Tervehdykset",
+              "terms": [
+                {
+                  "term": "Hei! / Moi!",
+                  "meaning": "Hi!"
+                },
+                {
+                  "term": "Hyvää huomenta!",
+                  "meaning": "Good morning!"
+                },
+                {
+                  "term": "Hyvää päivää.",
+                  "meaning": "Good afternoon."
+                },
+                {
+                  "term": "Hyvää iltaa.",
+                  "meaning": "Good evening."
+                },
+                {
+                  "term": "Tervetuloa!",
+                  "meaning": "Welcome!"
+                },
+                {
+                  "term": "Hei hei! / Moi moi!",
+                  "meaning": "Bye!"
+                },
+                {
+                  "term": "Näkemiin.",
+                  "meaning": "Goodbye."
+                }
+              ]
+            },
+            {
+              "label": "Kohteliaisuudet",
+              "terms": [
+                {
+                  "term": "Kiitos.",
+                  "meaning": "Thank you."
+                },
+                {
+                  "term": "Ole hyvä.",
+                  "meaning": "You’re welcome. / Here you go."
+                },
+                {
+                  "term": "Anteeksi.",
+                  "meaning": "Sorry. / Excuse me."
+                },
+                {
+                  "term": "Mitä kuuluu?",
+                  "meaning": "How are you?"
+                },
+                {
+                  "term": "Kiitos, hyvää.",
+                  "meaning": "Fine, thank you."
+                },
+                {
+                  "term": "Kippis!",
+                  "meaning": "Cheers!"
+                }
+              ]
+            },
+            {
+              "label": "Kun et vielä puhu suomea",
+              "terms": [
+                {
+                  "term": "En puhu suomea.",
+                  "meaning": "I don’t speak Finnish."
+                },
+                {
+                  "term": "Puhun vain vähän suomea.",
+                  "meaning": "I only speak a little Finnish."
+                },
+                {
+                  "term": "Puhutko englantia?",
+                  "meaning": "Do you speak English?"
+                },
+                {
+                  "term": "En ymmärrä, voisitko toistaa?",
+                  "meaning": "I don’t understand, could you repeat that?"
+                }
+              ]
+            },
+            {
+              "label": "Arjen sanoja",
+              "terms": [
+                {
+                  "term": "Kyllä.",
+                  "meaning": "Yes."
+                },
+                {
+                  "term": "Ei.",
+                  "meaning": "No."
+                },
+                {
+                  "term": "Olen opiskelija.",
+                  "meaning": "I’m a student."
+                },
+                {
+                  "term": "Missä on kauppa / apteekki / linja-autoasema?",
+                  "meaning": "Where is the shop / pharmacy / bus station?"
+                },
+                {
+                  "term": "Mikä on sinun puhelinnumerosi?",
+                  "meaning": "What’s your phone number?"
+                }
+              ]
+            }
+          ],
+          "source": {
+            "label": "InfoFinland: Tärkeitä lauseita suomeksi",
+            "url": "https://infofinland.fi/fi/finnish-and-swedish/important-sentences-in-finnish"
+          }
         }
       ]
     },
