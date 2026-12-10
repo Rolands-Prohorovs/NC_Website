@@ -1,45 +1,50 @@
-// Test vectors from API.md "Daily offer algorithm". If one of these fails, the backend would
-// offer different tasks than the frontend does today.
+// The daily-set rule (API.md "Daily sets", D22) as the backend uses it: nextSet from the
+// frontend's src/lib/daily.ts, fed the way backend/src/daily.ts feeds it.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { hash32, pickDaily, type DailyDef } from '../../src/lib/daily.ts';
+import { nextSet, type PoolTask } from '../../src/lib/daily.ts';
 
-const pool: DailyDef[] = [
-  ...['e1', 'e2', 'e3', 'e4', 'e5'].map((id) => ({ id, tier: 'easy' as const })),
-  ...['m1', 'm2', 'm3', 'm4'].map((id) => ({ id, tier: 'medium' as const })),
-  ...['h1', 'h2', 'h3'].map((id) => ({ id, tier: 'hard' as const })),
-];
+const poolOf = (sets: number[]): PoolTask[] =>
+  sets.flatMap((set) => [
+    { id: `e${set}`, tier: 'easy' as const, set },
+    { id: `m${set}`, tier: 'medium' as const, set },
+  ]);
 
-const ids = (perDay: [number, number, number], date: string) =>
-  pickDaily(pool, { easy: perDay[0], medium: perDay[1], hard: perDay[2] }, 'lahti', date)
-    .map((task) => task.id)
-    .join(' ');
+/** Days in a row: which set is shown, and whether the user does a task from it that day. */
+function simulate(pool: PoolTask[], doesTask: (set: number, day: number) => boolean, days = 30) {
+  const done = new Set<number>();
+  let last: number | null = null;
+  const shown: (number | null)[] = [];
+  for (let day = 0; day < days; day++) {
+    const set = nextSet(pool, done, last);
+    shown.push(set);
+    if (set === null) break;
+    last = set;
+    if (doesTask(set, day)) done.add(set);
+  }
+  return shown;
+}
 
-test('hash32 matches API.md', () => {
-  assert.equal(hash32(''), 2166136261);
-  assert.equal(hash32('a'), 3826002220);
-  assert.equal(hash32('lahti:easy:4154'), 3937242945);
+test('API.md example: tasks done on sets 2 and 4, then every day after the first round', () => {
+  const shown = simulate(poolOf([1, 2, 3, 4, 5]), (set, day) => set === 2 || set === 4 || day >= 5);
+  assert.deepEqual(shown, [1, 2, 3, 4, 5, 1, 3, 5, null]);
 });
 
-test('offer with perDay 1 / 1 / 1 matches API.md', () => {
-  assert.equal(ids([1, 1, 1], '2026-11-19'), 'e4 m2 h2');
-  assert.equal(ids([1, 1, 1], '2026-11-20'), 'e2 m1 h1');
-  assert.equal(ids([1, 1, 1], '2026-11-21'), 'e5 m3 h3');
-  assert.equal(ids([1, 1, 1], '2027-01-01'), 'e4 m4 h2');
+test('a user who never does a task goes round and round', () => {
+  const shown = simulate(poolOf([1, 2, 3]), () => false, 7);
+  assert.deepEqual(shown, [1, 2, 3, 1, 2, 3, 1]);
 });
 
-test('offer with perDay 2 / 1 / 0 matches API.md', () => {
-  assert.equal(ids([2, 1, 0], '2026-11-19'), 'e5 e4 m2');
-  assert.equal(ids([2, 1, 0], '2026-11-20'), 'e3 e1 m1');
-  assert.equal(ids([2, 1, 0], '2026-11-21'), 'e2 e3 m3');
-  assert.equal(ids([2, 1, 0], '2027-01-01'), 'e2 e3 m4');
+test('a user who does a task every day finishes after one round', () => {
+  assert.deepEqual(simulate(poolOf([1, 2, 3]), () => true), [1, 2, 3, null]);
 });
 
-test('the order of the pool in the file does not matter', () => {
-  const reversed = [...pool].reverse();
-  const quota = { easy: 1, medium: 1, hard: 1 };
-  assert.deepEqual(
-    pickDaily(reversed, quota, 'lahti', '2026-11-19'),
-    pickDaily(pool, quota, 'lahti', '2026-11-19')
-  );
+test('a set removed from the content still works as the last one shown', () => {
+  assert.equal(nextSet(poolOf([1, 3, 4]), new Set(), 2), 3);
+});
+
+test('sets added later are offered to a user who had finished', () => {
+  const done = new Set([1, 2]);
+  assert.equal(nextSet(poolOf([1, 2]), done, 2), null);
+  assert.equal(nextSet(poolOf([1, 2, 3]), done, 2), 3);
 });
