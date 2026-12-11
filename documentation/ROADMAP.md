@@ -8,7 +8,8 @@ Thesis-writing roadmap is kept separately.
 |---|---|
 | Nov 11 | Customer meeting |
 | Nov 19 | Progress presentation to the whole Rotary club |
-| ~every 2 weeks | Customer meetings (after Nov 19: ~Dec 3, ~Dec 17, January) |
+| ~every 2 weeks | Customer meetings (after Nov 19: ~Dec 3, Dec 10, ~Dec 17, January) |
+| Dec 10 | Customer meeting: name Townie, domain www.townie.fi (D23), many badges (D24), new header logo + footer (D25) |
 | **Dec 17** | **Feature freeze**: all features done |
 | January | Testing, security review, hosting, domain |
 | **February** | Launch for Lahti: real users |
@@ -44,7 +45,7 @@ Goal: the whole site looks like the finished product, on a phone.
 
 ## Phase C: Nov 19 to Dec 17 (feature freeze) ~40 h
 - [ ] Styling and colours (Miro step 4): final visual design
-- [ ] Progress page logic: streak and the badge (D20, D22: all to-do tasks + a task from every daily set; look not designed yet). Levels removed 2026-12-05 (D19), the XP tile shows only the total. League: top 50 + your own row (D21), done against the mock 2026-12-05. Streak shows 0 with an empty state until the backend sends it (`useStreak()` in `src/lib/streak.ts`, 2026-11-14)
+- [ ] Progress page logic: streak and badges. Since 2026-12-10 there will be several badges (D24; examples: to-do list done, first 20 daily tasks, all daily tasks); the rules and look are still to be written by Rolands (D-open-7), then agreed with Timofei in API.md. The single badge of D20/D22 is not built further. Levels removed 2026-12-05 (D19), the XP tile shows only the total. League: top 50 + your own row (D21), done against the mock 2026-12-05. Streak shows 0 with an empty state until the backend sends it (`useStreak()` in `src/lib/streak.ts`, 2026-11-14)
 - [x] Daily tasks system (D11, D16): tiered pool in content (easy 5 / medium 10 / hard 15 XP), "today's 3" picked from it (same for everyone, seeded by city + date), ticks and XP on the device. Done 2026-11-14 with a pool of 9 **placeholder** tasks. Changed 2026-12-05 to sets of three, one set a day per user (D22, API.md "Daily sets"), against the mock; Timofei's backend still has the old `pickDaily`/`perDay` and needs to switch
 - [ ] Write the real daily task pool (~300, EN + FI) and import it: `node scripts/import-daily.mjs tasks.csv --replace`. 2026-12-05: the 43 tasks from the RCLI feedback (19 easy, 18 medium, 6 hard) replaced the placeholders; the Finnish needs a native read-through, and `pipolatka` and `kortteliliiga` have no hint yet. They form 19 sets (D22): 13 sets still need a hard task (sets 7 to 18) and set 19 a medium and a hard one. 2026-12-07: 150 tasks imported from `scripts/daily-expanded.csv` (50 per tier, 50 complete sets); check them all at `/dev/lahti/daily` under `npm run dev`. Still open: a native Finnish read-through, hints for `pipolatka` and `kortteliliiga`, 26 tasks with a place, price or fact to check and log in SOURCES.md (D10), and 35 tasks involving strangers that need a safety hint (both lists: `scripts/daily-expanded-notes.md` in commit 3176646)
 - [x] Daily tasks need an account (D17), 2026-12-05: logged out they are shown without checkboxes and with a "Log in" line; logged in, `useDaily` uses `GET/PUT/DELETE /api/cities/:city/daily` once `USE_MOCK_API` is false. Needs those 3 endpoints from Timofei
@@ -55,13 +56,15 @@ Goal: the whole site looks like the finished product, on a phone.
 - [ ] Connect frontend to Timofei's API (mock -> real), migrate localStorage progress into the account on first login
 - [ ] Live data: bus journey planner / stops via backend proxy (see Automation)
 - [ ] Automated source-link checker in the build (flags dead official links)
-- [ ] Basic accessibility (contrast, keyboard, alt text) and SEO (titles, descriptions). SEO and a 404 page done 2026-12-05: a description per page (EN + FI, Finnish to be read by a native speaker), Open Graph tags, hreflang + x-default, noindex on login/register/404, robots.txt, sitemap.xml and canonical links once `SITE_URL` is set. Still to do: page titles and og:site_name once the name is chosen (Dec 10), a 1200x630 og:image in the styling step
+- [ ] Basic accessibility (contrast, keyboard, alt text) and SEO (titles, descriptions). SEO and a 404 page done 2026-12-05: a description per page (EN + FI, Finnish to be read by a native speaker), Open Graph tags, hreflang + x-default, noindex on login/register/404, robots.txt, sitemap.xml and canonical links once `SITE_URL` is set. Still to do: page titles and og:site_name with the name Townie (chosen 2026-12-10, D23), a 1200x630 og:image in the styling step
 - [ ] Privacy page (what is stored, why, how to delete the account)
+- [ ] Remove the Rotary logo from the top left of the header (D25); add the site's own logo when it arrives
+- [ ] Footer on every page: Rotary Club Lahti International logo + developer names, Rolands Prohorovs and Timofei Smyshlaiev (D25)
 
 ## Phase D: January: testing and launch prep
 - [ ] Test with real newcomers (5 people is enough), fix what confuses them
 - [ ] Security review together with Timofei (passwords hashed, rate limiting, HTTPS, input validation)
-- [ ] Deploy to the Rotary hosting, buy the domain (.fi, ~EUR 12.90/yr). Build with `SITE_URL=https://<domain> npm run build` (canonical links and sitemap need it); make the host serve `/404.html` for unknown addresses (Apache: `ErrorDocument 404 /404.html`); check whether it redirects `/lahti/living` to `/lahti/living/`, because canonical links have no trailing slash
+- [ ] Deploy to the Rotary hosting, buy the domain www.townie.fi (D23, ~EUR 12.90/yr). Build with `SITE_URL=https://www.townie.fi npm run build`; make `townie.fi` without `www` redirect to it (canonical links and sitemap need it); make the host serve `/404.html` for unknown addresses (Apache: `ErrorDocument 404 /404.html`); check whether it redirects `/lahti/living` to `/lahti/living/`, because canonical links have no trailing slash
 - [ ] Customer verifies all content
 - [ ] Short handover doc: how to add a city / edit content
 

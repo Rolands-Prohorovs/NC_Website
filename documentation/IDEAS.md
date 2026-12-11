@@ -12,13 +12,13 @@ How it works:
 | Idea | From | Status | Note |
 |---|---|---|---|
 | 3 daily tasks: easy, medium, bold | Contact, 11-19 | Planned (built: D16, sets since D22) | |
-| Say what points are for (levels, badges) | Poll, 11-19 | Planned | No levels (D19): XP ranks the league (D21) and counts towards nothing else; the badge is D20 |
-| Names of the developers on the site | Poll, 11-19 | Planned | Footer |
+| Say what points are for (levels, badges) | Poll, 11-19 | Planned | No levels (D19): XP ranks the league (D21) and counts towards nothing else; several badges since 12-10 (D24) |
+| Names of the developers on the site | Poll, 11-19 | Planned | Footer, agreed with the customer 12-10 (D25) |
 | Brighter accent colour (orange or another bright colour) | Poll x2, 11-19 | Planned | In the styling step; mixed signal (one form respondent liked the colours) |
 | Safety hint on tasks involving strangers | Contact, 11-19 | Planned | Public place, no personal details |
 | Check venue hours and costs before content goes live | Contact, 11-19 | Planned | Source logged in SOURCES.md (D10) |
 | 7-day streak bonus XP | Contact, 11-19 | Parked | Backend rule (Timofei) |
-| Variety badge: tasks from all four themes in one week | Contact, 11-19 | Parked | Tasks have no theme field yet (id + tier only) |
+| Variety badge: tasks from all four themes in one week | Contact, 11-19 | Parked | Tasks have no theme field yet (id + set + tier only). A candidate for the badge list (D24, D-open-7) |
 | Universal and city-specific tasks | Contact, 11-19 | Parked | One city in v1. A pool can be copied to a new city with `import-daily.mjs --city` |
 | Monthly "Rotary Moment": a club member meets a newcomer | Contact, 11-19 | Parked, **Ask** the club | Needs members to commit. Starts as a normal task "Visit an RCLI meeting" |
 | Proof of a task by one-line reflection or optional photo | Contact, 11-19 | Not now | D6 minimal data; photos mean storage, moderation, GDPR. Ticking stays enough |
@@ -84,6 +84,8 @@ Overlaps to merge: Finnish words (C, F, P and the placeholder "Practise Finnish"
 | Four seasons of one spot | C | See above |
 
 ## Website name
+
+**Decided 2026-12-10 (D23, customer meeting):** the site is called **Townie**, domain www.townie.fi. The list below is kept as a record of the vote.
 
 Still open (D-open-6). Process proposed by the contact: members suggest for 1 week, a top 5 is picked, students rate it. Checks before any vote: domain (.fi, .com, .app), PRH trademark register, say it aloud (a Finn and a non-native speaker), meaning in other languages, clashes with existing relocation apps. **None done yet.**
 

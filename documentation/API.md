@@ -12,6 +12,9 @@ Decided by Rolands (DECISIONS.md D18 to D22). What is different from what `backe
 2. **Badge (D20, D22).** Move it out of `todo`: `Progress.badge = { earnedAt }`. It is earned
    when all to-do tasks are done **and** a task from every daily set is done, not when only the
    to-do list is done (`awardBadgeIfComplete` / `todo_badge`). See "Progress" below.
+   **On hold since 2026-12-10 (D24):** there will be several badges (e.g. to-do list done,
+   first 20 daily tasks, all daily tasks). Rules and JSON shape follow once Rolands has written
+   them (D-open-7); don't build more for the single badge until then.
 3. **Daily tasks are sets, chosen per user (D22).** Replaces the "same 3 for everyone" offer
    (`pickDaily`, `perDay`). `daily.json` tasks now have a `set` number; a day offers one set; each
    user goes through the sets until a task from every set is done. Needs a new table
@@ -202,7 +205,8 @@ after the first round, is shown `1 2 3 4 5 1 3 5`, then nothing (`set: null`).
 - **Badge (agreed, D20, D22):** earned at the first moment that all to-do tasks are done **and**
   the user has completed a task from every set of the daily pool (`Daily.sets.done` =
   `sets.total`). Then `earnedAt` is set and never cleared, even if a to-do task is un-ticked or
-  sets are added to the content later.
+  sets are added to the content later. *On hold (D24, 2026-12-10):* replaced by several badges;
+  `badge` will become a list once the rules are written (D-open-7).
 
 - **Streak (agreed, Q6):** a streak day is a day (Helsinki time) on which the user completed at
   least one daily task **or** ticked a to-do task for the first time. Only the first tick of a
