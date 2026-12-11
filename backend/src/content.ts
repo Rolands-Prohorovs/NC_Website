@@ -1,15 +1,16 @@
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-// The same pure algorithm the frontend runs today (API.md "Daily offer algorithm"), imported
-// rather than copied so the two can't drift apart.
-import { TIERS, pickDaily, type DailyDef, type DailyQuota, type Tier } from '../../src/lib/daily.ts';
+// The frontend's pure daily-set helpers (API.md "Daily sets"), imported rather than copied so
+// the two can't drift apart.
+import { TIERS, setNumbers, tasksOfSet, type DailyDef, type PoolTask, type Tier } from '../../src/lib/daily.ts';
 
 // Task definitions are content, not database rows (API.md Q5): src/content/<city>/city.json
-// holds the to-do tasks and the daily tiers, daily.json the daily pool. The backend reads only
-// ids, tiers and XP; it never needs the texts. The frontend build checks these files fully
-// (src/lib/schema.ts); here we check just what the backend relies on, and refuse to start if
-// something is wrong instead of running with half the tasks.
+// holds the to-do tasks and the XP of each daily tier, daily.json the daily pool (sets of
+// tasks, D22). The backend reads only ids, tiers, sets and XP; it never needs the texts. The
+// frontend build checks these files fully (src/lib/schema.ts); here we check just what the
+// backend relies on, and refuse to start if something is wrong instead of running with half
+// the tasks.
 
 export type City = {
   id: string;
@@ -17,13 +18,13 @@ export type City = {
   todo: Map<string, number>;
   /** XP of a daily task of each tier. */
   dailyXp: Record<Tier, number>;
-  /** How many tasks of each tier are offered per day. */
-  perDay: DailyQuota;
-  /** The daily pool, id -> definition. */
-  pool: Map<string, DailyDef>;
+  /** The daily pool, id -> definition (with its set). */
+  pool: Map<string, PoolTask>;
+  /** The pool's set numbers, lowest first. */
+  sets: number[];
 };
 
-/** A task of today's offer, as API.md `Daily.offered` shows it. */
+/** A task of today's set, as API.md `Daily.offered` shows it. */
 export type OfferedTask = DailyDef & { xp: number };
 
 const DEFAULT_DIR = fileURLToPath(new URL('../../src/content/', import.meta.url));
@@ -73,19 +74,16 @@ async function loadCity(dir: string, id: string): Promise<City> {
     todo.set(taskId, wholeNumber(field(task, 'xp', cityFile), `${cityFile}: xp of "${taskId}"`));
   }
 
-  // city.json: daily tiers
-  const daily = field(cityJson, 'daily', cityFile);
-  const xp = field(daily, 'xp', cityFile);
-  const perDay = field(daily, 'perDay', cityFile);
+  // city.json: XP of each daily tier
+  const xp = field(field(cityJson, 'daily', cityFile), 'xp', cityFile);
   const dailyXp = {} as Record<Tier, number>;
-  const quota = {} as DailyQuota;
   for (const tier of TIERS) {
     dailyXp[tier] = wholeNumber(field(xp, tier, cityFile), `${cityFile}: daily.xp.${tier}`);
-    quota[tier] = wholeNumber(field(perDay, tier, cityFile), `${cityFile}: daily.perDay.${tier}`);
   }
 
-  // daily.json: the pool
-  const pool = new Map<string, DailyDef>();
+  // daily.json: the pool, in sets of up to one task per tier
+  const pool = new Map<string, PoolTask>();
+  const tierTaken = new Set<string>(); // "set:tier"
   const poolTasks = field(dailyJson, 'tasks', dailyFile);
   if (!Array.isArray(poolTasks)) throw new Error(`${dailyFile}: "tasks" must be a list`);
   for (const task of poolTasks) {
@@ -97,17 +95,26 @@ async function loadCity(dir: string, id: string): Promise<City> {
     if (!TIERS.includes(tier as Tier)) {
       throw new Error(`${dailyFile}: tier of "${taskId}" must be one of ${TIERS.join(', ')}`);
     }
+    const set = field(task, 'set', dailyFile);
+    if (!Number.isInteger(set) || (set as number) < 1) {
+      throw new Error(`${dailyFile}: set of "${taskId}" must be a whole number >= 1`);
+    }
     if (pool.has(taskId)) throw new Error(`${dailyFile}: daily task "${taskId}" appears twice`);
-    pool.set(taskId, { id: taskId, tier: tier as Tier });
+    if (tierTaken.has(`${set}:${tier}`)) {
+      throw new Error(`${dailyFile}: set ${set} has two ${tier} tasks`);
+    }
+    tierTaken.add(`${set}:${tier}`);
+    pool.set(taskId, { id: taskId, tier: tier as Tier, set: set as number });
   }
 
-  return { id, todo, dailyXp, perDay: quota, pool };
+  return { id, todo, dailyXp, pool, sets: setNumbers([...pool.values()]) };
 }
 
-/** The tasks offered in a city on a calendar day ("YYYY-MM-DD"), with their XP. */
-export function dailyOffer(city: City, day: string): OfferedTask[] {
-  return pickDaily([...city.pool.values()], city.perDay, city.id, day).map((task) => ({
-    ...task,
+/** The tasks of one set with their XP, easy first. Empty if the set isn't in the pool. */
+export function setTasks(city: City, set: number): OfferedTask[] {
+  return tasksOfSet([...city.pool.values()], set).map((task) => ({
+    id: task.id,
+    tier: task.tier,
     xp: city.dailyXp[task.tier],
   }));
 }
@@ -119,7 +126,7 @@ const helsinkiDate = new Intl.DateTimeFormat('en-GB', {
   day: '2-digit',
 });
 
-/** The calendar day in Finland ("YYYY-MM-DD"): streaks and daily offers use Helsinki time. */
+/** The calendar day in Finland ("YYYY-MM-DD"): streaks and daily sets use Helsinki time. */
 export function todayInHelsinki(now = new Date()): string {
   const parts = Object.fromEntries(helsinkiDate.formatToParts(now).map((p) => [p.type, p.value]));
   return `${parts.year}-${parts.month}-${parts.day}`;
@@ -147,7 +154,7 @@ function field(obj: unknown, key: string, file: string): unknown {
   return (obj as Record<string, unknown>)[key];
 }
 
-/** XP and per-day counts are whole numbers >= 0 (the database stores XP as an integer). */
+/** XP values are whole numbers >= 0 (the database stores XP as an integer). */
 function wholeNumber(value: unknown, where: string): number {
   if (!Number.isInteger(value) || (value as number) < 0) {
     throw new Error(`${where} must be a whole number >= 0, got ${JSON.stringify(value)}`);

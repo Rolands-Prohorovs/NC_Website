@@ -5,7 +5,11 @@ Answered questions are marked **(agreed)**, still-open ones **Q**. Based on DECI
 D11, D12, D15, D17 to D22 and D-open-1.
 
 ## Changes on 2026-12-05 (for the backend)
-Decided by Rolands (DECISIONS.md D18 to D22). What is different from what `backend/` does now:
+Decided by Rolands (DECISIONS.md D18 to D22). **Done in `backend/` on 2026-12-10** (migration
+`003_daily_sets_badge.sql`, `GET /daily`, `PUT`/`DELETE /daily/:taskId`, `GET /league`). The
+backend no longer imports `pickDaily`, `hash32`, `src/lib/level.ts` or reads `daily.perDay`, so
+they can be removed. It does import `nextSet`, `setNumbers`, `tasksOfSet`, `dayNumber` and
+`TIERS` from `src/lib/daily.ts`: keep those names. The list as it was:
 
 1. **No levels (D19).** Drop `level` from `Progress` and the `levelOf` import in
    `backend/src/progress.ts`. `src/lib/level.ts` is kept only for that import; delete it after.
@@ -145,7 +149,9 @@ It never needs the text.
   tasks are left (D22). If sets are added to the content later, they are offered.
 - `sets.done` / `sets.total`: how many of the pool's sets are done; the badge needs all of them.
 - PUT/DELETE on a task that isn't in today's set: `409 not_offered_today`. This covers "can't
-  un-tick after the day has passed": yesterday's set is no longer today's.
+  un-tick after the day has passed": yesterday's set is no longer today's. Only `GET /daily`
+  chooses the day's set, so PUT/DELETE before the day's first `GET /daily` is `409` too.
+  Unknown task id: `404 unknown_task`.
 - XP is stored with each completion (the tier's XP at that moment), not recalculated from the
   pool, so changing the XP of a tier later doesn't change anyone's past XP.
 - **What the frontend does** (`useDaily` in `src/lib/progress.ts`). The texts always come from
@@ -246,6 +252,8 @@ XP = sum of `daily_done.xp` + XP of the tasks in `todo_done`; streak days = dist
 - `top` = the first `limit` rows (frontend sends 50, D21). `me` = the logged-in user's own row,
   also when it is in `top`; `null` when logged out. The frontend shows `me` after `top` with a
   dotted line when it isn't among them (agreed, Q10, D21).
+- `limit`: whole number 1 to 100, default 50; otherwise `400 invalid_request`. Rows with equal XP
+  are listed by nickname (A to Z), so the order doesn't jump between calls.
 - **Until this endpoint exists (frontend only):** `src/lib/league.ts` ranks a few invented
   players (`MOCK_PLAYERS`, same `USE_MOCK_API` switch as auth) together with the logged-in user
   and the XP stored on their device. Logged-out visitors see the table and a "Log in" line.

@@ -3,19 +3,17 @@ import { pool } from './db.ts';
 import { currentUser, fail } from './auth.ts';
 import { getCity, todayInHelsinki, type City } from './content.ts';
 import { streakOf } from './streak.ts';
-// Same level maths as the frontend until API.md Q7 is decided (100 XP per level).
-import { levelOf } from '../../src/lib/level.ts';
 
 // To-do list and progress (API.md "To-do list" and "Progress"). The frontend only says
-// "done / not done"; XP, level, streak and badge are worked out here (D7).
+// "done / not done"; XP, streak and badge are worked out here (D7). No levels (D19).
 
 /** Import accepts at most this many ids: there are 8 tasks, this leaves room for old ones. */
 const IMPORT_MAX = 100;
 
-type Params = { city: string; taskId?: string };
+export type Params = { city: string; taskId?: string };
 
 /** The logged-in user and the city of the URL, or null after sending 401 / 404. */
-async function context(
+export async function context(
   request: FastifyRequest<{ Params: Params }>,
   reply: FastifyReply
 ): Promise<{ userId: string; city: City } | null> {
@@ -32,15 +30,30 @@ async function context(
   return { userId: user.id, city };
 }
 
+/**
+ * The daily sets this user has done: a set is done once a task was completed on a day it was
+ * shown (D22). Ticking is only allowed for the day's shown set, so this is exact.
+ */
+export async function doneSets(userId: string, city: City): Promise<Set<number>> {
+  const { rows } = await pool.query<{ set_number: number }>(
+    `select distinct s.set_number
+       from daily_shown s
+       join daily_done d on d.user_id = s.user_id and d.city = s.city and d.day = s.day
+      where s.user_id = $1 and s.city = $2`,
+    [userId, city.id]
+  );
+  return new Set(rows.map((row) => row.set_number));
+}
+
 /** API.md `Progress` for one user in one city, computed from the tables every time. */
-async function buildProgress(userId: string, city: City) {
+export async function buildProgress(userId: string, city: City) {
   const [todo, badge, daily, days] = await Promise.all([
     pool.query<{ task_id: string }>(
       'select task_id from todo_done where user_id = $1 and city = $2 and done',
       [userId, city.id]
     ),
     pool.query<{ earned_at: Date }>(
-      'select earned_at from todo_badge where user_id = $1 and city = $2',
+      'select earned_at from badge where user_id = $1 and city = $2',
       [userId, city.id]
     ),
     pool.query<{ xp: number }>(
@@ -62,38 +75,40 @@ async function buildProgress(userId: string, city: City) {
   const doneIds = new Set(todo.rows.map((row) => row.task_id));
   const done = [...city.todo.keys()].filter((id) => doneIds.has(id));
   const todoXp = done.reduce((sum, id) => sum + city.todo.get(id)!, 0);
-  const xp = todoXp + daily.rows[0].xp;
 
   return {
     city: city.id,
-    todo: {
-      done,
-      total: city.todo.size,
-      badge: badge.rows[0] ? { earnedAt: badge.rows[0].earned_at.toISOString() } : null,
-    },
-    xp,
-    level: levelOf(xp).level,
+    todo: { done, total: city.todo.size },
+    // The frontend works out the daily part as xp minus the XP of todo.done, so xp must stay
+    // to-do XP + daily XP (API.md "Daily tasks").
+    xp: todoXp + daily.rows[0].xp,
     streak: streakOf(
       days.rows.map((row) => row.day),
       todayInHelsinki()
     ),
+    badge: { earnedAt: badge.rows[0]?.earned_at.toISOString() ?? null },
   };
 }
 
-/** Gives the badge once every to-do task of the city is done. It is never taken away. */
-async function awardBadgeIfComplete(userId: string, city: City) {
+/**
+ * Gives the badge (D20, D22) once every to-do task is done and a task from every daily set is
+ * done. Checked after every tick that could complete it; never taken away.
+ */
+export async function awardBadgeIfComplete(userId: string, city: City) {
   const { rows } = await pool.query<{ task_id: string }>(
     'select task_id from todo_done where user_id = $1 and city = $2 and done',
     [userId, city.id]
   );
   const doneIds = new Set(rows.map((row) => row.task_id));
-  const complete = city.todo.size > 0 && [...city.todo.keys()].every((id) => doneIds.has(id));
-  if (complete) {
-    await pool.query(
-      'insert into todo_badge (user_id, city) values ($1, $2) on conflict do nothing',
-      [userId, city.id]
-    );
-  }
+  if (![...city.todo.keys()].every((id) => doneIds.has(id))) return;
+
+  const sets = await doneSets(userId, city);
+  if (!city.sets.every((set) => sets.has(set))) return;
+
+  await pool.query('insert into badge (user_id, city) values ($1, $2) on conflict do nothing', [
+    userId,
+    city.id,
+  ]);
 }
 
 export async function progressRoutes(app: FastifyInstance) {
